@@ -1,8 +1,8 @@
 {
  "tags:2D": {
   "name": "2D",
-  "n": 35,
-  "date": "2026-12-01",
+  "n": 36,
+  "date": "2026-12-03",
   "since": "2026-10-23"
  },
  "tags:Idle": {
@@ -14,14 +14,14 @@
  "tags:Incremental": {
   "name": "Incremental",
   "n": 1,
-  "date": "2026-11-13",
-  "since": "2026-11-13"
+  "date": "2026-12-03",
+  "since": "2026-12-03"
  },
  "tags:No generative AI was used": {
   "name": "No generative AI was used",
-  "n": 2,
-  "date": "2026-11-29",
-  "since": "2026-11-28"
+  "n": 1,
+  "date": "2026-12-03",
+  "since": "2026-12-03"
  },
  "tags:Clicker": {
   "name": "Clicker",
@@ -49,14 +49,14 @@
  },
  "genre:Simulation": {
   "name": "Simulation",
-  "n": 38,
-  "date": "2026-12-01",
+  "n": 39,
+  "date": "2026-12-03",
   "since": "2026-10-20"
  },
  "genre:Action": {
   "name": "Action",
-  "n": 20,
-  "date": "2026-12-01",
+  "n": 21,
+  "date": "2026-12-03",
   "since": "2026-11-09"
  },
  "genre:Adventure": {
@@ -67,44 +67,44 @@
  },
  "genre:Visual Novel": {
   "name": "Visual Novel",
-  "n": 38,
-  "date": "2026-12-01",
+  "n": 39,
+  "date": "2026-12-03",
   "since": "2026-10-20"
  },
  "genre:Strategy": {
   "name": "Strategy",
   "n": 1,
-  "date": "2026-11-29",
-  "since": "2026-11-29"
+  "date": "2026-12-03",
+  "since": "2026-12-03"
  },
  "made_with:Godot": {
   "name": "Godot",
-  "n": 3,
-  "date": "2026-12-01",
+  "n": 4,
+  "date": "2026-12-03",
   "since": "2026-11-29"
  },
  "made_with:Unity": {
   "name": "Unity",
-  "n": 33,
-  "date": "2026-12-01",
+  "n": 34,
+  "date": "2026-12-03",
   "since": "2026-10-25"
  },
  "made_with:Unreal Engine": {
   "name": "Unreal Engine",
-  "n": 1,
-  "date": "2026-12-01",
+  "n": 2,
+  "date": "2026-12-03",
   "since": "2026-12-01"
  },
  "pick": {
-  "name": "Of The World",
+  "name": "Keyframes",
   "n": 1,
-  "date": "2026-12-01",
-  "since": "2026-12-01"
+  "date": "2026-12-03",
+  "since": "2026-12-03"
  },
  "tags:Dating Sim": {
   "name": "Dating Sim",
-  "n": 34,
-  "date": "2026-12-01",
+  "n": 35,
+  "date": "2026-12-03",
   "since": "2026-10-24"
  },
  "tags:Card Game": {
@@ -133,21 +133,21 @@
  },
  "made_with:Ren'Py": {
   "name": "Ren'Py",
-  "n": 37,
-  "date": "2026-12-01",
+  "n": 38,
+  "date": "2026-12-03",
   "since": "2026-10-21"
  },
  "tags:Horror": {
   "name": "Horror",
-  "n": 36,
-  "date": "2026-12-01",
+  "n": 37,
+  "date": "2026-12-03",
   "since": "2026-10-22"
  },
  "tags:3D": {
   "name": "3D",
   "n": 1,
-  "date": "2026-11-30",
-  "since": "2026-11-30"
+  "date": "2026-12-03",
+  "since": "2026-12-03"
  },
  "tags:First-Person": {
   "name": "First-Person",
@@ -157,14 +157,14 @@
  },
  "tags:Cute": {
   "name": "Cute",
-  "n": 5,
-  "date": "2026-12-01",
+  "n": 6,
+  "date": "2026-12-03",
   "since": "2026-11-27"
  },
  "made_with:Construct": {
   "name": "Construct",
-  "n": 1,
-  "date": "2026-12-01",
+  "n": 2,
+  "date": "2026-12-03",
   "since": "2026-12-01"
  },
  "made_with:libGDX": {
@@ -265,8 +265,8 @@
  },
  "genre:Puzzle": {
   "name": "Puzzle",
-  "n": 2,
-  "date": "2026-12-01",
+  "n": 3,
+  "date": "2026-12-03",
   "since": "2026-11-30"
  },
  "tags:No AI": {
@@ -322,5 +322,11 @@
   "n": 1,
   "date": "2026-11-26",
   "since": "2026-11-26"
+ },
+ "tags:Gore": {
+  "name": "Gore",
+  "n": 1,
+  "date": "2026-12-03",
+  "since": "2026-12-03"
  }
 }
