@@ -1,0 +1,1775 @@
+{
+ "date": "2026-12-07",
+ "since": "2025-12-08",
+ "until": "2026-12-07",
+ "window_days": 365,
+ "success_reviews": 500,
+ "mid_reviews": 100,
+ "min_games": 30,
+ "niche_base": 10000,
+ "requests": 441,
+ "games_total": 16526,
+ "tags": [
+  {
+   "name": "Puzzle",
+   "id": 1664,
+   "n": 2400,
+   "n_success": 40,
+   "n_mid": 122,
+   "n_low": 1791,
+   "p_success": 1.7,
+   "p_mid": 5.1,
+   "p_low": 74.6,
+   "median": 0.0,
+   "top": [
+    {
+     "appid": 5044770,
+     "name": "The Death Game Report",
+     "reviews": 2788,
+     "released": "2026-09-01",
+     "url": "https://store.steampowered.com/app/5044770/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5044770/fdf7b0e64120e666b77adbbe823e29a6b4f9d078/capsule_231x87.jpg"
+    },
+    {
+     "appid": 499170,
+     "name": "Order of the Sinking Star",
+     "reviews": 2739,
+     "released": "2026-10-08",
+     "url": "https://store.steampowered.com/app/499170/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/499170/6932c737232e6b2ba967b37509f3d38c6e063706/capsule_231x87.jpg"
+    },
+    {
+     "appid": 4656000,
+     "name": "BOMBANANA!",
+     "reviews": 2465,
+     "released": "2026-09-02",
+     "url": "https://store.steampowered.com/app/4656000/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4656000/4b28cb7e3572e7ab0ffcd6a53030b1a719ff3fff/capsule_231x87.jpg"
+    }
+   ],
+   "pages": 24,
+   "truncated": true,
+   "window_days": 167,
+   "oldest": "2026-06-24",
+   "niche": 3.2,
+   "ranked": true
+  },
+  {
+   "name": "Platformer",
+   "id": 1625,
+   "n": 1478,
+   "n_success": 29,
+   "n_mid": 98,
+   "n_low": 1056,
+   "p_success": 2.0,
+   "p_mid": 6.6,
+   "p_low": 71.4,
+   "median": 0.0,
+   "top": [
+    {
+     "appid": 3678970,
+     "name": "TBH: Task Bar Hero",
+     "reviews": 15289,
+     "released": "2026-05-27",
+     "url": "https://store.steampowered.com/app/3678970/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3678970/124cbad7c55f19814d0b8f019e06e5a50b8c6337/capsule_231x87.jpg"
+    },
+    {
+     "appid": 2085540,
+     "name": "Stick It to the Stickman",
+     "reviews": 5611,
+     "released": "2026-09-23",
+     "url": "https://store.steampowered.com/app/2085540/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2085540/3c78c1bf0899076eb207a6f1e3cb6374d1628888/capsule_231x87.jpg"
+    },
+    {
+     "appid": 4131730,
+     "name": "VHOLUME",
+     "reviews": 3560,
+     "released": "2026-08-21",
+     "url": "https://store.steampowered.com/app/4131730/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4131730/1eae8c678a24821f505ff8ab4f150697672ce092/capsule_231x87.jpg"
+    }
+   ],
+   "pages": 15,
+   "truncated": false,
+   "window_days": 365,
+   "oldest": "2025-12-08",
+   "niche": 5.5,
+   "ranked": true
+  },
+  {
+   "name": "2D Platformer",
+   "id": 5379,
+   "n": 1588,
+   "n_success": 22,
+   "n_mid": 90,
+   "n_low": 1179,
+   "p_success": 1.4,
+   "p_mid": 5.7,
+   "p_low": 74.2,
+   "median": 0.0,
+   "top": [
+    {
+     "appid": 2085540,
+     "name": "Stick It to the Stickman",
+     "reviews": 5611,
+     "released": "2026-09-23",
+     "url": "https://store.steampowered.com/app/2085540/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2085540/3c78c1bf0899076eb207a6f1e3cb6374d1628888/capsule_231x87.jpg"
+    },
+    {
+     "appid": 1663850,
+     "name": "REPLACED",
+     "reviews": 4102,
+     "released": "2026-04-14",
+     "url": "https://store.steampowered.com/app/1663850/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1663850/dc8b06f173ef6404a646accdb0f5efe3824668ff/capsule_231x87.jpg"
+    },
+    {
+     "appid": 3699590,
+     "name": "Well Dweller",
+     "reviews": 2615,
+     "released": "2026-09-22",
+     "url": "https://store.steampowered.com/app/3699590/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3699590/ab956a6e275e2ab5909ffd811a057035eddd042c/capsule_231x87.jpg"
+    }
+   ],
+   "pages": 16,
+   "truncated": false,
+   "window_days": 365,
+   "oldest": "2025-12-08",
+   "niche": 4.6,
+   "ranked": true
+  },
+  {
+   "name": "Metroidvania",
+   "id": 1628,
+   "n": 177,
+   "n_success": 10,
+   "n_mid": 29,
+   "n_low": 81,
+   "p_success": 5.6,
+   "p_mid": 16.4,
+   "p_low": 45.8,
+   "median": 11,
+   "top": [
+    {
+     "appid": 3699590,
+     "name": "Well Dweller",
+     "reviews": 2615,
+     "released": "2026-09-22",
+     "url": "https://store.steampowered.com/app/3699590/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3699590/ab956a6e275e2ab5909ffd811a057035eddd042c/capsule_231x87.jpg"
+    },
+    {
+     "appid": 1672810,
+     "name": "MIO: Memories in Orbit",
+     "reviews": 2385,
+     "released": "2026-01-20",
+     "url": "https://store.steampowered.com/app/1672810/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1672810/661b8a5b74d8a4c1036252d5195c69833307a7e5/capsule_231x87.jpg"
+    },
+    {
+     "appid": 3794610,
+     "name": "Goblin Vyke: The Thief Tycoon",
+     "reviews": 1471,
+     "released": "2026-04-30",
+     "url": "https://store.steampowered.com/app/3794610/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3794610/eca72f75a701ca8048679c08f33ea8f0311e538b/capsule_231x87.jpg"
+    }
+   ],
+   "pages": 2,
+   "truncated": false,
+   "window_days": 365,
+   "oldest": "2025-12-09",
+   "niche": 28.7,
+   "ranked": true
+  },
+  {
+   "name": "Roguelike",
+   "id": 1716,
+   "n": 2178,
+   "n_success": 75,
+   "n_mid": 196,
+   "n_low": 1498,
+   "p_success": 3.4,
+   "p_mid": 9.0,
+   "p_low": 68.8,
+   "median": 0.0,
+   "top": [
+    {
+     "appid": 2868840,
+     "name": "Slay the Spire 2",
+     "reviews": 85687,
+     "released": "2026-03-05",
+     "url": "https://store.steampowered.com/app/2868840/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2868840/fb0ad136e9eaa4297a1ab3440d88ecb7209f44a2/capsule_231x87.jpg"
+    },
+    {
+     "appid": 2784470,
+     "name": "9 Kings",
+     "reviews": 11707,
+     "released": "2026-11-12",
+     "url": "https://store.steampowered.com/app/2784470/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2784470/b3cc7214eddcec1ca30a4d2cbe251b0418b74d49/capsule_231x87.jpg"
+    },
+    {
+     "appid": 3948120,
+     "name": "Scritchy Scratchy",
+     "reviews": 11316,
+     "released": "2026-03-18",
+     "url": "https://store.steampowered.com/app/3948120/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3948120/3d9dad2f02502bbe5c3d4b1566e5ee250d4a327f/capsule_231x87_alt_assets_0.jpg"
+    }
+   ],
+   "pages": 22,
+   "truncated": false,
+   "window_days": 365,
+   "oldest": "2025-12-08",
+   "niche": 6.0,
+   "ranked": true
+  },
+  {
+   "name": "Roguelite",
+   "id": 3959,
+   "n": 2321,
+   "n_success": 73,
+   "n_mid": 195,
+   "n_low": 1610,
+   "p_success": 3.1,
+   "p_mid": 8.4,
+   "p_low": 69.4,
+   "median": 0,
+   "top": [
+    {
+     "appid": 2868840,
+     "name": "Slay the Spire 2",
+     "reviews": 85687,
+     "released": "2026-03-05",
+     "url": "https://store.steampowered.com/app/2868840/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2868840/fb0ad136e9eaa4297a1ab3440d88ecb7209f44a2/capsule_231x87.jpg"
+    },
+    {
+     "appid": 2784470,
+     "name": "9 Kings",
+     "reviews": 11707,
+     "released": "2026-11-12",
+     "url": "https://store.steampowered.com/app/2784470/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2784470/b3cc7214eddcec1ca30a4d2cbe251b0418b74d49/capsule_231x87.jpg"
+    },
+    {
+     "appid": 3948120,
+     "name": "Scritchy Scratchy",
+     "reviews": 11316,
+     "released": "2026-03-18",
+     "url": "https://store.steampowered.com/app/3948120/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3948120/3d9dad2f02502bbe5c3d4b1566e5ee250d4a327f/capsule_231x87_alt_assets_0.jpg"
+    }
+   ],
+   "pages": 24,
+   "truncated": false,
+   "window_days": 365,
+   "oldest": "2025-12-09",
+   "niche": 5.3,
+   "ranked": true
+  },
+  {
+   "name": "Action Roguelike",
+   "id": 42804,
+   "n": 1415,
+   "n_success": 35,
+   "n_mid": 92,
+   "n_low": 1033,
+   "p_success": 2.5,
+   "p_mid": 6.5,
+   "p_low": 73.0,
+   "median": 0,
+   "top": [
+    {
+     "appid": 3265700,
+     "name": "Vampire Crawlers: The Turbo Wildcard from Vampire Survivors",
+     "reviews": 10137,
+     "released": "2026-04-21",
+     "url": "https://store.steampowered.com/app/3265700/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3265700/7e1d03c69fe971343ba08977b7478882b90e0432/capsule_231x87.jpg"
+    },
+    {
+     "appid": 2163330,
+     "name": "Yet Another Zombie Survivors",
+     "reviews": 6275,
+     "released": "2026-08-20",
+     "url": "https://store.steampowered.com/app/2163330/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2163330/765e6898cbb4faffa34991912775d813be58cc56/capsule_231x87.jpg"
+    },
+    {
+     "appid": 1566200,
+     "name": "Tape to Tape",
+     "reviews": 4525,
+     "released": "2026-10-23",
+     "url": "https://store.steampowered.com/app/1566200/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1566200/e4d39007b4611bc105b4ff0b8810f86d9c5e99ab/capsule_231x87.jpg"
+    }
+   ],
+   "pages": 15,
+   "truncated": false,
+   "window_days": 365,
+   "oldest": "2025-12-08",
+   "niche": 5.5,
+   "ranked": true
+  },
+  {
+   "name": "Deckbuilding",
+   "id": 32322,
+   "n": 945,
+   "n_success": 37,
+   "n_mid": 93,
+   "n_low": 631,
+   "p_success": 3.9,
+   "p_mid": 9.8,
+   "p_low": 66.8,
+   "median": 0,
+   "top": [
+    {
+     "appid": 2868840,
+     "name": "Slay the Spire 2",
+     "reviews": 85687,
+     "released": "2026-03-05",
+     "url": "https://store.steampowered.com/app/2868840/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2868840/fb0ad136e9eaa4297a1ab3440d88ecb7209f44a2/capsule_231x87.jpg"
+    },
+    {
+     "appid": 2784470,
+     "name": "9 Kings",
+     "reviews": 11707,
+     "released": "2026-11-12",
+     "url": "https://store.steampowered.com/app/2784470/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2784470/b3cc7214eddcec1ca30a4d2cbe251b0418b74d49/capsule_231x87.jpg"
+    },
+    {
+     "appid": 3265700,
+     "name": "Vampire Crawlers: The Turbo Wildcard from Vampire Survivors",
+     "reviews": 10137,
+     "released": "2026-04-21",
+     "url": "https://store.steampowered.com/app/3265700/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3265700/7e1d03c69fe971343ba08977b7478882b90e0432/capsule_231x87.jpg"
+    }
+   ],
+   "pages": 10,
+   "truncated": false,
+   "window_days": 365,
+   "oldest": "2025-12-08",
+   "niche": 10.0,
+   "ranked": true
+  },
+  {
+   "name": "Card Game",
+   "id": 1666,
+   "n": 1119,
+   "n_success": 26,
+   "n_mid": 69,
+   "n_low": 805,
+   "p_success": 2.3,
+   "p_mid": 6.2,
+   "p_low": 71.9,
+   "median": 0,
+   "top": [
+    {
+     "appid": 2868840,
+     "name": "Slay the Spire 2",
+     "reviews": 85687,
+     "released": "2026-03-05",
+     "url": "https://store.steampowered.com/app/2868840/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2868840/fb0ad136e9eaa4297a1ab3440d88ecb7209f44a2/capsule_231x87.jpg"
+    },
+    {
+     "appid": 3070070,
+     "name": "TCG Card Shop Simulator",
+     "reviews": 35831,
+     "released": "2026-09-14",
+     "url": "https://store.steampowered.com/app/3070070/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3070070/b3dae7c79dfb4381561d0ee466dde3d2f41246c8/capsule_231x87.jpg"
+    },
+    {
+     "appid": 2784470,
+     "name": "9 Kings",
+     "reviews": 11707,
+     "released": "2026-11-12",
+     "url": "https://store.steampowered.com/app/2784470/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2784470/b3cc7214eddcec1ca30a4d2cbe251b0418b74d49/capsule_231x87.jpg"
+    }
+   ],
+   "pages": 12,
+   "truncated": false,
+   "window_days": 365,
+   "oldest": "2025-12-08",
+   "niche": 5.9,
+   "ranked": true
+  },
+  {
+   "name": "Tower Defense",
+   "id": 1645,
+   "n": 681,
+   "n_success": 18,
+   "n_mid": 53,
+   "n_low": 492,
+   "p_success": 2.6,
+   "p_mid": 7.8,
+   "p_low": 72.2,
+   "median": 0,
+   "top": [
+    {
+     "appid": 5185890,
+     "name": "Zombies Aren't Real",
+     "reviews": 3477,
+     "released": "2026-11-13",
+     "url": "https://store.steampowered.com/app/5185890/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5185890/4dfc1ad826933c4d3a1d344533b377b1b4a0397c/capsule_231x87.jpg"
+    },
+    {
+     "appid": 2459550,
+     "name": "Emberward",
+     "reviews": 2932,
+     "released": "2026-09-17",
+     "url": "https://store.steampowered.com/app/2459550/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2459550/3d606cad784750be3406ec9668ee128883fedd79/capsule_231x87.jpg"
+    },
+    {
+     "appid": 2245620,
+     "name": "Tangy TD",
+     "reviews": 1662,
+     "released": "2026-03-09",
+     "url": "https://store.steampowered.com/app/2245620/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2245620/b89abb286c5e6d8f5518fe970c6fd2328c67dbd2/capsule_231x87.jpg"
+    }
+   ],
+   "pages": 7,
+   "truncated": false,
+   "window_days": 365,
+   "oldest": "2025-12-08",
+   "niche": 9.1,
+   "ranked": true
+  },
+  {
+   "name": "Turn-Based Strategy",
+   "id": 1741,
+   "n": 1064,
+   "n_success": 25,
+   "n_mid": 73,
+   "n_low": 747,
+   "p_success": 2.3,
+   "p_mid": 6.9,
+   "p_low": 70.2,
+   "median": 0.0,
+   "top": [
+    {
+     "appid": 2784470,
+     "name": "9 Kings",
+     "reviews": 11707,
+     "released": "2026-11-12",
+     "url": "https://store.steampowered.com/app/2784470/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2784470/b3cc7214eddcec1ca30a4d2cbe251b0418b74d49/capsule_231x87.jpg"
+    },
+    {
+     "appid": 3202030,
+     "name": "龙胤立志传",
+     "reviews": 7547,
+     "released": "2026-03-12",
+     "url": "https://store.steampowered.com/app/3202030/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3202030/3d12ccfdfba2170f3e2acc5aec22d54c50336619/capsule_231x87_alt_assets_2.jpg"
+    },
+    {
+     "appid": 2026820,
+     "name": "Die in the Dungeon",
+     "reviews": 2116,
+     "released": "2026-05-01",
+     "url": "https://store.steampowered.com/app/2026820/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2026820/52cd98512901f798da435aae917511b81db6fff7/capsule_231x87.jpg"
+    }
+   ],
+   "pages": 11,
+   "truncated": false,
+   "window_days": 365,
+   "oldest": "2025-12-09",
+   "niche": 6.7,
+   "ranked": true
+  },
+  {
+   "name": "Turn-Based Tactics",
+   "id": 14139,
+   "n": 1008,
+   "n_success": 21,
+   "n_mid": 71,
+   "n_low": 734,
+   "p_success": 2.1,
+   "p_mid": 7.0,
+   "p_low": 72.8,
+   "median": 0.0,
+   "top": [
+    {
+     "appid": 3271280,
+     "name": "Shroom and Gloom",
+     "reviews": 1852,
+     "released": "2026-09-10",
+     "url": "https://store.steampowered.com/app/3271280/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3271280/7644c158121c6fdb0bc3040febb616d495c2ce17/capsule_231x87.jpg"
+    },
+    {
+     "appid": 4264230,
+     "name": "Vampire's Fall 2",
+     "reviews": 1234,
+     "released": "2026-02-13",
+     "url": "https://store.steampowered.com/app/4264230/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4264230/502b441c8e93fe844de6d242111f17b7740cf248/capsule_231x87.jpg"
+    },
+    {
+     "appid": 2654490,
+     "name": "Relic Arena",
+     "reviews": 1137,
+     "released": "2026-05-07",
+     "url": "https://store.steampowered.com/app/2654490/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2654490/96b21a603ae43c0baa4d63d8dbc0cd496721c39e/capsule_231x87.jpg"
+    }
+   ],
+   "pages": 11,
+   "truncated": false,
+   "window_days": 365,
+   "oldest": "2025-12-08",
+   "niche": 7.0,
+   "ranked": true
+  },
+  {
+   "name": "Strategy RPG",
+   "id": 17305,
+   "n": 401,
+   "n_success": 16,
+   "n_mid": 54,
+   "n_low": 242,
+   "p_success": 4.0,
+   "p_mid": 13.5,
+   "p_low": 60.3,
+   "median": 0,
+   "top": [
+    {
+     "appid": 3202030,
+     "name": "龙胤立志传",
+     "reviews": 7547,
+     "released": "2026-03-12",
+     "url": "https://store.steampowered.com/app/3202030/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3202030/3d12ccfdfba2170f3e2acc5aec22d54c50336619/capsule_231x87_alt_assets_2.jpg"
+    },
+    {
+     "appid": 4113940,
+     "name": "Sovereign Tower",
+     "reviews": 2911,
+     "released": "2026-08-06",
+     "url": "https://store.steampowered.com/app/4113940/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4113940/08f713104c04740bb30f585787db8ae39b8372fe/capsule_231x87.jpg"
+    },
+    {
+     "appid": 3313720,
+     "name": "Psychic Kung Fu Master",
+     "reviews": 1761,
+     "released": "2026-05-14",
+     "url": "https://store.steampowered.com/app/3313720/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3313720/0c81be1bf7f540a06677dd80b79ca25cc1a93d83/capsule_231x87.jpg"
+    }
+   ],
+   "pages": 5,
+   "truncated": false,
+   "window_days": 365,
+   "oldest": "2025-12-09",
+   "niche": 18.9,
+   "ranked": true
+  },
+  {
+   "name": "Action RPG",
+   "id": 4231,
+   "n": 728,
+   "n_success": 40,
+   "n_mid": 80,
+   "n_low": 459,
+   "p_success": 5.5,
+   "p_mid": 11.0,
+   "p_low": 63.0,
+   "median": 0.0,
+   "top": [
+    {
+     "appid": 1203620,
+     "name": "Enshrouded",
+     "reviews": 56833,
+     "released": "2026-10-15",
+     "url": "https://store.steampowered.com/app/1203620/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1203620/8af4416eb10538ba60047c325789ded4c7f02681/capsule_231x87.jpg"
+    },
+    {
+     "appid": 3678970,
+     "name": "TBH: Task Bar Hero",
+     "reviews": 15289,
+     "released": "2026-05-27",
+     "url": "https://store.steampowered.com/app/3678970/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3678970/124cbad7c55f19814d0b8f019e06e5a50b8c6337/capsule_231x87.jpg"
+    },
+    {
+     "appid": 2163330,
+     "name": "Yet Another Zombie Survivors",
+     "reviews": 6275,
+     "released": "2026-08-20",
+     "url": "https://store.steampowered.com/app/2163330/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2163330/765e6898cbb4faffa34991912775d813be58cc56/capsule_231x87.jpg"
+    }
+   ],
+   "pages": 8,
+   "truncated": false,
+   "window_days": 365,
+   "oldest": "2025-12-10",
+   "niche": 12.5,
+   "ranked": true
+  },
+  {
+   "name": "JRPG",
+   "id": 4434,
+   "n": 268,
+   "n_success": 11,
+   "n_mid": 38,
+   "n_low": 149,
+   "p_success": 4.1,
+   "p_mid": 14.2,
+   "p_low": 55.6,
+   "median": 0.0,
+   "top": [
+    {
+     "appid": 3942480,
+     "name": "The NOexistenceN of Morphean Paradox : The Forest of Silver Shallots",
+     "reviews": 1837,
+     "released": "2026-01-18",
+     "url": "https://store.steampowered.com/app/3942480/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3942480/68b9a7c9fbf59ad5f27390a2e9b642bf5f03452b/capsule_231x87.jpg"
+    },
+    {
+     "appid": 3946810,
+     "name": "The seven days i spent with you",
+     "reviews": 1579,
+     "released": "2026-06-16",
+     "url": "https://store.steampowered.com/app/3946810/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3946810/6473756c4ce095fb89b2f4157246915a3f55f261/capsule_231x87.jpg"
+    },
+    {
+     "appid": 3110760,
+     "name": "Alabaster Dawn",
+     "reviews": 1482,
+     "released": "2026-05-07",
+     "url": "https://store.steampowered.com/app/3110760/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3110760/6d0608220ab5a84b3c7659756416e65e8811a33e/capsule_231x87.jpg"
+    }
+   ],
+   "pages": 3,
+   "truncated": false,
+   "window_days": 365,
+   "oldest": "2025-12-09",
+   "niche": 22.3,
+   "ranked": true
+  },
+  {
+   "name": "Dungeon Crawler",
+   "id": 1720,
+   "n": 648,
+   "n_success": 22,
+   "n_mid": 69,
+   "n_low": 410,
+   "p_success": 3.4,
+   "p_mid": 10.6,
+   "p_low": 63.3,
+   "median": 0.0,
+   "top": [
+    {
+     "appid": 2868840,
+     "name": "Slay the Spire 2",
+     "reviews": 85687,
+     "released": "2026-03-05",
+     "url": "https://store.steampowered.com/app/2868840/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2868840/fb0ad136e9eaa4297a1ab3440d88ecb7209f44a2/capsule_231x87.jpg"
+    },
+    {
+     "appid": 2784470,
+     "name": "9 Kings",
+     "reviews": 11707,
+     "released": "2026-11-12",
+     "url": "https://store.steampowered.com/app/2784470/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2784470/b3cc7214eddcec1ca30a4d2cbe251b0418b74d49/capsule_231x87.jpg"
+    },
+    {
+     "appid": 3265700,
+     "name": "Vampire Crawlers: The Turbo Wildcard from Vampire Survivors",
+     "reviews": 10137,
+     "released": "2026-04-21",
+     "url": "https://store.steampowered.com/app/3265700/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3265700/7e1d03c69fe971343ba08977b7478882b90e0432/capsule_231x87.jpg"
+    }
+   ],
+   "pages": 7,
+   "truncated": false,
+   "window_days": 365,
+   "oldest": "2025-12-10",
+   "niche": 12.6,
+   "ranked": true
+  },
+  {
+   "name": "Souls-like",
+   "id": 29482,
+   "n": 202,
+   "n_success": 16,
+   "n_mid": 36,
+   "n_low": 103,
+   "p_success": 7.9,
+   "p_mid": 17.8,
+   "p_low": 51.0,
+   "median": 0.0,
+   "top": [
+    {
+     "appid": 1672810,
+     "name": "MIO: Memories in Orbit",
+     "reviews": 2385,
+     "released": "2026-01-20",
+     "url": "https://store.steampowered.com/app/1672810/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1672810/661b8a5b74d8a4c1036252d5195c69833307a7e5/capsule_231x87.jpg"
+    },
+    {
+     "appid": 1845250,
+     "name": "Rubinite",
+     "reviews": 2076,
+     "released": "2026-07-22",
+     "url": "https://store.steampowered.com/app/1845250/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1845250/92c03f380acb97358a616e8e18c76c2336658bc9/capsule_231x87.jpg"
+    },
+    {
+     "appid": 3440070,
+     "name": "Dinoblade",
+     "reviews": 1950,
+     "released": "2026-07-23",
+     "url": "https://store.steampowered.com/app/3440070/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3440070/77248fe2999219d51accccc675e58645bbed9a74/capsule_231x87.jpg"
+    }
+   ],
+   "pages": 3,
+   "truncated": false,
+   "window_days": 365,
+   "oldest": "2025-12-09",
+   "niche": 30.2,
+   "ranked": true
+  },
+  {
+   "name": "Auto Battler",
+   "id": 1084988,
+   "n": 586,
+   "n_success": 29,
+   "n_mid": 67,
+   "n_low": 338,
+   "p_success": 4.9,
+   "p_mid": 11.4,
+   "p_low": 57.7,
+   "median": 0.0,
+   "top": [
+    {
+     "appid": 3678970,
+     "name": "TBH: Task Bar Hero",
+     "reviews": 15289,
+     "released": "2026-05-27",
+     "url": "https://store.steampowered.com/app/3678970/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3678970/124cbad7c55f19814d0b8f019e06e5a50b8c6337/capsule_231x87.jpg"
+    },
+    {
+     "appid": 2784470,
+     "name": "9 Kings",
+     "reviews": 11707,
+     "released": "2026-11-12",
+     "url": "https://store.steampowered.com/app/2784470/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2784470/b3cc7214eddcec1ca30a4d2cbe251b0418b74d49/capsule_231x87.jpg"
+    },
+    {
+     "appid": 5185890,
+     "name": "Zombies Aren't Real",
+     "reviews": 3477,
+     "released": "2026-11-13",
+     "url": "https://store.steampowered.com/app/5185890/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5185890/4dfc1ad826933c4d3a1d344533b377b1b4a0397c/capsule_231x87.jpg"
+    }
+   ],
+   "pages": 6,
+   "truncated": false,
+   "window_days": 365,
+   "oldest": "2025-12-08",
+   "niche": 14.0,
+   "ranked": true
+  },
+  {
+   "name": "Horror",
+   "id": 1667,
+   "n": 2375,
+   "n_success": 62,
+   "n_mid": 233,
+   "n_low": 1394,
+   "p_success": 2.6,
+   "p_mid": 9.8,
+   "p_low": 58.7,
+   "median": 0,
+   "top": [
+    {
+     "appid": 292000,
+     "name": "No More Room in Hell 2",
+     "reviews": 10546,
+     "released": "2026-08-11",
+     "url": "https://store.steampowered.com/app/292000/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/292000/da8375b0cb25ccc012b0df1c9bf43be81c55faa8/capsule_231x87.jpg"
+    },
+    {
+     "appid": 3097300,
+     "name": "Creature Kitchen",
+     "reviews": 8813,
+     "released": "2026-02-06",
+     "url": "https://store.steampowered.com/app/3097300/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3097300/3386418d1f2846730b7456c6cd4721df42597848/capsule_231x87.jpg"
+    },
+    {
+     "appid": 3370870,
+     "name": "Berry Bury Berry",
+     "reviews": 7045,
+     "released": "2026-01-29",
+     "url": "https://store.steampowered.com/app/3370870/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3370870/14e893d4a56d439164f6ffd7c43960464d4dfa71/capsule_231x87.jpg"
+    }
+   ],
+   "pages": 24,
+   "truncated": false,
+   "window_days": 365,
+   "oldest": "2025-12-08",
+   "niche": 6.1,
+   "ranked": true
+  },
+  {
+   "name": "Psychological Horror",
+   "id": 1721,
+   "n": 1765,
+   "n_success": 59,
+   "n_mid": 211,
+   "n_low": 947,
+   "p_success": 3.3,
+   "p_mid": 12.0,
+   "p_low": 53.7,
+   "median": 0,
+   "top": [
+    {
+     "appid": 4001890,
+     "name": "How to Fish",
+     "reviews": 35552,
+     "released": "2026-08-20",
+     "url": "https://store.steampowered.com/app/4001890/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4001890/8f65bb2b78d37a9147aa79c970a51610e6955bf1/capsule_231x87.jpg"
+    },
+    {
+     "appid": 3897800,
+     "name": "Poker Night at the Inventory",
+     "reviews": 8360,
+     "released": "2026-03-05",
+     "url": "https://store.steampowered.com/app/3897800/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3897800/2180b4065487728370f100a654ad1fd12bfceb28/capsule_231x87.jpg"
+    },
+    {
+     "appid": 4164420,
+     "name": "My Winter Car",
+     "reviews": 7329,
+     "released": "2025-12-29",
+     "url": "https://store.steampowered.com/app/4164420/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4164420/eaa06f39647f66d7f3640e10c0024e090fa71c65/capsule_231x87.jpg"
+    }
+   ],
+   "pages": 18,
+   "truncated": false,
+   "window_days": 365,
+   "oldest": "2025-12-08",
+   "niche": 9.0,
+   "ranked": true
+  },
+  {
+   "name": "Survival Horror",
+   "id": 3978,
+   "n": 805,
+   "n_success": 20,
+   "n_mid": 68,
+   "n_low": 520,
+   "p_success": 2.5,
+   "p_mid": 8.4,
+   "p_low": 64.6,
+   "median": 0,
+   "top": [
+    {
+     "appid": 292000,
+     "name": "No More Room in Hell 2",
+     "reviews": 10546,
+     "released": "2026-08-11",
+     "url": "https://store.steampowered.com/app/292000/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/292000/da8375b0cb25ccc012b0df1c9bf43be81c55faa8/capsule_231x87.jpg"
+    },
+    {
+     "appid": 3645890,
+     "name": "GONE Fishing",
+     "reviews": 2461,
+     "released": "2026-10-20",
+     "url": "https://store.steampowered.com/app/3645890/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3645890/85d2c928ab2e4c703cc4c40f6451035fdac3988a/capsule_231x87_alt_assets_0.jpg"
+    },
+    {
+     "appid": 1575990,
+     "name": "Twisted Tower",
+     "reviews": 1928,
+     "released": "2026-08-18",
+     "url": "https://store.steampowered.com/app/1575990/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1575990/4154309e6f82c8a33e400d3fdd95b4bccae5d0f1/capsule_231x87.jpg"
+    }
+   ],
+   "pages": 9,
+   "truncated": false,
+   "window_days": 365,
+   "oldest": "2025-12-08",
+   "niche": 9.2,
+   "ranked": true
+  },
+  {
+   "name": "Visual Novel",
+   "id": 3799,
+   "n": 1129,
+   "n_success": 47,
+   "n_mid": 147,
+   "n_low": 612,
+   "p_success": 4.2,
+   "p_mid": 13.0,
+   "p_low": 54.2,
+   "median": 0,
+   "top": [
+    {
+     "appid": 4368350,
+     "name": "Silly Linguine Cat Simulator Deluxe Online",
+     "reviews": 5699,
+     "released": "2026-03-27",
+     "url": "https://store.steampowered.com/app/4368350/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4368350/6aaaaad8fc462b884a97c4fb4420d019938bed05/capsule_231x87.jpg"
+    },
+    {
+     "appid": 4113940,
+     "name": "Sovereign Tower",
+     "reviews": 2911,
+     "released": "2026-08-06",
+     "url": "https://store.steampowered.com/app/4113940/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4113940/08f713104c04740bb30f585787db8ae39b8372fe/capsule_231x87.jpg"
+    },
+    {
+     "appid": 4225940,
+     "name": "SIFU Kidnapped! Adventure in the Women's Kingdom",
+     "reviews": 2534,
+     "released": "2026-02-04",
+     "url": "https://store.steampowered.com/app/4225940/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4225940/bcb9255d240eddb100c002b13a3a3828a5d950a3/capsule_231x87.jpg"
+    }
+   ],
+   "pages": 12,
+   "truncated": false,
+   "window_days": 365,
+   "oldest": "2025-12-08",
+   "niche": 12.3,
+   "ranked": true
+  },
+  {
+   "name": "Dating Sim",
+   "id": 9551,
+   "n": 256,
+   "n_success": 27,
+   "n_mid": 59,
+   "n_low": 112,
+   "p_success": 10.5,
+   "p_mid": 23.0,
+   "p_low": 43.8,
+   "median": 15.5,
+   "top": [
+    {
+     "appid": 4225940,
+     "name": "SIFU Kidnapped! Adventure in the Women's Kingdom",
+     "reviews": 2534,
+     "released": "2026-02-04",
+     "url": "https://store.steampowered.com/app/4225940/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4225940/bcb9255d240eddb100c002b13a3a3828a5d950a3/capsule_231x87.jpg"
+    },
+    {
+     "appid": 4817620,
+     "name": "One Way Tickets",
+     "reviews": 1815,
+     "released": "2026-10-22",
+     "url": "https://store.steampowered.com/app/4817620/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4817620/3143637a05e79b73c13feba1842c27a2865f828f/capsule_231x87.jpg"
+    },
+    {
+     "appid": 3559510,
+     "name": "Capsule Lover",
+     "reviews": 1665,
+     "released": "2026-06-11",
+     "url": "https://store.steampowered.com/app/3559510/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3559510/12db32fc0f3a71163f181e004fe57db6320329c9/capsule_231x87.jpg"
+    }
+   ],
+   "pages": 3,
+   "truncated": false,
+   "window_days": 365,
+   "oldest": "2025-12-08",
+   "niche": 36.6,
+   "ranked": true
+  },
+  {
+   "name": "Interactive Fiction",
+   "id": 11014,
+   "n": 869,
+   "n_success": 32,
+   "n_mid": 93,
+   "n_low": 493,
+   "p_success": 3.7,
+   "p_mid": 10.7,
+   "p_low": 56.7,
+   "median": 0,
+   "top": [
+    {
+     "appid": 4515660,
+     "name": "Control, I'm Not Coming Back",
+     "reviews": 5874,
+     "released": "2026-05-29",
+     "url": "https://store.steampowered.com/app/4515660/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4515660/e745d6eff71e81a61d50d3dce60ca4fb67f5a6c8/capsule_231x87.jpg"
+    },
+    {
+     "appid": 2643390,
+     "name": "Star Trek: Voyager - Across the Unknown",
+     "reviews": 3326,
+     "released": "2026-02-18",
+     "url": "https://store.steampowered.com/app/2643390/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2643390/be41ff71b3f3d73566a3aec812615e4760c7111e/capsule_231x87.jpg"
+    },
+    {
+     "appid": 4113940,
+     "name": "Sovereign Tower",
+     "reviews": 2909,
+     "released": "2026-08-06",
+     "url": "https://store.steampowered.com/app/4113940/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4113940/08f713104c04740bb30f585787db8ae39b8372fe/capsule_231x87.jpg"
+    }
+   ],
+   "pages": 9,
+   "truncated": false,
+   "window_days": 365,
+   "oldest": "2025-12-08",
+   "niche": 11.4,
+   "ranked": true
+  },
+  {
+   "name": "Point & Click",
+   "id": 1698,
+   "n": 1335,
+   "n_success": 31,
+   "n_mid": 121,
+   "n_low": 809,
+   "p_success": 2.3,
+   "p_mid": 9.1,
+   "p_low": 60.6,
+   "median": 0,
+   "top": [
+    {
+     "appid": 4113940,
+     "name": "Sovereign Tower",
+     "reviews": 2909,
+     "released": "2026-08-06",
+     "url": "https://store.steampowered.com/app/4113940/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4113940/08f713104c04740bb30f585787db8ae39b8372fe/capsule_231x87.jpg"
+    },
+    {
+     "appid": 3224600,
+     "name": "Am I Nima",
+     "reviews": 2308,
+     "released": "2026-11-27",
+     "url": "https://store.steampowered.com/app/3224600/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3224600/f915f0c7efe298a1939f38ff832dbadf7750a496/capsule_231x87.jpg"
+    },
+    {
+     "appid": 2863680,
+     "name": "ZERO PARADES: Director's Cut",
+     "reviews": 2133,
+     "released": "2026-05-21",
+     "url": "https://store.steampowered.com/app/2863680/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2863680/dbd965660c4f878a779570ed144e420d932b999d/capsule_231x87.jpg"
+    }
+   ],
+   "pages": 14,
+   "truncated": false,
+   "window_days": 365,
+   "oldest": "2025-12-08",
+   "niche": 8.0,
+   "ranked": true
+  },
+  {
+   "name": "Hidden Object",
+   "id": 1738,
+   "n": 1030,
+   "n_success": 24,
+   "n_mid": 80,
+   "n_low": 599,
+   "p_success": 2.3,
+   "p_mid": 7.8,
+   "p_low": 58.2,
+   "median": 0.0,
+   "top": [
+    {
+     "appid": 4704690,
+     "name": "MECCHA CHAMELEON",
+     "reviews": 51949,
+     "released": "2026-06-09",
+     "url": "https://store.steampowered.com/app/4704690/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4704690/18d14b8bd834e30a6a25df5ccd7f0a6e644f1577/capsule_231x87.jpg"
+    },
+    {
+     "appid": 4197610,
+     "name": "Librarian: Tidy Up the Arcane Library!",
+     "reviews": 19335,
+     "released": "2026-04-30",
+     "url": "https://store.steampowered.com/app/4197610/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4197610/f0d3c0ed4a31473df3d912d95b63a1fcc7feef97/capsule_231x87.jpg"
+    },
+    {
+     "appid": 3687090,
+     "name": "Dice Hoarder",
+     "reviews": 2257,
+     "released": "2026-11-13",
+     "url": "https://store.steampowered.com/app/3687090/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3687090/964d9d9079d2ff53e6dd42560878f71b076db69b/capsule_231x87.jpg"
+    }
+   ],
+   "pages": 11,
+   "truncated": false,
+   "window_days": 365,
+   "oldest": "2025-12-08",
+   "niche": 7.7,
+   "ranked": true
+  },
+  {
+   "name": "Walking Simulator",
+   "id": 5900,
+   "n": 1022,
+   "n_success": 26,
+   "n_mid": 112,
+   "n_low": 532,
+   "p_success": 2.5,
+   "p_mid": 11.0,
+   "p_low": 52.1,
+   "median": 0.0,
+   "top": [
+    {
+     "appid": 1588550,
+     "name": "Cairn",
+     "reviews": 11342,
+     "released": "2026-01-29",
+     "url": "https://store.steampowered.com/app/1588550/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1588550/b46958afa6fe4a8da8329782be422284e184661b/capsule_231x87.jpg"
+    },
+    {
+     "appid": 4164420,
+     "name": "My Winter Car",
+     "reviews": 7329,
+     "released": "2025-12-29",
+     "url": "https://store.steampowered.com/app/4164420/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4164420/eaa06f39647f66d7f3640e10c0024e090fa71c65/capsule_231x87.jpg"
+    },
+    {
+     "appid": 4515660,
+     "name": "Control, I'm Not Coming Back",
+     "reviews": 5874,
+     "released": "2026-05-29",
+     "url": "https://store.steampowered.com/app/4515660/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4515660/e745d6eff71e81a61d50d3dce60ca4fb67f5a6c8/capsule_231x87.jpg"
+    }
+   ],
+   "pages": 11,
+   "truncated": false,
+   "window_days": 365,
+   "oldest": "2025-12-08",
+   "niche": 10.9,
+   "ranked": true
+  },
+  {
+   "name": "Survival",
+   "id": 1662,
+   "n": 1306,
+   "n_success": 41,
+   "n_mid": 123,
+   "n_low": 865,
+   "p_success": 3.1,
+   "p_mid": 9.4,
+   "p_low": 66.2,
+   "median": 0.0,
+   "top": [
+    {
+     "appid": 892970,
+     "name": "Valheim",
+     "reviews": 277132,
+     "released": "2026-09-09",
+     "url": "https://store.steampowered.com/app/892970/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/892970/cc4520a33c5a7c4d9d8df5f48598c0817d781514/capsule_231x87.jpg"
+    },
+    {
+     "appid": 1623730,
+     "name": "Palworld",
+     "reviews": 191363,
+     "released": "2026-07-09",
+     "url": "https://store.steampowered.com/app/1623730/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1623730/32c271413220da84016cd071b7cc8379538147d3/capsule_231x87.jpg"
+    },
+    {
+     "appid": 1203620,
+     "name": "Enshrouded",
+     "reviews": 56833,
+     "released": "2026-10-15",
+     "url": "https://store.steampowered.com/app/1203620/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1203620/8af4416eb10538ba60047c325789ded4c7f02681/capsule_231x87.jpg"
+    }
+   ],
+   "pages": 14,
+   "truncated": false,
+   "window_days": 365,
+   "oldest": "2025-12-08",
+   "niche": 8.3,
+   "ranked": true
+  },
+  {
+   "name": "Base Building",
+   "id": 7332,
+   "n": 628,
+   "n_success": 41,
+   "n_mid": 88,
+   "n_low": 372,
+   "p_success": 6.5,
+   "p_mid": 14.0,
+   "p_low": 59.2,
+   "median": 0.0,
+   "top": [
+    {
+     "appid": 892970,
+     "name": "Valheim",
+     "reviews": 277132,
+     "released": "2026-09-09",
+     "url": "https://store.steampowered.com/app/892970/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/892970/cc4520a33c5a7c4d9d8df5f48598c0817d781514/capsule_231x87.jpg"
+    },
+    {
+     "appid": 1623730,
+     "name": "Palworld",
+     "reviews": 191361,
+     "released": "2026-07-09",
+     "url": "https://store.steampowered.com/app/1623730/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1623730/32c271413220da84016cd071b7cc8379538147d3/capsule_231x87.jpg"
+    },
+    {
+     "appid": 1203620,
+     "name": "Enshrouded",
+     "reviews": 56833,
+     "released": "2026-10-15",
+     "url": "https://store.steampowered.com/app/1203620/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1203620/8af4416eb10538ba60047c325789ded4c7f02681/capsule_231x87.jpg"
+    }
+   ],
+   "pages": 7,
+   "truncated": false,
+   "window_days": 365,
+   "oldest": "2025-12-08",
+   "niche": 16.8,
+   "ranked": true
+  },
+  {
+   "name": "City Builder",
+   "id": 4328,
+   "n": 318,
+   "n_success": 19,
+   "n_mid": 48,
+   "n_low": 181,
+   "p_success": 6.0,
+   "p_mid": 15.1,
+   "p_low": 56.9,
+   "median": 0.0,
+   "top": [
+    {
+     "appid": 979110,
+     "name": "Space Haven",
+     "reviews": 6227,
+     "released": "2026-05-13",
+     "url": "https://store.steampowered.com/app/979110/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/979110/54abf3d574c310a2e73cd89734fb4cbd3b6a21ff/capsule_231x87.jpg"
+    },
+    {
+     "appid": 3115220,
+     "name": "Town to City",
+     "reviews": 4600,
+     "released": "2026-05-26",
+     "url": "https://store.steampowered.com/app/3115220/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3115220/afb81e9e9cd4cc5d942d9b50e3f4d99b541bca84/capsule_231x87.jpg"
+    },
+    {
+     "appid": 1465470,
+     "name": "The Crust",
+     "reviews": 2239,
+     "released": "2026-09-10",
+     "url": "https://store.steampowered.com/app/1465470/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1465470/4b8add3459634888908aabbacfb88035645503b7/capsule_231x87.jpg"
+    }
+   ],
+   "pages": 4,
+   "truncated": false,
+   "window_days": 365,
+   "oldest": "2025-12-08",
+   "niche": 22.6,
+   "ranked": true
+  },
+  {
+   "name": "Colony Sim",
+   "id": 220585,
+   "n": 204,
+   "n_success": 9,
+   "n_mid": 29,
+   "n_low": 119,
+   "p_success": 4.4,
+   "p_mid": 14.2,
+   "p_low": 58.3,
+   "median": 0.0,
+   "top": [
+    {
+     "appid": 979110,
+     "name": "Space Haven",
+     "reviews": 6227,
+     "released": "2026-05-13",
+     "url": "https://store.steampowered.com/app/979110/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/979110/54abf3d574c310a2e73cd89734fb4cbd3b6a21ff/capsule_231x87.jpg"
+    },
+    {
+     "appid": 1465470,
+     "name": "The Crust",
+     "reviews": 2239,
+     "released": "2026-09-10",
+     "url": "https://store.steampowered.com/app/1465470/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1465470/4b8add3459634888908aabbacfb88035645503b7/capsule_231x87.jpg"
+    },
+    {
+     "appid": 1857080,
+     "name": "The Last Starship",
+     "reviews": 1693,
+     "released": "2026-02-03",
+     "url": "https://store.steampowered.com/app/1857080/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1857080/a9dd7f8d10c19ee37ccfa47a44cf90023115d059/capsule_231x87.jpg"
+    }
+   ],
+   "pages": 3,
+   "truncated": false,
+   "window_days": 365,
+   "oldest": "2025-12-08",
+   "niche": 24.0,
+   "ranked": true
+  },
+  {
+   "name": "Management",
+   "id": 12472,
+   "n": 1958,
+   "n_success": 100,
+   "n_mid": 259,
+   "n_low": 1110,
+   "p_success": 5.1,
+   "p_mid": 13.2,
+   "p_low": 56.7,
+   "median": 0.0,
+   "top": [
+    {
+     "appid": 3070070,
+     "name": "TCG Card Shop Simulator",
+     "reviews": 35831,
+     "released": "2026-09-14",
+     "url": "https://store.steampowered.com/app/3070070/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3070070/b3dae7c79dfb4381561d0ee466dde3d2f41246c8/capsule_231x87.jpg"
+    },
+    {
+     "appid": 4019220,
+     "name": "Dressmaker",
+     "reviews": 23147,
+     "released": "2026-09-21",
+     "url": "https://store.steampowered.com/app/4019220/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4019220/7f07d1dd7a97e00694481ee7747940989dc5820c/capsule_231x87.jpg"
+    },
+    {
+     "appid": 3948120,
+     "name": "Scritchy Scratchy",
+     "reviews": 11316,
+     "released": "2026-03-18",
+     "url": "https://store.steampowered.com/app/3948120/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3948120/3d9dad2f02502bbe5c3d4b1566e5ee250d4a327f/capsule_231x87_alt_assets_0.jpg"
+    }
+   ],
+   "pages": 20,
+   "truncated": false,
+   "window_days": 365,
+   "oldest": "2025-12-08",
+   "niche": 9.3,
+   "ranked": true
+  },
+  {
+   "name": "Farming Sim",
+   "id": 87918,
+   "n": 297,
+   "n_success": 15,
+   "n_mid": 40,
+   "n_low": 170,
+   "p_success": 5.1,
+   "p_mid": 13.5,
+   "p_low": 57.2,
+   "median": 0,
+   "top": [
+    {
+     "appid": 3370870,
+     "name": "Berry Bury Berry",
+     "reviews": 7047,
+     "released": "2026-01-29",
+     "url": "https://store.steampowered.com/app/3370870/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3370870/14e893d4a56d439164f6ffd7c43960464d4dfa71/capsule_231x87.jpg"
+    },
+    {
+     "appid": 1805110,
+     "name": "Solarpunk™",
+     "reviews": 2162,
+     "released": "2026-06-08",
+     "url": "https://store.steampowered.com/app/1805110/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1805110/f02a4ef7e9fcee35e1ae091052930f0eb7a803da/capsule_231x87.jpg"
+    },
+    {
+     "appid": 2252680,
+     "name": "Farlands",
+     "reviews": 1691,
+     "released": "2026-07-16",
+     "url": "https://store.steampowered.com/app/2252680/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2252680/615c59e31bf094082cd5032059730a94a53d9f7b/capsule_231x87.jpg"
+    }
+   ],
+   "pages": 3,
+   "truncated": false,
+   "window_days": 365,
+   "oldest": "2025-12-10",
+   "niche": 20.6,
+   "ranked": true
+  },
+  {
+   "name": "Life Sim",
+   "id": 10235,
+   "n": 908,
+   "n_success": 36,
+   "n_mid": 130,
+   "n_low": 481,
+   "p_success": 4.0,
+   "p_mid": 14.3,
+   "p_low": 53.0,
+   "median": 0.0,
+   "top": [
+    {
+     "appid": 3070070,
+     "name": "TCG Card Shop Simulator",
+     "reviews": 35832,
+     "released": "2026-09-14",
+     "url": "https://store.steampowered.com/app/3070070/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3070070/b3dae7c79dfb4381561d0ee466dde3d2f41246c8/capsule_231x87.jpg"
+    },
+    {
+     "appid": 4019220,
+     "name": "Dressmaker",
+     "reviews": 23147,
+     "released": "2026-09-21",
+     "url": "https://store.steampowered.com/app/4019220/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4019220/7f07d1dd7a97e00694481ee7747940989dc5820c/capsule_231x87.jpg"
+    },
+    {
+     "appid": 1118520,
+     "name": "Paralives",
+     "reviews": 15552,
+     "released": "2026-05-25",
+     "url": "https://store.steampowered.com/app/1118520/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1118520/13d15d732cf142a4546bf749ef587e5e6e6acd64/capsule_231x87.jpg"
+    }
+   ],
+   "pages": 10,
+   "truncated": false,
+   "window_days": 365,
+   "oldest": "2025-12-08",
+   "niche": 14.9,
+   "ranked": true
+  },
+  {
+   "name": "Cozy",
+   "id": 97376,
+   "n": 1740,
+   "n_success": 63,
+   "n_mid": 180,
+   "n_low": 1081,
+   "p_success": 3.6,
+   "p_mid": 10.3,
+   "p_low": 62.1,
+   "median": 0.0,
+   "top": [
+    {
+     "appid": 4019220,
+     "name": "Dressmaker",
+     "reviews": 23147,
+     "released": "2026-09-21",
+     "url": "https://store.steampowered.com/app/4019220/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4019220/7f07d1dd7a97e00694481ee7747940989dc5820c/capsule_231x87.jpg"
+    },
+    {
+     "appid": 1118520,
+     "name": "Paralives",
+     "reviews": 15552,
+     "released": "2026-05-25",
+     "url": "https://store.steampowered.com/app/1118520/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1118520/13d15d732cf142a4546bf749ef587e5e6e6acd64/capsule_231x87.jpg"
+    },
+    {
+     "appid": 3097300,
+     "name": "Creature Kitchen",
+     "reviews": 8813,
+     "released": "2026-02-06",
+     "url": "https://store.steampowered.com/app/3097300/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3097300/3386418d1f2846730b7456c6cd4721df42597848/capsule_231x87.jpg"
+    }
+   ],
+   "pages": 18,
+   "truncated": false,
+   "window_days": 365,
+   "oldest": "2025-12-08",
+   "niche": 7.8,
+   "ranked": true
+  },
+  {
+   "name": "Automation",
+   "id": 255534,
+   "n": 925,
+   "n_success": 50,
+   "n_mid": 129,
+   "n_low": 550,
+   "p_success": 5.4,
+   "p_mid": 13.9,
+   "p_low": 59.5,
+   "median": 0,
+   "top": [
+    {
+     "appid": 1623730,
+     "name": "Palworld",
+     "reviews": 191363,
+     "released": "2026-07-09",
+     "url": "https://store.steampowered.com/app/1623730/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1623730/32c271413220da84016cd071b7cc8379538147d3/capsule_231x87.jpg"
+    },
+    {
+     "appid": 2162800,
+     "name": "shapez 2 - Factory",
+     "reviews": 9488,
+     "released": "2026-04-23",
+     "url": "https://store.steampowered.com/app/2162800/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2162800/5cdaa9e8359c7c39de9b96aeba814616c59641cb/capsule_231x87.jpg"
+    },
+    {
+     "appid": 5335510,
+     "name": "Moon Sweepers",
+     "reviews": 9390,
+     "released": "2026-10-23",
+     "url": "https://store.steampowered.com/app/5335510/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5335510/86fae70046ddca14dc1d44312c5eeb310081eb81/capsule_231x87.jpg"
+    }
+   ],
+   "pages": 10,
+   "truncated": false,
+   "window_days": 365,
+   "oldest": "2025-12-09",
+   "niche": 14.4,
+   "ranked": true
+  },
+  {
+   "name": "Incremental",
+   "id": 560542,
+   "n": 1995,
+   "n_success": 81,
+   "n_mid": 232,
+   "n_low": 1166,
+   "p_success": 4.1,
+   "p_mid": 11.6,
+   "p_low": 58.4,
+   "median": 0,
+   "top": [
+    {
+     "appid": 3678970,
+     "name": "TBH: Task Bar Hero",
+     "reviews": 15289,
+     "released": "2026-05-27",
+     "url": "https://store.steampowered.com/app/3678970/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3678970/124cbad7c55f19814d0b8f019e06e5a50b8c6337/capsule_231x87.jpg"
+    },
+    {
+     "appid": 3948120,
+     "name": "Scritchy Scratchy",
+     "reviews": 11316,
+     "released": "2026-03-18",
+     "url": "https://store.steampowered.com/app/3948120/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3948120/3d9dad2f02502bbe5c3d4b1566e5ee250d4a327f/capsule_231x87_alt_assets_0.jpg"
+    },
+    {
+     "appid": 5335510,
+     "name": "Moon Sweepers",
+     "reviews": 9394,
+     "released": "2026-10-23",
+     "url": "https://store.steampowered.com/app/5335510/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5335510/86fae70046ddca14dc1d44312c5eeb310081eb81/capsule_231x87.jpg"
+    }
+   ],
+   "pages": 20,
+   "truncated": false,
+   "window_days": 365,
+   "oldest": "2025-12-08",
+   "niche": 8.1,
+   "ranked": true
+  },
+  {
+   "name": "Bullet Hell",
+   "id": 4885,
+   "n": 1006,
+   "n_success": 17,
+   "n_mid": 56,
+   "n_low": 728,
+   "p_success": 1.7,
+   "p_mid": 5.6,
+   "p_low": 72.4,
+   "median": 0.0,
+   "top": [
+    {
+     "appid": 2163330,
+     "name": "Yet Another Zombie Survivors",
+     "reviews": 6275,
+     "released": "2026-08-20",
+     "url": "https://store.steampowered.com/app/2163330/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2163330/765e6898cbb4faffa34991912775d813be58cc56/capsule_231x87.jpg"
+    },
+    {
+     "appid": 3669620,
+     "name": "Warhammer Survivors",
+     "reviews": 4009,
+     "released": "2026-11-10",
+     "url": "https://store.steampowered.com/app/3669620/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3669620/10d13658e3bbef16b8bbcef51aa6965377be1359/capsule_231x87.jpg"
+    },
+    {
+     "appid": 4957110,
+     "name": "群侠传：幸存者",
+     "reviews": 3261,
+     "released": "2026-08-11",
+     "url": "https://store.steampowered.com/app/4957110/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4957110/c6de1ede9cf87ceac56fc8181149131b919a30b1/capsule_231x87.jpg"
+    }
+   ],
+   "pages": 11,
+   "truncated": false,
+   "window_days": 365,
+   "oldest": "2025-12-09",
+   "niche": 5.6,
+   "ranked": true
+  },
+  {
+   "name": "Shoot 'Em Up",
+   "id": 4255,
+   "n": 482,
+   "n_success": 6,
+   "n_mid": 19,
+   "n_low": 368,
+   "p_success": 1.2,
+   "p_mid": 3.9,
+   "p_low": 76.3,
+   "median": 0.0,
+   "top": [
+    {
+     "appid": 4659620,
+     "name": "Touhou Koumakyou: New Classic - the Embodiment of Scarlet Devil",
+     "reviews": 2390,
+     "released": "2026-09-09",
+     "url": "https://store.steampowered.com/app/4659620/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4659620/7b2f7f9e439f377ebbe8126d0aa156dbb2c315d1/capsule_231x87.jpg"
+    },
+    {
+     "appid": 3385970,
+     "name": "Beyond Sandbox",
+     "reviews": 1289,
+     "released": "2026-04-27",
+     "url": "https://store.steampowered.com/app/3385970/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3385970/b407f4d961a19dc915e305cfd4c4c58abd982cc2/capsule_231x87.jpg"
+    },
+    {
+     "appid": 3739580,
+     "name": "KORRIDOR",
+     "reviews": 925,
+     "released": "2026-11-18",
+     "url": "https://store.steampowered.com/app/3739580/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3739580/282a472fddb8bff59d495bd579ea50a1e178b909/capsule_231x87.jpg"
+    }
+   ],
+   "pages": 5,
+   "truncated": false,
+   "window_days": 365,
+   "oldest": "2025-12-08",
+   "niche": 5.1,
+   "ranked": true
+  },
+  {
+   "name": "Rhythm",
+   "id": 1752,
+   "n": 270,
+   "n_success": 8,
+   "n_mid": 28,
+   "n_low": 178,
+   "p_success": 3.0,
+   "p_mid": 10.4,
+   "p_low": 65.9,
+   "median": 0.0,
+   "top": [
+    {
+     "appid": 2914150,
+     "name": "Yunyun Syndrome!? Rhythm Psychosis",
+     "reviews": 1861,
+     "released": "2026-04-23",
+     "url": "https://store.steampowered.com/app/2914150/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2914150/28b42dfbb26fe6437e647e6acaf0b5f522eaff25/capsule_231x87.jpg"
+    },
+    {
+     "appid": 2250500,
+     "name": "Rhythia",
+     "reviews": 1838,
+     "released": "2026-02-20",
+     "url": "https://store.steampowered.com/app/2250500/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2250500/bc5c499692e9f7c406fcb7bbcfb77a77348eef16/capsule_231x87.jpg"
+    },
+    {
+     "appid": 440310,
+     "name": "Afterbeat (Project Arrhythmia)",
+     "reviews": 1826,
+     "released": "2026-10-08",
+     "url": "https://store.steampowered.com/app/440310/",
+     "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/440310/75c6770f149a66d433c44ac93c145dfa80833703/capsule_231x87.jpg"
+    }
+   ],
+   "pages": 3,
+   "truncated": false,
+   "window_days": 365,
+   "oldest": "2025-12-09",
+   "niche": 16.3,
+   "ranked": true
+  }
+ ],
+ "generated": "2026-12-07 13:06"
+}
