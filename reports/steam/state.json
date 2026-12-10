@@ -1,38 +1,38 @@
 {
  "tag:Casual": {
   "name": "Casual",
-  "n": 44,
-  "date": "2026-12-09",
+  "n": 45,
+  "date": "2026-12-10",
   "since": "2026-10-21"
  },
  "tag:Simulation": {
   "name": "Simulation",
-  "n": 44,
-  "date": "2026-12-09",
+  "n": 45,
+  "date": "2026-12-10",
   "since": "2026-10-21"
  },
  "tag:Action": {
   "name": "Action",
-  "n": 44,
-  "date": "2026-12-09",
+  "n": 45,
+  "date": "2026-12-10",
   "since": "2026-10-21"
  },
  "tag:Strategy": {
   "name": "Strategy",
-  "n": 44,
-  "date": "2026-12-09",
+  "n": 45,
+  "date": "2026-12-10",
   "since": "2026-10-21"
  },
  "tag:Adventure": {
   "name": "Adventure",
-  "n": 44,
-  "date": "2026-12-09",
+  "n": 45,
+  "date": "2026-12-10",
   "since": "2026-10-21"
  },
  "tag:Early Access": {
   "name": "Early Access",
-  "n": 44,
-  "date": "2026-12-09",
+  "n": 45,
+  "date": "2026-12-10",
   "since": "2026-10-21"
  },
  "tag:Racing": {
@@ -55,8 +55,8 @@
  },
  "tag:Management": {
   "name": "Management",
-  "n": 2,
-  "date": "2026-12-09",
+  "n": 3,
+  "date": "2026-12-10",
   "since": "2026-12-08"
  },
  "tag:Action Roguelike": {
@@ -67,15 +67,15 @@
  },
  "tag:Multiplayer": {
   "name": "Multiplayer",
-  "n": 8,
-  "date": "2026-12-09",
+  "n": 9,
+  "date": "2026-12-10",
   "since": "2026-12-01"
  },
  "pick": {
-  "name": "Firestone – Idle Clicker Online RPG",
+  "name": "Touhou Koumakyou: New Classic - the Embodiment of Scarlet Devil",
   "n": 1,
-  "date": "2026-12-09",
-  "since": "2026-12-09"
+  "date": "2026-12-10",
+  "since": "2026-12-10"
  },
  "tag:RPG": {
   "name": "RPG",
@@ -98,8 +98,8 @@
  "tag:Co-op": {
   "name": "Co-op",
   "n": 1,
-  "date": "2026-12-08",
-  "since": "2026-12-08"
+  "date": "2026-12-10",
+  "since": "2026-12-10"
  },
  "tag:Online Co-Op": {
   "name": "Online Co-Op",
@@ -271,8 +271,8 @@
  },
  "tag:Incremental": {
   "name": "Incremental",
-  "n": 1,
-  "date": "2026-12-09",
+  "n": 2,
+  "date": "2026-12-10",
   "since": "2026-12-09"
  },
  "tag:Relaxing": {
@@ -328,5 +328,17 @@
   "n": 1,
   "date": "2026-12-03",
   "since": "2026-12-03"
+ },
+ "tag:Automation": {
+  "name": "Automation",
+  "n": 1,
+  "date": "2026-12-10",
+  "since": "2026-12-10"
+ },
+ "tag:Funny": {
+  "name": "Funny",
+  "n": 1,
+  "date": "2026-12-10",
+  "since": "2026-12-10"
  }
 }
