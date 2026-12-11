@@ -1,0 +1,3247 @@
+{
+ "date": "2026-12-11",
+ "profile": {
+  "dimensions": [
+   "2D",
+   "3D"
+  ],
+  "engines": [
+   "Unity"
+  ],
+  "exclude_tags": [
+   "Dating Sim",
+   "Otome",
+   "Romance",
+   "Visual Novel"
+  ],
+  "prefer_tags": [],
+  "max_price_usd": 20,
+  "max_playtime_hours": 15,
+  "exclude_multiplayer": true,
+  "watchlist": {
+   "steam": [],
+   "itch": []
+  },
+  "min_reviews_for_signal": 20
+ },
+ "platforms": {
+  "steam": {
+   "platform": "steam",
+   "platform_ko": "Steam 인디",
+   "round": 46,
+   "has_prev": true,
+   "top": [
+    {
+     "platform": "steam",
+     "id": "3797790",
+     "name": "Abyssal Lapidary",
+     "url": "https://store.steampowered.com/app/3797790/",
+     "line": "New & Trending 91→9위 ▲82 · 리뷰 261(+231) · 동접 6,622(+34.1%) · $17.99 −12%",
+     "badges": [
+      "신작",
+      "할인 12%"
+     ],
+     "sub": "Light Worm · RPG, Simulation",
+     "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3797790/0317f192a4788b0e304605f2c5eae13b04deb011/header.jpg?t=1796886060",
+     "thumb_bg": null,
+     "score": 139.1,
+     "same": "공용 선정과 동일",
+     "facts": [
+      "RPG · Simulation",
+      "$17.99",
+      "플레이 시간 미상",
+      "퍼블리셔 있음",
+      "신작"
+     ],
+     "tags": [],
+     "reviews": 261,
+     "d1": 231,
+     "age": 2,
+     "new": true
+    },
+    {
+     "platform": "steam",
+     "id": "2659460",
+     "name": "Blood of Rome",
+     "url": "https://store.steampowered.com/app/2659460/",
+     "line": "New & Trending 94→72위 ▲22 · 리뷰 289(+86) · 2일 +201 · 동접 742(−10.6%) · $9.99 −10%",
+     "badges": [
+      "신작",
+      "셀프 퍼블리싱",
+      "데모",
+      "할인 10%"
+     ],
+     "sub": "Pixelatus · Action, RPG, Strategy",
+     "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2659460/0800d4eae4fff319e49940c3dc4f943f8f47df1e/header.jpg?t=1796723620",
+     "thumb_bg": null,
+     "score": 78.1,
+     "same": null,
+     "facts": [
+      "Action · RPG · Strategy",
+      "$9.99",
+      "플레이 시간 미상",
+      "데모 있음",
+      "셀프 퍼블리싱",
+      "신작"
+     ],
+     "tags": [
+      "Pixel Graphics"
+     ],
+     "reviews": 289,
+     "d1": 86,
+     "age": 3,
+     "new": true
+    },
+    {
+     "platform": "steam",
+     "id": "2103140",
+     "name": "Magicraft",
+     "url": "https://store.steampowered.com/app/2103140/",
+     "line": "Top Sellers 94→28위 ▲66 · 리뷰 15,346(+2) · 동접 2,163(+178.7%) · $15.99 −30%",
+     "badges": [
+      "데모",
+      "할인 30%"
+     ],
+     "sub": "Wave Games · Action Roguelike, Rogue-lite, Bullet Hell",
+     "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2103140/c67d87d288165604423bcac5f3857d555f9dabd9/header.jpg?t=1796890202",
+     "thumb_bg": null,
+     "score": 68.2,
+     "same": "공용 큰 폭 변화와 동일",
+     "facts": [
+      "Action Roguelike · Rogue-lite · Bullet Hell",
+      "$15.99",
+      "평균 5.1시간",
+      "데모 있음",
+      "퍼블리셔 있음"
+     ],
+     "tags": [
+      "Action Roguelike",
+      "Rogue-lite",
+      "Bullet Hell",
+      "Looter Shooter",
+      "Rogue-like"
+     ],
+     "reviews": 15346,
+     "d1": 2,
+     "age": 770,
+     "new": false
+    }
+   ],
+   "pushed": [],
+   "why": "",
+   "same_as_public": false,
+   "scatter": [
+    {
+     "name": "Drunken Goddess Reflux",
+     "platform": "steam",
+     "price_usd": 4.99,
+     "playtime_h": 3.2,
+     "reviews": 6994,
+     "top": 0
+    },
+    {
+     "name": "Abyssal Lapidary",
+     "platform": "steam",
+     "price_usd": 17.99,
+     "playtime_h": null,
+     "reviews": 261,
+     "top": 1
+    },
+    {
+     "name": "Dressmaker",
+     "platform": "steam",
+     "price_usd": 14.99,
+     "playtime_h": 2.6,
+     "reviews": 23673,
+     "top": 0
+    },
+    {
+     "name": "Lost Bitcoin",
+     "platform": "steam",
+     "price_usd": 7.99,
+     "playtime_h": 8.5,
+     "reviews": 1409,
+     "top": 0
+    },
+    {
+     "name": "Touhou Koumakyou: New Classic - the Embodiment of Scarlet Devil",
+     "platform": "steam",
+     "price_usd": 0.0,
+     "playtime_h": 1.0,
+     "reviews": 4663,
+     "top": 0
+    },
+    {
+     "name": "Magicraft",
+     "platform": "steam",
+     "price_usd": 15.99,
+     "playtime_h": 5.1,
+     "reviews": 15346,
+     "top": 3
+    },
+    {
+     "name": "Blood of Rome",
+     "platform": "steam",
+     "price_usd": 9.99,
+     "playtime_h": null,
+     "reviews": 289,
+     "top": 2
+    },
+    {
+     "name": "MAR: Millions Are Rising",
+     "platform": "steam",
+     "price_usd": 7.99,
+     "playtime_h": null,
+     "reviews": 142,
+     "top": 0
+    },
+    {
+     "name": "Unharvest",
+     "platform": "steam",
+     "price_usd": 6.99,
+     "playtime_h": 2.9,
+     "reviews": 963,
+     "top": 0
+    },
+    {
+     "name": "Potato Please",
+     "platform": "steam",
+     "price_usd": 9.99,
+     "playtime_h": 1.8,
+     "reviews": 1815,
+     "top": 0
+    },
+    {
+     "name": "ReStory: Chill Electronics Repairs",
+     "platform": "steam",
+     "price_usd": 19.99,
+     "playtime_h": 10.3,
+     "reviews": 8713,
+     "top": 0
+    },
+    {
+     "name": "Zombies Aren't Real",
+     "platform": "steam",
+     "price_usd": 9.99,
+     "playtime_h": 4.0,
+     "reviews": 3586,
+     "top": 0
+    },
+    {
+     "name": "The Regreening",
+     "platform": "steam",
+     "price_usd": 15.99,
+     "playtime_h": null,
+     "reviews": 142,
+     "top": 0
+    },
+    {
+     "name": "Reshine",
+     "platform": "steam",
+     "price_usd": 9.99,
+     "playtime_h": 3.0,
+     "reviews": 1064,
+     "top": 0
+    },
+    {
+     "name": "REPLACED",
+     "platform": "steam",
+     "price_usd": 19.99,
+     "playtime_h": null,
+     "reviews": 10930,
+     "top": 0
+    },
+    {
+     "name": "Shroom and Gloom",
+     "platform": "steam",
+     "price_usd": 14.99,
+     "playtime_h": null,
+     "reviews": 1898,
+     "top": 0
+    },
+    {
+     "name": "That Damn Grass",
+     "platform": "steam",
+     "price_usd": 4.99,
+     "playtime_h": null,
+     "reviews": 23,
+     "top": 0
+    },
+    {
+     "name": "Rift of the NecroDancer",
+     "platform": "steam",
+     "price_usd": 19.99,
+     "playtime_h": 0.2,
+     "reviews": 3196,
+     "top": 0
+    },
+    {
+     "name": "SEND MORE MEN",
+     "platform": "steam",
+     "price_usd": 9.99,
+     "playtime_h": null,
+     "reviews": 54,
+     "top": 0
+    },
+    {
+     "name": "Slotbound",
+     "platform": "steam",
+     "price_usd": 9.99,
+     "playtime_h": 9.1,
+     "reviews": 717,
+     "top": 0
+    },
+    {
+     "name": "Bills Must Be Paid",
+     "platform": "steam",
+     "price_usd": 6.99,
+     "playtime_h": 3.4,
+     "reviews": 7693,
+     "top": 0
+    },
+    {
+     "name": "PAPERWORKS",
+     "platform": "steam",
+     "price_usd": 9.99,
+     "playtime_h": null,
+     "reviews": 20,
+     "top": 0
+    },
+    {
+     "name": "World League Football",
+     "platform": "steam",
+     "price_usd": 16.99,
+     "playtime_h": null,
+     "reviews": 176,
+     "top": 0
+    },
+    {
+     "name": "Find The Needle",
+     "platform": "steam",
+     "price_usd": 14.99,
+     "playtime_h": null,
+     "reviews": 1361,
+     "top": 0
+    },
+    {
+     "name": "A Wasteland Full of Cats",
+     "platform": "steam",
+     "price_usd": 8.99,
+     "playtime_h": null,
+     "reviews": 68,
+     "top": 0
+    },
+    {
+     "name": "Can 'Em All",
+     "platform": "steam",
+     "price_usd": 6.99,
+     "playtime_h": 5.7,
+     "reviews": 3330,
+     "top": 0
+    },
+    {
+     "name": "REKA",
+     "platform": "steam",
+     "price_usd": 19.99,
+     "playtime_h": null,
+     "reviews": 3783,
+     "top": 0
+    },
+    {
+     "name": "NowLoading Forever",
+     "platform": "steam",
+     "price_usd": 4.99,
+     "playtime_h": null,
+     "reviews": 14,
+     "top": 0
+    },
+    {
+     "name": "Cash & Stash: A Vaultkeeper Story",
+     "platform": "steam",
+     "price_usd": 8.99,
+     "playtime_h": null,
+     "reviews": null,
+     "top": 0
+    },
+    {
+     "name": "TCG Card Shop Simulator",
+     "platform": "steam",
+     "price_usd": 19.99,
+     "playtime_h": 3.1,
+     "reviews": 35854,
+     "top": 0
+    },
+    {
+     "name": "CRYMELIGHT",
+     "platform": "steam",
+     "price_usd": 19.99,
+     "playtime_h": 3.2,
+     "reviews": 265,
+     "top": 0
+    },
+    {
+     "name": "Dice Hoarder",
+     "platform": "steam",
+     "price_usd": 5.99,
+     "playtime_h": 2.5,
+     "reviews": 2358,
+     "top": 0
+    },
+    {
+     "name": "Navigator Project",
+     "platform": "steam",
+     "price_usd": 13.99,
+     "playtime_h": null,
+     "reviews": 175,
+     "top": 0
+    },
+    {
+     "name": "Alchemy Factory",
+     "platform": "steam",
+     "price_usd": 17.99,
+     "playtime_h": 9.9,
+     "reviews": 2896,
+     "top": 0
+    },
+    {
+     "name": "Muri: Wildwoods",
+     "platform": "steam",
+     "price_usd": 16.99,
+     "playtime_h": null,
+     "reviews": 195,
+     "top": 0
+    },
+    {
+     "name": "Magical Princess",
+     "platform": "steam",
+     "price_usd": 14.99,
+     "playtime_h": 8.2,
+     "reviews": 1223,
+     "top": 0
+    },
+    {
+     "name": "DUNGEON SLASHER",
+     "platform": "steam",
+     "price_usd": 0.0,
+     "playtime_h": null,
+     "reviews": 604,
+     "top": 0
+    },
+    {
+     "name": "ForgeTax",
+     "platform": "steam",
+     "price_usd": 2.99,
+     "playtime_h": 2.8,
+     "reviews": 209,
+     "top": 0
+    },
+    {
+     "name": "Warhammer Survivors",
+     "platform": "steam",
+     "price_usd": 7.99,
+     "playtime_h": 11.4,
+     "reviews": 4070,
+     "top": 0
+    },
+    {
+     "name": "One More Lawn",
+     "platform": "steam",
+     "price_usd": 6.99,
+     "playtime_h": 1.9,
+     "reviews": 2036,
+     "top": 0
+    },
+    {
+     "name": "Book Nook",
+     "platform": "steam",
+     "price_usd": 9.99,
+     "playtime_h": 4.0,
+     "reviews": 390,
+     "top": 0
+    },
+    {
+     "name": "Mik",
+     "platform": "steam",
+     "price_usd": 9.99,
+     "playtime_h": null,
+     "reviews": 220,
+     "top": 0
+    },
+    {
+     "name": "No, I'm not a Human",
+     "platform": "steam",
+     "price_usd": 14.99,
+     "playtime_h": null,
+     "reviews": 10495,
+     "top": 0
+    },
+    {
+     "name": "Novice Dungeon Master",
+     "platform": "steam",
+     "price_usd": 11.99,
+     "playtime_h": 0.1,
+     "reviews": 122,
+     "top": 0
+    },
+    {
+     "name": "IAFT Fear Diagnosis",
+     "platform": "steam",
+     "price_usd": 3.99,
+     "playtime_h": null,
+     "reviews": 80,
+     "top": 0
+    },
+    {
+     "name": "Oomi’s Nook",
+     "platform": "steam",
+     "price_usd": 9.99,
+     "playtime_h": null,
+     "reviews": 119,
+     "top": 0
+    },
+    {
+     "name": "Juufuutei Raden™'s Guide for Pixel Museum",
+     "platform": "steam",
+     "price_usd": 19.99,
+     "playtime_h": null,
+     "reviews": 13,
+     "top": 0
+    },
+    {
+     "name": "Winter Whiskers",
+     "platform": "steam",
+     "price_usd": 5.99,
+     "playtime_h": null,
+     "reviews": 46,
+     "top": 0
+    }
+   ],
+   "public": {
+    "pick": "Abyssal Lapidary",
+    "headline": [
+     "Abyssal Lapidary",
+     "Magicraft",
+     "Lost Bitcoin"
+    ],
+    "top3": [
+     "Abyssal Lapidary",
+     "Magicraft",
+     "RV There Yet?"
+    ]
+   },
+   "counts": {
+    "body": 100,
+    "mine": 48,
+    "cands": 15
+   },
+   "fail_line": "Multiplayer 37 · 정가 15 · 태그 6 · 플레이 5",
+   "pool": [
+    {
+     "platform": "steam",
+     "id": "4150720",
+     "name": "Drunken Goddess Reflux",
+     "url": "https://store.steampowered.com/app/4150720/",
+     "reviews": 6994,
+     "d1": 1751,
+     "age": 3,
+     "tags": []
+    },
+    {
+     "platform": "steam",
+     "id": "3797790",
+     "name": "Abyssal Lapidary",
+     "url": "https://store.steampowered.com/app/3797790/",
+     "reviews": 261,
+     "d1": 231,
+     "age": 2,
+     "tags": []
+    },
+    {
+     "platform": "steam",
+     "id": "4019220",
+     "name": "Dressmaker",
+     "url": "https://store.steampowered.com/app/4019220/",
+     "reviews": 23673,
+     "d1": 111,
+     "age": 81,
+     "tags": []
+    },
+    {
+     "platform": "steam",
+     "id": "5427110",
+     "name": "Lost Bitcoin",
+     "url": "https://store.steampowered.com/app/5427110/",
+     "reviews": 1409,
+     "d1": 138,
+     "age": 7,
+     "tags": []
+    },
+    {
+     "platform": "steam",
+     "id": "2659460",
+     "name": "Blood of Rome",
+     "url": "https://store.steampowered.com/app/2659460/",
+     "reviews": 289,
+     "d1": 86,
+     "age": 3,
+     "tags": [
+      "Pixel Graphics"
+     ]
+    },
+    {
+     "platform": "steam",
+     "id": "5167550",
+     "name": "MAR: Millions Are Rising",
+     "url": "https://store.steampowered.com/app/5167550/",
+     "reviews": 142,
+     "d1": 72,
+     "age": 2,
+     "tags": []
+    },
+    {
+     "platform": "steam",
+     "id": "5138990",
+     "name": "Unharvest",
+     "url": "https://store.steampowered.com/app/5138990/",
+     "reviews": 963,
+     "d1": 104,
+     "age": 4,
+     "tags": []
+    },
+    {
+     "platform": "steam",
+     "id": "5266240",
+     "name": "Potato Please",
+     "url": "https://store.steampowered.com/app/5266240/",
+     "reviews": 1815,
+     "d1": 9,
+     "age": 38,
+     "tags": [
+      "Simulation",
+      "Incremental",
+      "First-Person",
+      "Relaxing"
+     ]
+    },
+    {
+     "platform": "steam",
+     "id": "5185890",
+     "name": "Zombies Aren't Real",
+     "url": "https://store.steampowered.com/app/5185890/",
+     "reviews": 3586,
+     "d1": 24,
+     "age": 28,
+     "tags": []
+    },
+    {
+     "platform": "steam",
+     "id": "3419080",
+     "name": "The Regreening",
+     "url": "https://store.steampowered.com/app/3419080/",
+     "reviews": 142,
+     "d1": 29,
+     "age": 6,
+     "tags": []
+    },
+    {
+     "platform": "steam",
+     "id": "4253570",
+     "name": "Reshine",
+     "url": "https://store.steampowered.com/app/4253570/",
+     "reviews": 1064,
+     "d1": 24,
+     "age": 15,
+     "tags": []
+    },
+    {
+     "platform": "steam",
+     "id": "5355460",
+     "name": "That Damn Grass",
+     "url": "https://store.steampowered.com/app/5355460/",
+     "reviews": 23,
+     "d1": null,
+     "age": 1,
+     "tags": []
+    },
+    {
+     "platform": "steam",
+     "id": "5571410",
+     "name": "SEND MORE MEN",
+     "url": "https://store.steampowered.com/app/5571410/",
+     "reviews": 54,
+     "d1": null,
+     "age": 1,
+     "tags": []
+    },
+    {
+     "platform": "steam",
+     "id": "4459590",
+     "name": "Slotbound",
+     "url": "https://store.steampowered.com/app/4459590/",
+     "reviews": 717,
+     "d1": 6,
+     "age": 29,
+     "tags": [
+      "Strategy",
+      "Artificial Intelligence",
+      "Auto Battler",
+      "Rogue-like"
+     ]
+    },
+    {
+     "platform": "steam",
+     "id": "5353570",
+     "name": "PAPERWORKS",
+     "url": "https://store.steampowered.com/app/5353570/",
+     "reviews": 20,
+     "d1": null,
+     "age": 1,
+     "tags": []
+    },
+    {
+     "platform": "steam",
+     "id": "5484940",
+     "name": "World League Football",
+     "url": "https://store.steampowered.com/app/5484940/",
+     "reviews": 176,
+     "d1": 100,
+     "age": 2,
+     "tags": []
+    },
+    {
+     "platform": "steam",
+     "id": "5160800",
+     "name": "Find The Needle",
+     "url": "https://store.steampowered.com/app/5160800/",
+     "reviews": 1361,
+     "d1": 3,
+     "age": 35,
+     "tags": [
+      "Simulation",
+      "Incremental",
+      "Automation",
+      "Physics"
+     ]
+    },
+    {
+     "platform": "steam",
+     "id": "5401810",
+     "name": "A Wasteland Full of Cats",
+     "url": "https://store.steampowered.com/app/5401810/",
+     "reviews": 68,
+     "d1": 45,
+     "age": 2,
+     "tags": []
+    },
+    {
+     "platform": "steam",
+     "id": "5133900",
+     "name": "Can 'Em All",
+     "url": "https://store.steampowered.com/app/5133900/",
+     "reviews": 3330,
+     "d1": 21,
+     "age": 42,
+     "tags": [
+      "Simulation",
+      "Incremental",
+      "Action",
+      "Strategy"
+     ]
+    },
+    {
+     "platform": "steam",
+     "id": "1737870",
+     "name": "REKA",
+     "url": "https://store.steampowered.com/app/1737870/",
+     "reviews": 3783,
+     "d1": 0,
+     "age": 46,
+     "tags": [
+      "Building",
+      "Character Customization",
+      "Exploration",
+      "Magic"
+     ]
+    },
+    {
+     "platform": "steam",
+     "id": "4731230",
+     "name": "NowLoading Forever",
+     "url": "https://store.steampowered.com/app/4731230/",
+     "reviews": 14,
+     "d1": null,
+     "age": 1,
+     "tags": []
+    },
+    {
+     "platform": "steam",
+     "id": "5182680",
+     "name": "Cash & Stash: A Vaultkeeper Story",
+     "url": "https://store.steampowered.com/app/5182680/",
+     "reviews": null,
+     "d1": null,
+     "age": 1,
+     "tags": []
+    },
+    {
+     "platform": "steam",
+     "id": "3070070",
+     "name": "TCG Card Shop Simulator",
+     "url": "https://store.steampowered.com/app/3070070/",
+     "reviews": 35854,
+     "d1": 5,
+     "age": 88,
+     "tags": [
+      "Simulation",
+      "Management",
+      "Economy",
+      "Collectathon"
+     ]
+    },
+    {
+     "platform": "steam",
+     "id": "3891160",
+     "name": "CRYMELIGHT",
+     "url": "https://store.steampowered.com/app/3891160/",
+     "reviews": 265,
+     "d1": 6,
+     "age": 10,
+     "tags": []
+    },
+    {
+     "platform": "steam",
+     "id": "3687090",
+     "name": "Dice Hoarder",
+     "url": "https://store.steampowered.com/app/3687090/",
+     "reviews": 2358,
+     "d1": 22,
+     "age": 28,
+     "tags": [
+      "Organizing",
+      "Relaxing",
+      "Collectathon",
+      "Cozy"
+     ]
+    },
+    {
+     "platform": "steam",
+     "id": "3123420",
+     "name": "Navigator Project",
+     "url": "https://store.steampowered.com/app/3123420/",
+     "reviews": 175,
+     "d1": 53,
+     "age": 3,
+     "tags": []
+    },
+    {
+     "platform": "steam",
+     "id": "3284200",
+     "name": "Muri: Wildwoods",
+     "url": "https://store.steampowered.com/app/3284200/",
+     "reviews": 195,
+     "d1": 37,
+     "age": 4,
+     "tags": []
+    },
+    {
+     "platform": "steam",
+     "id": "5245810",
+     "name": "ForgeTax",
+     "url": "https://store.steampowered.com/app/5245810/",
+     "reviews": 209,
+     "d1": 0,
+     "age": 73,
+     "tags": []
+    },
+    {
+     "platform": "steam",
+     "id": "3669620",
+     "name": "Warhammer Survivors",
+     "url": "https://store.steampowered.com/app/3669620/",
+     "reviews": 4070,
+     "d1": 12,
+     "age": 31,
+     "tags": [
+      "Bullet Heaven",
+      "Action",
+      "Rogue-like",
+      "Action Roguelike"
+     ]
+    },
+    {
+     "platform": "steam",
+     "id": "5378110",
+     "name": "One More Lawn",
+     "url": "https://store.steampowered.com/app/5378110/",
+     "reviews": 2036,
+     "d1": 4,
+     "age": 29,
+     "tags": []
+    },
+    {
+     "platform": "steam",
+     "id": "4414620",
+     "name": "Book Nook",
+     "url": "https://store.steampowered.com/app/4414620/",
+     "reviews": 390,
+     "d1": 11,
+     "age": 10,
+     "tags": []
+    },
+    {
+     "platform": "steam",
+     "id": "2547010",
+     "name": "Mik",
+     "url": "https://store.steampowered.com/app/2547010/",
+     "reviews": 220,
+     "d1": 44,
+     "age": 4,
+     "tags": []
+    },
+    {
+     "platform": "steam",
+     "id": "2886090",
+     "name": "Novice Dungeon Master",
+     "url": "https://store.steampowered.com/app/2886090/",
+     "reviews": 122,
+     "d1": 0,
+     "age": 4,
+     "tags": [
+      "Simulation",
+      "Strategy",
+      "Management",
+      "Pixel Graphics"
+     ]
+    },
+    {
+     "platform": "steam",
+     "id": "5349710",
+     "name": "IAFT Fear Diagnosis",
+     "url": "https://store.steampowered.com/app/5349710/",
+     "reviews": 80,
+     "d1": 2,
+     "age": 10,
+     "tags": []
+    },
+    {
+     "platform": "steam",
+     "id": "4164330",
+     "name": "Oomi’s Nook",
+     "url": "https://store.steampowered.com/app/4164330/",
+     "reviews": 119,
+     "d1": 20,
+     "age": 6,
+     "tags": []
+    },
+    {
+     "platform": "steam",
+     "id": "4484810",
+     "name": "Winter Whiskers",
+     "url": "https://store.steampowered.com/app/4484810/",
+     "reviews": 46,
+     "d1": 32,
+     "age": 2,
+     "tags": []
+    }
+   ],
+   "thumbs": {
+    "https://store.steampowered.com/app/3797790/": {
+     "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3797790/0317f192a4788b0e304605f2c5eae13b04deb011/header.jpg?t=1796886060",
+     "bg": null
+    },
+    "https://store.steampowered.com/app/2659460/": {
+     "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2659460/0800d4eae4fff319e49940c3dc4f943f8f47df1e/header.jpg?t=1796723620",
+     "bg": null
+    },
+    "https://store.steampowered.com/app/2103140/": {
+     "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2103140/c67d87d288165604423bcac5f3857d555f9dabd9/header.jpg?t=1796890202",
+     "bg": null
+    }
+   }
+  },
+  "itch": {
+   "platform": "itch",
+   "platform_ko": "itch.io",
+   "round": 47,
+   "has_prev": true,
+   "top": [
+    {
+     "platform": "itch",
+     "id": "5565461",
+     "name": "One More Launch",
+     "url": "https://feliperfeit0.itch.io/one-more-launch",
+     "line": "New & Popular 105→63위 ▲42 · 평점 2개 · 댓글 1(+1) · 무료",
+     "badges": [
+      "신작",
+      "웹"
+     ],
+     "sub": "Felipe · Action · 2D, Funny, Incremental",
+     "thumb": "https://img.itch.zone/aW1nLzMzNjAwNzMxLnBuZw==/315x250%23c/wjoZKo.png",
+     "thumb_bg": "#0d1020",
+     "score": 49.0,
+     "same": "공용 선정과 동일",
+     "facts": [
+      "2D",
+      "Funny · Incremental",
+      "무료",
+      "세션 길이 미상",
+      "신작"
+     ],
+     "tags": [
+      "Funny",
+      "Incremental",
+      "Physics",
+      "Pixel Art",
+      "rocket"
+     ],
+     "reviews": 2,
+     "d1": null,
+     "age": 1,
+     "new": true
+    },
+    {
+     "platform": "itch",
+     "id": "5543819",
+     "name": "Sorting Order",
+     "url": "https://skinhate.itch.io/sorting-order",
+     "line": "Top Sellers 50→21위 ▲29 · 평점 24개(+10) · 4.4★ · 댓글 36(+18) · NYOP",
+     "badges": [
+      "In development",
+      "신작",
+      "Unity",
+      "웹"
+     ],
+     "sub": "skinhate · Simulation · Atmospheric, Clicker, Dystopian",
+     "thumb": "https://img.itch.zone/aW1nLzMzNDYzOTY2LnBuZw==/315x250%23c/KRLzR%2F.png",
+     "thumb_bg": "#030904",
+     "score": 38.0,
+     "same": "공용 큰 폭 변화와 동일",
+     "facts": [
+      "Atmospheric · Clicker · Dystopian",
+      "NYOP",
+      "세션 A few hours",
+      "Unity",
+      "In development",
+      "신작"
+     ],
+     "tags": [
+      "Atmospheric",
+      "Clicker",
+      "Dystopian",
+      "First-Person",
+      "Idle"
+     ],
+     "reviews": 24,
+     "d1": 10,
+     "age": 4,
+     "new": true
+    },
+    {
+     "platform": "itch",
+     "id": "4942860",
+     "name": "Of The World",
+     "url": "https://tuyoki.itch.io/of-the-world",
+     "line": "Top Sellers 26→20위 ▲6 · 평점 130개(+2) · 7일 +28 · 4.7★ · 댓글 0 · NYOP",
+     "badges": [
+      "신작",
+      "웹"
+     ],
+     "sub": "temmie · No generative AI was used",
+     "thumb": "https://img.itch.zone/aW1nLzI5NzA1OTMzLnBuZw==/315x250%23c/sw9tvI.png",
+     "thumb_bg": "#3d3043",
+     "score": 35.2,
+     "same": null,
+     "facts": [
+      "No generative AI was used",
+      "NYOP",
+      "세션 길이 미상",
+      "신작"
+     ],
+     "tags": [
+      "No generative AI was used"
+     ],
+     "reviews": 130,
+     "d1": 2,
+     "age": 19,
+     "new": true
+    }
+   ],
+   "pushed": [],
+   "why": "",
+   "same_as_public": false,
+   "scatter": [
+    {
+     "name": "SKINATOR - Official Demo",
+     "platform": "itch",
+     "price_usd": 0.0,
+     "playtime_h": 0.5,
+     "reviews": 123,
+     "top": 0
+    },
+    {
+     "name": "Dark Cards of Candlewood",
+     "platform": "itch",
+     "price_usd": 0.0,
+     "playtime_h": 1.0,
+     "reviews": 40,
+     "top": 0
+    },
+    {
+     "name": "X-COM: UFO Defense 3D",
+     "platform": "itch",
+     "price_usd": 0.0,
+     "playtime_h": null,
+     "reviews": 8,
+     "top": 0
+    },
+    {
+     "name": "Hamburger Hill",
+     "platform": "itch",
+     "price_usd": 4.99,
+     "playtime_h": 0.02,
+     "reviews": 114,
+     "top": 0
+    },
+    {
+     "name": "Twisty Infinity",
+     "platform": "itch",
+     "price_usd": 2.0,
+     "playtime_h": null,
+     "reviews": 30,
+     "top": 0
+    },
+    {
+     "name": "The Evertree Must Live",
+     "platform": "itch",
+     "price_usd": 0.0,
+     "playtime_h": null,
+     "reviews": 36,
+     "top": 0
+    },
+    {
+     "name": "NEVER LEAVE ( DEMO )",
+     "platform": "itch",
+     "price_usd": 0.0,
+     "playtime_h": null,
+     "reviews": 13,
+     "top": 0
+    },
+    {
+     "name": "Vanguard Monsters",
+     "platform": "itch",
+     "price_usd": 0.0,
+     "playtime_h": 0.5,
+     "reviews": 261,
+     "top": 0
+    },
+    {
+     "name": "Encounter: A 8-Bit Noir Adventure...",
+     "platform": "itch",
+     "price_usd": 2.99,
+     "playtime_h": null,
+     "reviews": 4,
+     "top": 0
+    },
+    {
+     "name": "Long Gone",
+     "platform": "itch",
+     "price_usd": 0.0,
+     "playtime_h": null,
+     "reviews": 20,
+     "top": 0
+    },
+    {
+     "name": "Tiny Logic",
+     "platform": "itch",
+     "price_usd": 9.99,
+     "playtime_h": 0.1,
+     "reviews": 35,
+     "top": 0
+    },
+    {
+     "name": "ICON64 Christmas C64 Demo 2026 [FREE!]",
+     "platform": "itch",
+     "price_usd": 0.0,
+     "playtime_h": null,
+     "reviews": 3,
+     "top": 0
+    },
+    {
+     "name": "Human Kinetics.",
+     "platform": "itch",
+     "price_usd": 0.0,
+     "playtime_h": 0.02,
+     "reviews": null,
+     "top": 0
+    },
+    {
+     "name": "El reino de la sombra",
+     "platform": "itch",
+     "price_usd": 0.0,
+     "playtime_h": null,
+     "reviews": null,
+     "top": 0
+    },
+    {
+     "name": "Among You",
+     "platform": "itch",
+     "price_usd": 0.0,
+     "playtime_h": 0.1,
+     "reviews": 11,
+     "top": 0
+    },
+    {
+     "name": "ملك الشاورما🌯",
+     "platform": "itch",
+     "price_usd": 0.0,
+     "playtime_h": null,
+     "reviews": null,
+     "top": 0
+    },
+    {
+     "name": "PRIMARY K.O. Demo",
+     "platform": "itch",
+     "price_usd": 0.0,
+     "playtime_h": null,
+     "reviews": null,
+     "top": 0
+    },
+    {
+     "name": "The Dark Queen of Mortholme",
+     "platform": "itch",
+     "price_usd": 0.0,
+     "playtime_h": null,
+     "reviews": 2176,
+     "top": 0
+    },
+    {
+     "name": "Bagan Empire",
+     "platform": "itch",
+     "price_usd": 0.0,
+     "playtime_h": null,
+     "reviews": null,
+     "top": 0
+    },
+    {
+     "name": "Dribble for Life",
+     "platform": "itch",
+     "price_usd": 0.0,
+     "playtime_h": null,
+     "reviews": null,
+     "top": 0
+    },
+    {
+     "name": "FNAF Rewritten: 87 Animatronic Maintenance & Camera Sim",
+     "platform": "itch",
+     "price_usd": 0.0,
+     "playtime_h": null,
+     "reviews": null,
+     "top": 0
+    },
+    {
+     "name": "Tiny Worlds Under Glass",
+     "platform": "itch",
+     "price_usd": 0.0,
+     "playtime_h": 0.1,
+     "reviews": 4,
+     "top": 0
+    },
+    {
+     "name": "Gift-Wrap the Moon",
+     "platform": "itch",
+     "price_usd": 0.0,
+     "playtime_h": null,
+     "reviews": null,
+     "top": 0
+    },
+    {
+     "name": "Antfection",
+     "platform": "itch",
+     "price_usd": 0.0,
+     "playtime_h": null,
+     "reviews": null,
+     "top": 0
+    },
+    {
+     "name": "Mold Tycoon Beta v1.4",
+     "platform": "itch",
+     "price_usd": 0.0,
+     "playtime_h": null,
+     "reviews": null,
+     "top": 0
+    },
+    {
+     "name": "Dynamite Dux for Mega Drive and Genesis",
+     "platform": "itch",
+     "price_usd": 0.0,
+     "playtime_h": null,
+     "reviews": 1,
+     "top": 0
+    },
+    {
+     "name": "Gullrock Light",
+     "platform": "itch",
+     "price_usd": 0.0,
+     "playtime_h": null,
+     "reviews": null,
+     "top": 0
+    },
+    {
+     "name": "Simulate Cultivation: From Beggar to World Creation",
+     "platform": "itch",
+     "price_usd": 0.0,
+     "playtime_h": 3.0,
+     "reviews": 1,
+     "top": 0
+    },
+    {
+     "name": "Altered Beast - the arcade version on the Amiga 500",
+     "platform": "itch",
+     "price_usd": 0.0,
+     "playtime_h": null,
+     "reviews": 1,
+     "top": 0
+    },
+    {
+     "name": "Marée · Tide",
+     "platform": "itch",
+     "price_usd": 0.0,
+     "playtime_h": null,
+     "reviews": null,
+     "top": 0
+    },
+    {
+     "name": "Pet Sitter Escape",
+     "platform": "itch",
+     "price_usd": 0.0,
+     "playtime_h": null,
+     "reviews": 8,
+     "top": 0
+    },
+    {
+     "name": "Dungeon Myths: The Sewers of Stonehaven",
+     "platform": "itch",
+     "price_usd": 0.0,
+     "playtime_h": 3.0,
+     "reviews": 1,
+     "top": 0
+    },
+    {
+     "name": "One More Launch",
+     "platform": "itch",
+     "price_usd": 0.0,
+     "playtime_h": null,
+     "reviews": 2,
+     "top": 1
+    },
+    {
+     "name": "Every Castle Needs a Wizard",
+     "platform": "itch",
+     "price_usd": 0.0,
+     "playtime_h": 0.5,
+     "reviews": 3,
+     "top": 0
+    },
+    {
+     "name": "baldi stupid stamepede",
+     "platform": "itch",
+     "price_usd": 0.0,
+     "playtime_h": null,
+     "reviews": null,
+     "top": 0
+    },
+    {
+     "name": "Holiday Harry",
+     "platform": "itch",
+     "price_usd": 3.59,
+     "playtime_h": null,
+     "reviews": 3,
+     "top": 0
+    },
+    {
+     "name": "КОГДАЗВОНЯТКОЛОКОЛА",
+     "platform": "itch",
+     "price_usd": 0.0,
+     "playtime_h": null,
+     "reviews": 1,
+     "top": 0
+    },
+    {
+     "name": "Meltdown Peak",
+     "platform": "itch",
+     "price_usd": 0.0,
+     "playtime_h": null,
+     "reviews": null,
+     "top": 0
+    },
+    {
+     "name": "Motosierra",
+     "platform": "itch",
+     "price_usd": 0.0,
+     "playtime_h": null,
+     "reviews": 1,
+     "top": 0
+    },
+    {
+     "name": "huss huss huss v2 android port",
+     "platform": "itch",
+     "price_usd": 0.0,
+     "playtime_h": null,
+     "reviews": null,
+     "top": 0
+    },
+    {
+     "name": "Captain Denys: Final Approach",
+     "platform": "itch",
+     "price_usd": 0.0,
+     "playtime_h": null,
+     "reviews": 1,
+     "top": 0
+    },
+    {
+     "name": "The King of Fighters '94 Sega Saturn Conversion",
+     "platform": "itch",
+     "price_usd": 0.0,
+     "playtime_h": null,
+     "reviews": null,
+     "top": 0
+    },
+    {
+     "name": "ATOMGRAD-12",
+     "platform": "itch",
+     "price_usd": 4.0,
+     "playtime_h": null,
+     "reviews": null,
+     "top": 0
+    },
+    {
+     "name": "FATAL FURY SPECIAL Sega Saturn Conversion",
+     "platform": "itch",
+     "price_usd": 0.0,
+     "playtime_h": null,
+     "reviews": 1,
+     "top": 0
+    },
+    {
+     "name": "Tear It Down",
+     "platform": "itch",
+     "price_usd": 0.0,
+     "playtime_h": null,
+     "reviews": 4,
+     "top": 0
+    },
+    {
+     "name": "This Guy Hates Puppies",
+     "platform": "itch",
+     "price_usd": 0.0,
+     "playtime_h": null,
+     "reviews": null,
+     "top": 0
+    },
+    {
+     "name": "Omega Rave",
+     "platform": "itch",
+     "price_usd": 2.99,
+     "playtime_h": null,
+     "reviews": 3,
+     "top": 0
+    },
+    {
+     "name": "Push the Front",
+     "platform": "itch",
+     "price_usd": 0.0,
+     "playtime_h": null,
+     "reviews": 1,
+     "top": 0
+    },
+    {
+     "name": "Super Pac-Man for Mega Drive and Genesis",
+     "platform": "itch",
+     "price_usd": 0.0,
+     "playtime_h": null,
+     "reviews": null,
+     "top": 0
+    },
+    {
+     "name": "Gangster Simulator",
+     "platform": "itch",
+     "price_usd": 0.0,
+     "playtime_h": null,
+     "reviews": null,
+     "top": 0
+    },
+    {
+     "name": "Blazing Star ++ (Neo Geo, fan mod)",
+     "platform": "itch",
+     "price_usd": 0.0,
+     "playtime_h": null,
+     "reviews": null,
+     "top": 0
+    },
+    {
+     "name": "2147 New Remastered 1.0.6 Android+Windows",
+     "platform": "itch",
+     "price_usd": 0.0,
+     "playtime_h": null,
+     "reviews": null,
+     "top": 0
+    },
+    {
+     "name": "Crustbreaker: Planet Miner (Web Demo)",
+     "platform": "itch",
+     "price_usd": 0.0,
+     "playtime_h": null,
+     "reviews": null,
+     "top": 0
+    },
+    {
+     "name": "googol modded",
+     "platform": "itch",
+     "price_usd": 0.0,
+     "playtime_h": null,
+     "reviews": null,
+     "top": 0
+    },
+    {
+     "name": "The Square's Adventure",
+     "platform": "itch",
+     "price_usd": 0.0,
+     "playtime_h": null,
+     "reviews": 1,
+     "top": 0
+    },
+    {
+     "name": "ULTRADEATH Modded",
+     "platform": "itch",
+     "price_usd": 0.0,
+     "playtime_h": null,
+     "reviews": null,
+     "top": 0
+    },
+    {
+     "name": "Gilla Mobile",
+     "platform": "itch",
+     "price_usd": 0.0,
+     "playtime_h": null,
+     "reviews": null,
+     "top": 0
+    },
+    {
+     "name": "Shovel a Billion",
+     "platform": "itch",
+     "price_usd": 0.0,
+     "playtime_h": 3.0,
+     "reviews": null,
+     "top": 0
+    },
+    {
+     "name": "Extronics",
+     "platform": "itch",
+     "price_usd": 0.0,
+     "playtime_h": null,
+     "reviews": null,
+     "top": 0
+    },
+    {
+     "name": "Pokéball Clickers",
+     "platform": "itch",
+     "price_usd": 0.0,
+     "playtime_h": null,
+     "reviews": null,
+     "top": 0
+    },
+    {
+     "name": "Pixel Pickleball",
+     "platform": "itch",
+     "price_usd": 0.0,
+     "playtime_h": null,
+     "reviews": null,
+     "top": 0
+    },
+    {
+     "name": "Snail Rush",
+     "platform": "itch",
+     "price_usd": 0.0,
+     "playtime_h": null,
+     "reviews": null,
+     "top": 0
+    },
+    {
+     "name": "Clackrow",
+     "platform": "itch",
+     "price_usd": 0.0,
+     "playtime_h": null,
+     "reviews": null,
+     "top": 0
+    },
+    {
+     "name": "DummyWar",
+     "platform": "itch",
+     "price_usd": 2.0,
+     "playtime_h": null,
+     "reviews": 57,
+     "top": 0
+    },
+    {
+     "name": "desk-spider",
+     "platform": "itch",
+     "price_usd": 3.99,
+     "playtime_h": null,
+     "reviews": 6,
+     "top": 0
+    },
+    {
+     "name": "Suzy Says!",
+     "platform": "itch",
+     "price_usd": 0.0,
+     "playtime_h": null,
+     "reviews": 140,
+     "top": 0
+    },
+    {
+     "name": "To All Ends (Beta)",
+     "platform": "itch",
+     "price_usd": 10.0,
+     "playtime_h": null,
+     "reviews": 5,
+     "top": 0
+    },
+    {
+     "name": "Night of the Nun... aka Nun Massacre",
+     "platform": "itch",
+     "price_usd": 4.95,
+     "playtime_h": null,
+     "reviews": 372,
+     "top": 0
+    },
+    {
+     "name": "University Football",
+     "platform": "itch",
+     "price_usd": 10.0,
+     "playtime_h": null,
+     "reviews": 3,
+     "top": 0
+    },
+    {
+     "name": "\"Voices Of The Void\" Alpha",
+     "platform": "itch",
+     "price_usd": 0.0,
+     "playtime_h": 0.02,
+     "reviews": 6120,
+     "top": 0
+    },
+    {
+     "name": "Hold On",
+     "platform": "itch",
+     "price_usd": 5.99,
+     "playtime_h": 0.5,
+     "reviews": null,
+     "top": 0
+    },
+    {
+     "name": "바탕멍냥 (Batang Meongnyang)",
+     "platform": "itch",
+     "price_usd": 1.99,
+     "playtime_h": null,
+     "reviews": 1,
+     "top": 0
+    },
+    {
+     "name": "Of The World",
+     "platform": "itch",
+     "price_usd": 0.0,
+     "playtime_h": null,
+     "reviews": 130,
+     "top": 3
+    },
+    {
+     "name": "Sorting Order",
+     "platform": "itch",
+     "price_usd": 0.0,
+     "playtime_h": 3.0,
+     "reviews": 24,
+     "top": 2
+    },
+    {
+     "name": "Power Drill Massacre (Early Access)",
+     "platform": "itch",
+     "price_usd": 2.95,
+     "playtime_h": 1.0,
+     "reviews": 193,
+     "top": 0
+    },
+    {
+     "name": "FELDGRAU : WW2",
+     "platform": "itch",
+     "price_usd": 0.0,
+     "playtime_h": 0.02,
+     "reviews": 9,
+     "top": 0
+    },
+    {
+     "name": "BOXING HEROINES",
+     "platform": "itch",
+     "price_usd": 17.99,
+     "playtime_h": null,
+     "reviews": 6,
+     "top": 0
+    },
+    {
+     "name": "The Noise Inside",
+     "platform": "itch",
+     "price_usd": 0.89,
+     "playtime_h": 0.1,
+     "reviews": 23,
+     "top": 0
+    },
+    {
+     "name": "Arlasoft C64 Charity Bundle",
+     "platform": "itch",
+     "price_usd": null,
+     "playtime_h": null,
+     "reviews": 4,
+     "top": 0
+    },
+    {
+     "name": "Flopbox – Gore Ragdoll Physics Sandbox",
+     "platform": "itch",
+     "price_usd": 4.99,
+     "playtime_h": null,
+     "reviews": 17,
+     "top": 0
+    },
+    {
+     "name": "LA YERRA",
+     "platform": "itch",
+     "price_usd": 1.0,
+     "playtime_h": null,
+     "reviews": null,
+     "top": 0
+    },
+    {
+     "name": "NIGHT OF THE CONSUMERS",
+     "platform": "itch",
+     "price_usd": 5.0,
+     "playtime_h": null,
+     "reviews": 801,
+     "top": 0
+    },
+    {
+     "name": "Halls of State",
+     "platform": "itch",
+     "price_usd": 2.99,
+     "playtime_h": 3.0,
+     "reviews": null,
+     "top": 0
+    },
+    {
+     "name": "The Manufacturer: Arms and Industry",
+     "platform": "itch",
+     "price_usd": 5.0,
+     "playtime_h": null,
+     "reviews": 10,
+     "top": 0
+    },
+    {
+     "name": "Trauma lab",
+     "platform": "itch",
+     "price_usd": 0.0,
+     "playtime_h": null,
+     "reviews": 229,
+     "top": 0
+    },
+    {
+     "name": "Friday Night Funkin'",
+     "platform": "itch",
+     "price_usd": 0.0,
+     "playtime_h": 1.0,
+     "reviews": 12535,
+     "top": 0
+    },
+    {
+     "name": "Mappy - C64",
+     "platform": "itch",
+     "price_usd": 0.0,
+     "playtime_h": null,
+     "reviews": 3,
+     "top": 0
+    },
+    {
+     "name": "ANATOMY",
+     "platform": "itch",
+     "price_usd": 2.99,
+     "playtime_h": null,
+     "reviews": 1002,
+     "top": 0
+    },
+    {
+     "name": "One Last Light",
+     "platform": "itch",
+     "price_usd": 0.0,
+     "playtime_h": null,
+     "reviews": 1,
+     "top": 0
+    },
+    {
+     "name": "DARK MOUNTAIN",
+     "platform": "itch",
+     "price_usd": 12.99,
+     "playtime_h": null,
+     "reviews": 2,
+     "top": 0
+    },
+    {
+     "name": "Dweller's Empty Path",
+     "platform": "itch",
+     "price_usd": 0.0,
+     "playtime_h": null,
+     "reviews": 1043,
+     "top": 0
+    },
+    {
+     "name": "Love Protocol - Feminization",
+     "platform": "itch",
+     "price_usd": null,
+     "playtime_h": null,
+     "reviews": 1,
+     "top": 0
+    },
+    {
+     "name": "PokéPath TD",
+     "platform": "itch",
+     "price_usd": 0.0,
+     "playtime_h": 0.1,
+     "reviews": 826,
+     "top": 0
+    },
+    {
+     "name": "That's not my Neighbor",
+     "platform": "itch",
+     "price_usd": 0.0,
+     "playtime_h": 0.5,
+     "reviews": 1641,
+     "top": 0
+    },
+    {
+     "name": "Family Secrets 1 : Empty Plate",
+     "platform": "itch",
+     "price_usd": 2.0,
+     "playtime_h": 1.0,
+     "reviews": 86,
+     "top": 0
+    },
+    {
+     "name": "Stellar Fury",
+     "platform": "itch",
+     "price_usd": 15.0,
+     "playtime_h": 0.5,
+     "reviews": 12,
+     "top": 0
+    },
+    {
+     "name": "Neon Snake",
+     "platform": "itch",
+     "price_usd": 0.0,
+     "playtime_h": null,
+     "reviews": null,
+     "top": 0
+    },
+    {
+     "name": "Spirit Pursuer",
+     "platform": "itch",
+     "price_usd": 3.0,
+     "playtime_h": null,
+     "reviews": 5,
+     "top": 0
+    },
+    {
+     "name": "VAN HELSING (C64)",
+     "platform": "itch",
+     "price_usd": 4.99,
+     "playtime_h": null,
+     "reviews": 20,
+     "top": 0
+    },
+    {
+     "name": "SuperTuxKart",
+     "platform": "itch",
+     "price_usd": 0.0,
+     "playtime_h": 0.1,
+     "reviews": 211,
+     "top": 0
+    },
+    {
+     "name": "Zezito and the Lost Stars - C64",
+     "platform": "itch",
+     "price_usd": 2.49,
+     "playtime_h": null,
+     "reviews": 2,
+     "top": 0
+    },
+    {
+     "name": "Kumi's Takeover 2",
+     "platform": "itch",
+     "price_usd": null,
+     "playtime_h": null,
+     "reviews": null,
+     "top": 0
+    },
+    {
+     "name": "Neo Forge: MTG Commander vs AI",
+     "platform": "itch",
+     "price_usd": 0.0,
+     "playtime_h": 1.0,
+     "reviews": 31,
+     "top": 0
+    },
+    {
+     "name": "Naya Goes To Sleep - ZX Spectrum 128k",
+     "platform": "itch",
+     "price_usd": null,
+     "playtime_h": null,
+     "reviews": 1,
+     "top": 0
+    },
+    {
+     "name": "Christmas In Our Fears [Extended]",
+     "platform": "itch",
+     "price_usd": 0.5,
+     "playtime_h": 0.1,
+     "reviews": 13,
+     "top": 0
+    },
+    {
+     "name": "Juice Galaxy (formerly Juice World)",
+     "platform": "itch",
+     "price_usd": 5.0,
+     "playtime_h": 0.5,
+     "reviews": 1158,
+     "top": 0
+    },
+    {
+     "name": "Booster Pack Heroes",
+     "platform": "itch",
+     "price_usd": 9.99,
+     "playtime_h": 1.0,
+     "reviews": 364,
+     "top": 0
+    },
+    {
+     "name": "Baldi's Basics Plus",
+     "platform": "itch",
+     "price_usd": 9.99,
+     "playtime_h": 0.5,
+     "reviews": 485,
+     "top": 0
+    },
+    {
+     "name": "NOCTURNA: The Black Keep - ZX SPECTRUM NEXT",
+     "platform": "itch",
+     "price_usd": 4.99,
+     "playtime_h": 0.5,
+     "reviews": 2,
+     "top": 0
+    },
+    {
+     "name": "Buckshot Roulette",
+     "platform": "itch",
+     "price_usd": 2.99,
+     "playtime_h": null,
+     "reviews": 2957,
+     "top": 0
+    },
+    {
+     "name": "Goodboy Galaxy (for GBA)",
+     "platform": "itch",
+     "price_usd": 20.0,
+     "playtime_h": 3.0,
+     "reviews": 102,
+     "top": 0
+    },
+    {
+     "name": "Kick The Piñata!",
+     "platform": "itch",
+     "price_usd": 3.99,
+     "playtime_h": null,
+     "reviews": 159,
+     "top": 0
+    },
+    {
+     "name": "Basilisk - 2000",
+     "platform": "itch",
+     "price_usd": 2.0,
+     "playtime_h": null,
+     "reviews": 127,
+     "top": 0
+    },
+    {
+     "name": "PUM Companion Extra: AI Assistant",
+     "platform": "itch",
+     "price_usd": null,
+     "playtime_h": null,
+     "reviews": null,
+     "top": 0
+    },
+    {
+     "name": "Proximity FPV Simulator",
+     "platform": "itch",
+     "price_usd": 11.99,
+     "playtime_h": null,
+     "reviews": null,
+     "top": 0
+    },
+    {
+     "name": "Slice of life : Warmindo",
+     "platform": "itch",
+     "price_usd": 1.0,
+     "playtime_h": 3.0,
+     "reviews": 3,
+     "top": 0
+    },
+    {
+     "name": "Point of Failure",
+     "platform": "itch",
+     "price_usd": 0.0,
+     "playtime_h": 1.0,
+     "reviews": null,
+     "top": 0
+    },
+    {
+     "name": "FPV Freerider",
+     "platform": "itch",
+     "price_usd": 5.99,
+     "playtime_h": 0.1,
+     "reviews": 287,
+     "top": 0
+    },
+    {
+     "name": "IMPOSSIBLE MISSION 3 (C64)",
+     "platform": "itch",
+     "price_usd": 6.99,
+     "playtime_h": null,
+     "reviews": 15,
+     "top": 0
+    },
+    {
+     "name": "Mythic GME Digital",
+     "platform": "itch",
+     "price_usd": 12.99,
+     "playtime_h": 0.5,
+     "reviews": 11,
+     "top": 0
+    },
+    {
+     "name": "MonoCircuit",
+     "platform": "itch",
+     "price_usd": 3.0,
+     "playtime_h": null,
+     "reviews": 3,
+     "top": 0
+    },
+    {
+     "name": "Gunsaw Demo",
+     "platform": "itch",
+     "price_usd": 0.0,
+     "playtime_h": 0.1,
+     "reviews": 458,
+     "top": 0
+    },
+    {
+     "name": "Sky On Fire : 1940",
+     "platform": "itch",
+     "price_usd": 10.0,
+     "playtime_h": 0.1,
+     "reviews": 101,
+     "top": 0
+    },
+    {
+     "name": "Dead Plate",
+     "platform": "itch",
+     "price_usd": 0.0,
+     "playtime_h": null,
+     "reviews": 3370,
+     "top": 0
+    },
+    {
+     "name": "ULTRAKILL Prelude",
+     "platform": "itch",
+     "price_usd": 0.0,
+     "playtime_h": 0.1,
+     "reviews": 1362,
+     "top": 0
+    },
+    {
+     "name": "Lacey's Flash Games",
+     "platform": "itch",
+     "price_usd": 0.0,
+     "playtime_h": null,
+     "reviews": 436,
+     "top": 0
+    },
+    {
+     "name": "Dragonsweeper",
+     "platform": "itch",
+     "price_usd": 0.0,
+     "playtime_h": null,
+     "reviews": 2255,
+     "top": 0
+    },
+    {
+     "name": "ROAM0120.exe",
+     "platform": "itch",
+     "price_usd": 0.0,
+     "playtime_h": null,
+     "reviews": 433,
+     "top": 0
+    }
+   ],
+   "public": {
+    "pick": "One More Launch",
+    "headline": [
+     "One More Launch",
+     "Sorting Order",
+     "NEVER LEAVE ( DEMO )"
+    ],
+    "top3": [
+     "One More Launch",
+     "Sorting Order",
+     "Dead Dating - Your Gay Summer Horror Bromance"
+    ]
+   },
+   "counts": {
+    "body": 238,
+    "mine": 128,
+    "cands": 29
+   },
+   "fail_line": "엔진 63 · 태그 57 · Multiplayer 16 · 정가 4 · 플레이 3",
+   "pool": [
+    {
+     "platform": "itch",
+     "id": "5444469",
+     "name": "X-COM: UFO Defense 3D",
+     "url": "https://kalelreturns89.itch.io/x-com-ufo-defense-3d",
+     "reviews": 8,
+     "d1": 6,
+     "age": 16,
+     "tags": [
+      "Aliens",
+      "Creepy",
+      "Godot",
+      "hardcore"
+     ]
+    },
+    {
+     "platform": "itch",
+     "id": "5510735",
+     "name": "The Evertree Must Live",
+     "url": "https://thefoxknocks.itch.io/the-evertree-must-live",
+     "reviews": 36,
+     "d1": 8,
+     "age": 7,
+     "tags": [
+      "Auto Battler",
+      "Idle",
+      "Incremental",
+      "No generative AI was used"
+     ]
+    },
+    {
+     "platform": "itch",
+     "id": "5501552",
+     "name": "NEVER LEAVE ( DEMO )",
+     "url": "https://ajbstudio.itch.io/never-leave",
+     "reviews": 13,
+     "d1": 3,
+     "age": 9,
+     "tags": [
+      "Atmospheric",
+      "Exploration",
+      "First-Person",
+      "Horror"
+     ]
+    },
+    {
+     "platform": "itch",
+     "id": "5387430",
+     "name": "Long Gone",
+     "url": "https://danka-dobric.itch.io/long-gone",
+     "reviews": 20,
+     "d1": 2,
+     "age": 6,
+     "tags": [
+      "Atmospheric",
+      "Cozy",
+      "Creepy",
+      "First-Person"
+     ]
+    },
+    {
+     "platform": "itch",
+     "id": "5507638",
+     "name": "ICON64 Christmas C64 Demo 2026 [FREE!]",
+     "url": "https://psytronik.itch.io/icon64-xmasdemo26",
+     "reviews": 3,
+     "d1": 0,
+     "age": 7,
+     "tags": [
+      "Christmas",
+      "Commodore 64",
+      "demo",
+      "icon64"
+     ]
+    },
+    {
+     "platform": "itch",
+     "id": "5573084",
+     "name": "ملك الشاورما🌯",
+     "url": "https://marwannotdev.itch.io/kingofshawarma",
+     "reviews": null,
+     "d1": null,
+     "age": 1,
+     "tags": [
+      "Mouse only",
+      "Pixel Art",
+      "Simulation"
+     ]
+    },
+    {
+     "platform": "itch",
+     "id": "5441039",
+     "name": "PRIMARY K.O. Demo",
+     "url": "https://10oz.itch.io/primary-ko-demo",
+     "reviews": null,
+     "d1": null,
+     "age": 0,
+     "tags": [
+      "Fighting",
+      "Anime",
+      "boxing",
+      "Simulation"
+     ]
+    },
+    {
+     "platform": "itch",
+     "id": "5564883",
+     "name": "Bagan Empire",
+     "url": "https://jimneutron.itch.io/bagan-empire",
+     "reviews": null,
+     "d1": null,
+     "age": 1,
+     "tags": [
+      "asia",
+      "City Builder",
+      "Historical",
+      "Medieval"
+     ]
+    },
+    {
+     "platform": "itch",
+     "id": "5540074",
+     "name": "Dribble for Life",
+     "url": "https://rupward.itch.io/dribble4life",
+     "reviews": null,
+     "d1": null,
+     "age": 0,
+     "tags": [
+      "AI Assisted",
+      "dribble",
+      "no-images",
+      "onlycord"
+     ]
+    },
+    {
+     "platform": "itch",
+     "id": "5575624",
+     "name": "FNAF Rewritten: 87 Animatronic Maintenance & Camera Sim",
+     "url": "https://frost-road30.itch.io/fnafrewritten87-frost",
+     "reviews": null,
+     "d1": null,
+     "age": 0,
+     "tags": [
+      "Survival",
+      "Analog Horror",
+      "Creepy",
+      "Fangame"
+     ]
+    },
+    {
+     "platform": "itch",
+     "id": "5565490",
+     "name": "Tiny Worlds Under Glass",
+     "url": "https://okhhen.itch.io/tiny-worlds-under-glass",
+     "reviews": 4,
+     "d1": null,
+     "age": 1,
+     "tags": [
+      "chill",
+      "Clicker",
+      "Cozy",
+      "Idle"
+     ]
+    },
+    {
+     "platform": "itch",
+     "id": "5567408",
+     "name": "Gift-Wrap the Moon",
+     "url": "https://hiennguyen-tth.itch.io/gift-wrap-the-moon",
+     "reviews": null,
+     "d1": null,
+     "age": 1,
+     "tags": [
+      "Christmas",
+      "Clicker",
+      "Cozy",
+      "Idle"
+     ]
+    },
+    {
+     "platform": "itch",
+     "id": "5569414",
+     "name": "Antfection",
+     "url": "https://demf-studios.itch.io/antfection",
+     "reviews": null,
+     "d1": null,
+     "age": 1,
+     "tags": [
+      "ants",
+      "Clicker",
+      "Idle",
+      "Incremental"
+     ]
+    },
+    {
+     "platform": "itch",
+     "id": "3430631",
+     "name": "Mold Tycoon Beta v1.4",
+     "url": "https://pakistancbgd.itch.io/mold-tycoon-beta",
+     "reviews": null,
+     "d1": null,
+     "age": 0,
+     "tags": []
+    },
+    {
+     "platform": "itch",
+     "id": "5559805",
+     "name": "Dynamite Dux for Mega Drive and Genesis",
+     "url": "https://shinobiz72.itch.io/ddux",
+     "reviews": 1,
+     "d1": null,
+     "age": 1,
+     "tags": [
+      "shinobiz",
+      "Action"
+     ]
+    },
+    {
+     "platform": "itch",
+     "id": "5569133",
+     "name": "Gullrock Light",
+     "url": "https://lanternbaygames.itch.io/gullrock-light",
+     "reviews": null,
+     "d1": null,
+     "age": 1,
+     "tags": [
+      "Clicker",
+      "Cozy",
+      "Idle",
+      "Incremental"
+     ]
+    },
+    {
+     "platform": "itch",
+     "id": "5561002",
+     "name": "Simulate Cultivation: From Beggar to World Creation",
+     "url": "https://snowarc.itch.io/simulate-cultivation-from-beggar-to-world-creation",
+     "reviews": 1,
+     "d1": null,
+     "age": 2,
+     "tags": [
+      "Cultivation",
+      "Fantasy",
+      "Idle",
+      "Incremental"
+     ]
+    },
+    {
+     "platform": "itch",
+     "id": "5572247",
+     "name": "Altered Beast - the arcade version on the Amiga 500",
+     "url": "https://guruvision.itch.io/altered-beast-a500",
+     "reviews": 1,
+     "d1": null,
+     "age": 1,
+     "tags": [
+      "16-bit",
+      "Amiga",
+      "Arcade",
+      "Beat 'em up"
+     ]
+    },
+    {
+     "platform": "itch",
+     "id": "5571414",
+     "name": "Marée · Tide",
+     "url": "https://le-projet-344.itch.io/maree-tide",
+     "reviews": null,
+     "d1": null,
+     "age": 1,
+     "tags": [
+      "Black and White",
+      "Clicker",
+      "Idle",
+      "Incremental"
+     ]
+    },
+    {
+     "platform": "itch",
+     "id": "5558333",
+     "name": "Pet Sitter Escape",
+     "url": "https://singularitylabs.itch.io/pet-sitter-escape",
+     "reviews": 8,
+     "d1": 6,
+     "age": 2,
+     "tags": [
+      "Animals",
+      "Comedy",
+      "Cute",
+      "Escape Room"
+     ]
+    },
+    {
+     "platform": "itch",
+     "id": "5420432",
+     "name": "Dungeon Myths: The Sewers of Stonehaven",
+     "url": "https://fancyfactory.itch.io/dungeon-myths-the-sewers-of-stonehaven",
+     "reviews": 1,
+     "d1": null,
+     "age": 1,
+     "tags": [
+      "Dark Fantasy",
+      "Dungeon Crawler",
+      "First-Person",
+      "Kickstarter"
+     ]
+    },
+    {
+     "platform": "itch",
+     "id": "5565461",
+     "name": "One More Launch",
+     "url": "https://feliperfeit0.itch.io/one-more-launch",
+     "reviews": 2,
+     "d1": null,
+     "age": 1,
+     "tags": [
+      "Funny",
+      "Incremental",
+      "Physics",
+      "Pixel Art"
+     ]
+    },
+    {
+     "platform": "itch",
+     "id": "5534089",
+     "name": "Every Castle Needs a Wizard",
+     "url": "https://merkgames.itch.io/every-castle-needs-a-wizard",
+     "reviews": 3,
+     "d1": null,
+     "age": 1,
+     "tags": [
+      "Card Game",
+      "Arcade",
+      "Dark Fantasy",
+      "Deck Building"
+     ]
+    },
+    {
+     "platform": "itch",
+     "id": "5572259",
+     "name": "baldi stupid stamepede",
+     "url": "https://gemesplayyt.itch.io/baldi-stupid-stamepede",
+     "reviews": null,
+     "d1": null,
+     "age": 1,
+     "tags": []
+    },
+    {
+     "platform": "itch",
+     "id": "5554039",
+     "name": "КОГДАЗВОНЯТКОЛОКОЛА",
+     "url": "https://pan-0.itch.io/kord",
+     "reviews": 1,
+     "d1": null,
+     "age": 3,
+     "tags": [
+      "No generative AI was used"
+     ]
+    },
+    {
+     "platform": "itch",
+     "id": "5573672",
+     "name": "Meltdown Peak",
+     "url": "https://thorkky.itch.io/meltdown-peak",
+     "reviews": null,
+     "d1": null,
+     "age": 1,
+     "tags": [
+      "Cozy",
+      "Exploration",
+      "First-Person",
+      "Idle"
+     ]
+    },
+    {
+     "platform": "itch",
+     "id": "5517517",
+     "name": "Motosierra",
+     "url": "https://siaarg.itch.io/motosierra",
+     "reviews": 1,
+     "d1": null,
+     "age": 1,
+     "tags": [
+      "argentina",
+      "Beat 'em up",
+      "Boss battle",
+      "Choices Matter"
+     ]
+    },
+    {
+     "platform": "itch",
+     "id": "5560863",
+     "name": "huss huss huss v2 android port",
+     "url": "https://lavabucket61.itch.io/huss-huss-huss-v2-android-port",
+     "reviews": null,
+     "d1": null,
+     "age": 2,
+     "tags": []
+    },
+    {
+     "platform": "itch",
+     "id": "5566702",
+     "name": "Captain Denys: Final Approach",
+     "url": "https://captaindenys.itch.io/captain-denys-final-approach",
+     "reviews": 1,
+     "d1": null,
+     "age": 1,
+     "tags": [
+      "Atmospheric",
+      "aviation",
+      "career",
+      "Flight"
+     ]
+    },
+    {
+     "platform": "itch",
+     "id": "5574203",
+     "name": "The King of Fighters '94 Sega Saturn Conversion",
+     "url": "https://pepalacant.itch.io/the-king-of-fighters-94-sega-saturn-conversion",
+     "reviews": null,
+     "d1": null,
+     "age": 1,
+     "tags": [
+      "Fighting",
+      "Arcade",
+      "neogeo",
+      "neogeo-cd"
+     ]
+    },
+    {
+     "platform": "itch",
+     "id": "5570000",
+     "name": "ATOMGRAD-12",
+     "url": "https://wiggyb.itch.io/atomgrad-12",
+     "reviews": null,
+     "d1": null,
+     "age": 1,
+     "tags": [
+      "Clicker",
+      "Dark Humor",
+      "Idle",
+      "Incremental"
+     ]
+    },
+    {
+     "platform": "itch",
+     "id": "5570521",
+     "name": "FATAL FURY SPECIAL Sega Saturn Conversion",
+     "url": "https://pepalacant.itch.io/fatal-fury-special-sega-saturn-conversion",
+     "reviews": 1,
+     "d1": null,
+     "age": 1,
+     "tags": [
+      "Fighting",
+      "AI Assisted",
+      "Arcade",
+      "neogeo"
+     ]
+    },
+    {
+     "platform": "itch",
+     "id": "5558203",
+     "name": "Tear It Down",
+     "url": "https://game-mastery.itch.io/tear-it-down",
+     "reviews": 4,
+     "d1": 2,
+     "age": 2,
+     "tags": [
+      "Destruction",
+      "Idle",
+      "Incremental",
+      "Physics"
+     ]
+    },
+    {
+     "platform": "itch",
+     "id": "5571066",
+     "name": "This Guy Hates Puppies",
+     "url": "https://vrgames132backup.itch.io/this-guy-hates-puppies",
+     "reviews": null,
+     "d1": null,
+     "age": 1,
+     "tags": [
+      "No generative AI was used",
+      "Action"
+     ]
+    },
+    {
+     "platform": "itch",
+     "id": "5575277",
+     "name": "Omega Rave",
+     "url": "https://pahammond.itch.io/omega-rave",
+     "reviews": 3,
+     "d1": null,
+     "age": 0,
+     "tags": [
+      "Arcade",
+      "Two Player",
+      "Vector",
+      "Action"
+     ]
+    },
+    {
+     "platform": "itch",
+     "id": "5556976",
+     "name": "Push the Front",
+     "url": "https://k3alkos.itch.io/push-the-front",
+     "reviews": 1,
+     "d1": 0,
+     "age": 2,
+     "tags": [
+      "army",
+      "Idle",
+      "Incremental",
+      "upgrades"
+     ]
+    },
+    {
+     "platform": "itch",
+     "id": "5568179",
+     "name": "Super Pac-Man for Mega Drive and Genesis",
+     "url": "https://shinobiz72.itch.io/superpacman",
+     "reviews": null,
+     "d1": null,
+     "age": 1,
+     "tags": [
+      "pacman",
+      "shinobiz",
+      "Action"
+     ]
+    },
+    {
+     "platform": "itch",
+     "id": "5572365",
+     "name": "Gangster Simulator",
+     "url": "https://axel-dev.itch.io/gangster-simulator",
+     "reviews": null,
+     "d1": null,
+     "age": 1,
+     "tags": [
+      "Godot",
+      "Adventure"
+     ]
+    },
+    {
+     "platform": "itch",
+     "id": "5576458",
+     "name": "Blazing Star ++ (Neo Geo, fan mod)",
+     "url": "https://bendk97.itch.io/blazing-star-plus-neogeo",
+     "reviews": null,
+     "d1": null,
+     "age": 0,
+     "tags": [
+      "neogeo",
+      "Shooter"
+     ]
+    },
+    {
+     "platform": "itch",
+     "id": "5566040",
+     "name": "2147 New Remastered 1.0.6 Android+Windows",
+     "url": "https://tianfengmiao.itch.io/2147-new-remastered-androidwindows",
+     "reviews": null,
+     "d1": null,
+     "age": 1,
+     "tags": []
+    },
+    {
+     "platform": "itch",
+     "id": "5571050",
+     "name": "Crustbreaker: Planet Miner (Web Demo)",
+     "url": "https://badddest.itch.io/crustbreaker",
+     "reviews": null,
+     "d1": null,
+     "age": 1,
+     "tags": [
+      "android",
+      "Clicker",
+      "Idle",
+      "Incremental"
+     ]
+    },
+    {
+     "platform": "itch",
+     "id": "5571061",
+     "name": "googol modded",
+     "url": "https://lavabucket61.itch.io/googol-modded",
+     "reviews": null,
+     "d1": null,
+     "age": 1,
+     "tags": []
+    },
+    {
+     "platform": "itch",
+     "id": "4769775",
+     "name": "The Square's Adventure",
+     "url": "https://adri888.itch.io/the-squares-adventure",
+     "reviews": 1,
+     "d1": null,
+     "age": 1,
+     "tags": [
+      "No generative AI was used"
+     ]
+    },
+    {
+     "platform": "itch",
+     "id": "5567323",
+     "name": "ULTRADEATH Modded",
+     "url": "https://uniquetango.itch.io/ultradeath-modded",
+     "reviews": null,
+     "d1": null,
+     "age": 1,
+     "tags": []
+    },
+    {
+     "platform": "itch",
+     "id": "5572195",
+     "name": "Gilla Mobile",
+     "url": "https://istoleyourtoast6667.itch.io/gilla-mobile",
+     "reviews": null,
+     "d1": null,
+     "age": 1,
+     "tags": [
+      "No generative AI was used"
+     ]
+    },
+    {
+     "platform": "itch",
+     "id": "5564921",
+     "name": "Shovel a Billion",
+     "url": "https://astahroth.itch.io/incrementalsnow",
+     "reviews": null,
+     "d1": null,
+     "age": 1,
+     "tags": [
+      "Cozy",
+      "First-Person",
+      "Idle",
+      "Incremental"
+     ]
+    },
+    {
+     "platform": "itch",
+     "id": "5557251",
+     "name": "Extronics",
+     "url": "https://nexplexfr.itch.io/extronics",
+     "reviews": null,
+     "d1": null,
+     "age": 0,
+     "tags": [
+      "animatronic",
+      "Gorilla Tag",
+      "gorrila",
+      "Horror"
+     ]
+    },
+    {
+     "platform": "itch",
+     "id": "5568019",
+     "name": "Pokéball Clickers",
+     "url": "https://le-bn.itch.io/pokball-clickers",
+     "reviews": null,
+     "d1": null,
+     "age": 1,
+     "tags": [
+      "Clicker",
+      "Crafting",
+      "Factory",
+      "Fangame"
+     ]
+    },
+    {
+     "platform": "itch",
+     "id": "5558969",
+     "name": "Pixel Pickleball",
+     "url": "https://arjomagno.itch.io/pixel-pickleball",
+     "reviews": null,
+     "d1": null,
+     "age": 2,
+     "tags": [
+      "Arcade",
+      "pickleball",
+      "Pixel Art",
+      "Retro"
+     ]
+    },
+    {
+     "platform": "itch",
+     "id": "5527050",
+     "name": "Snail Rush",
+     "url": "https://xymoxy.itch.io/snail-rush",
+     "reviews": null,
+     "d1": null,
+     "age": 1,
+     "tags": [
+      "Animals",
+      "Colorful",
+      "Cute",
+      "Endless Runner"
+     ]
+    },
+    {
+     "platform": "itch",
+     "id": "5565413",
+     "name": "Clackrow",
+     "url": "https://sodacog.itch.io/clackrow",
+     "reviews": null,
+     "d1": null,
+     "age": 1,
+     "tags": [
+      "Abstract",
+      "Arcade",
+      "Incremental",
+      "Minimalist"
+     ]
+    },
+    {
+     "platform": "itch",
+     "id": "5339069",
+     "name": "desk-spider",
+     "url": "https://lsq03.itch.io/desk-spider",
+     "reviews": 6,
+     "d1": 0,
+     "age": 30,
+     "tags": [
+      "Cozy",
+      "desktop-companion",
+      "Desktop Pet",
+      "Idle"
+     ]
+    },
+    {
+     "platform": "itch",
+     "id": "5408981",
+     "name": "To All Ends (Beta)",
+     "url": "https://toallendsdev.itch.io/to-all-ends",
+     "reviews": 5,
+     "d1": 0,
+     "age": 21,
+     "tags": [
+      "diplomacy",
+      "geopolitical",
+      "Grand Strategy",
+      "politics"
+     ]
+    },
+    {
+     "platform": "itch",
+     "id": "5475539",
+     "name": "Hold On",
+     "url": "https://fileska.itch.io/hold-on",
+     "reviews": null,
+     "d1": null,
+     "age": 12,
+     "tags": [
+      "Atmospheric",
+      "First-Person",
+      "Horror",
+      "Low-poly"
+     ]
+    },
+    {
+     "platform": "itch",
+     "id": "5483676",
+     "name": "바탕멍냥 (Batang Meongnyang)",
+     "url": "https://nahuchu.itch.io/batang-meongnyang",
+     "reviews": 1,
+     "d1": 0,
+     "age": 11,
+     "tags": [
+      "Cats",
+      "Cute",
+      "Desktop Pet",
+      "Dogs"
+     ]
+    },
+    {
+     "platform": "itch",
+     "id": "4942860",
+     "name": "Of The World",
+     "url": "https://tuyoki.itch.io/of-the-world",
+     "reviews": 130,
+     "d1": 2,
+     "age": 19,
+     "tags": [
+      "No generative AI was used"
+     ]
+    },
+    {
+     "platform": "itch",
+     "id": "5543819",
+     "name": "Sorting Order",
+     "url": "https://skinhate.itch.io/sorting-order",
+     "reviews": 24,
+     "d1": 10,
+     "age": 4,
+     "tags": [
+      "Atmospheric",
+      "Clicker",
+      "Dystopian",
+      "First-Person"
+     ]
+    },
+    {
+     "platform": "itch",
+     "id": "5436352",
+     "name": "FELDGRAU : WW2",
+     "url": "https://lacalvgames.itch.io/feldgrau",
+     "reviews": 9,
+     "d1": 0,
+     "age": 17,
+     "tags": [
+      "Co-op",
+      "Hex Based",
+      "Historical",
+      "Roguelite"
+     ]
+    },
+    {
+     "platform": "itch",
+     "id": "5456636",
+     "name": "BOXING HEROINES",
+     "url": "https://kenki-fantasia.itch.io/boxing-heroines",
+     "reviews": 6,
+     "d1": 1,
+     "age": 14,
+     "tags": [
+      "Action"
+     ]
+    },
+    {
+     "platform": "itch",
+     "id": "5288206",
+     "name": "Arlasoft C64 Charity Bundle",
+     "url": "https://arlagames.itch.io/arlasoft-charity-bundle",
+     "reviews": 4,
+     "d1": 0,
+     "age": 26,
+     "tags": [
+      "Arcade",
+      "charity",
+      "Commodore 64",
+      "Football"
+     ]
+    },
+    {
+     "platform": "itch",
+     "id": "5552448",
+     "name": "LA YERRA",
+     "url": "https://brasastudio.itch.io/la-yerra",
+     "reviews": null,
+     "d1": null,
+     "age": 3,
+     "tags": [
+      "argentina",
+      "Dark",
+      "Folklore",
+      "Gore"
+     ]
+    },
+    {
+     "platform": "itch",
+     "id": "5527429",
+     "name": "Halls of State",
+     "url": "https://hallsofstate.itch.io/halls-of-state",
+     "reviews": null,
+     "d1": null,
+     "age": 3,
+     "tags": [
+      "diplomacy",
+      "Economy",
+      "geopolitics",
+      "Grand Strategy"
+     ]
+    },
+    {
+     "platform": "itch",
+     "id": "5177579",
+     "name": "The Manufacturer: Arms and Industry",
+     "url": "https://camgwb.itch.io/the-manufacturer-arms-and-industry",
+     "reviews": 10,
+     "d1": 0,
+     "age": 55,
+     "tags": [
+      "Economy",
+      "Historical",
+      "Management",
+      "Tycoon"
+     ]
+    },
+    {
+     "platform": "itch",
+     "id": "5535428",
+     "name": "Mappy - C64",
+     "url": "https://brokenbytes.itch.io/mappy",
+     "reviews": 3,
+     "d1": -1,
+     "age": 4,
+     "tags": [
+      "Commodore 64",
+      "mappy",
+      "namco",
+      "No AI"
+     ]
+    },
+    {
+     "platform": "itch",
+     "id": "5509127",
+     "name": "One Last Light",
+     "url": "https://accomplished-games.itch.io/one-last-light",
+     "reviews": 1,
+     "d1": 0,
+     "age": 8,
+     "tags": [
+      "No generative AI was used",
+      "Puzzle"
+     ]
+    },
+    {
+     "platform": "itch",
+     "id": "5467105",
+     "name": "DARK MOUNTAIN",
+     "url": "https://neon-namen.itch.io/dark-mountain",
+     "reviews": 2,
+     "d1": 0,
+     "age": 10,
+     "tags": [
+      "intellivision",
+      "Adventure"
+     ]
+    },
+    {
+     "platform": "itch",
+     "id": "5558728",
+     "name": "Neon Snake",
+     "url": "https://anabelle72.itch.io/neon-snake",
+     "reviews": null,
+     "d1": null,
+     "age": 2,
+     "tags": [
+      "Arcade",
+      "browser-game",
+      "High Score",
+      "html5"
+     ]
+    },
+    {
+     "platform": "itch",
+     "id": "5396098",
+     "name": "Spirit Pursuer",
+     "url": "https://agus-esz.itch.io/spirit-pursuer",
+     "reviews": 5,
+     "d1": 0,
+     "age": 22,
+     "tags": [
+      "No generative AI was used",
+      "Action"
+     ]
+    },
+    {
+     "platform": "itch",
+     "id": "5469723",
+     "name": "Zezito and the Lost Stars - C64",
+     "url": "https://iapetus2019.itch.io/zezito-and-the-lost-stars-c64",
+     "reviews": 2,
+     "d1": 0,
+     "age": 13,
+     "tags": [
+      "8-Bit",
+      "Commodore 64",
+      "zezito",
+      "No generative AI was used"
+     ]
+    },
+    {
+     "platform": "itch",
+     "id": "5565190",
+     "name": "Kumi's Takeover 2",
+     "url": "https://kumicatgirl.itch.io/kumis-takeover-2",
+     "reviews": null,
+     "d1": null,
+     "age": 1,
+     "tags": []
+    },
+    {
+     "platform": "itch",
+     "id": "5496340",
+     "name": "Naya Goes To Sleep - ZX Spectrum 128k",
+     "url": "https://mojontwins.itch.io/naya",
+     "reviews": 1,
+     "d1": 0,
+     "age": 9,
+     "tags": [
+      "mojontwins",
+      "Retro",
+      "ZX Spectrum",
+      "No generative AI was used"
+     ]
+    },
+    {
+     "platform": "itch",
+     "id": "5557798",
+     "name": "NOCTURNA: The Black Keep - ZX SPECTRUM NEXT",
+     "url": "https://pixels73.itch.io/nocturna",
+     "reviews": 2,
+     "d1": 1,
+     "age": 2,
+     "tags": [
+      "8-Bit",
+      "chistmas",
+      "Exploration",
+      "Gothic"
+     ]
+    },
+    {
+     "platform": "itch",
+     "id": "5334771",
+     "name": "Proximity FPV Simulator",
+     "url": "https://guaroduino.itch.io/proximity-fvp",
+     "reviews": null,
+     "d1": null,
+     "age": 26,
+     "tags": [
+      "airplane",
+      "android",
+      "flight-simulator",
+      "fpv"
+     ]
+    },
+    {
+     "platform": "itch",
+     "id": "5360414",
+     "name": "Slice of life : Warmindo",
+     "url": "https://jaydenchii.itch.io/slice-of-life-warmindo",
+     "reviews": 3,
+     "d1": null,
+     "age": 27,
+     "tags": [
+      "Cooking",
+      "First-Person",
+      "Horror",
+      "Multiple Endings"
+     ]
+    },
+    {
+     "platform": "itch",
+     "id": "5471828",
+     "name": "Point of Failure",
+     "url": "https://pj88.itch.io/point-of-failure",
+     "reviews": null,
+     "d1": null,
+     "age": 12,
+     "tags": [
+      "Interactive Fiction",
+      "Atmospheric",
+      "Meaningful Choices",
+      "Multiple Endings"
+     ]
+    }
+   ],
+   "thumbs": {
+    "https://feliperfeit0.itch.io/one-more-launch": {
+     "src": "https://img.itch.zone/aW1nLzMzNjAwNzMxLnBuZw==/315x250%23c/wjoZKo.png",
+     "bg": "#0d1020"
+    },
+    "https://skinhate.itch.io/sorting-order": {
+     "src": "https://img.itch.zone/aW1nLzMzNDYzOTY2LnBuZw==/315x250%23c/KRLzR%2F.png",
+     "bg": "#030904"
+    },
+    "https://tuyoki.itch.io/of-the-world": {
+     "src": "https://img.itch.zone/aW1nLzI5NzA1OTMzLnBuZw==/315x250%23c/sw9tvI.png",
+     "bg": "#3d3043"
+    }
+   }
+  }
+ },
+ "same_as_public": false,
+ "watchlist": [],
+ "memo": {
+  "name": "Abyssal Lapidary",
+  "url": "https://store.steampowered.com/app/3797790/",
+  "platform": "steam",
+  "text": "RPG · Simulation · $17.99 · 플레이 시간 미상 · 퍼블리셔 있음 · 신작"
+ },
+ "weekly": null,
+ "discord": {
+  "content": "**내 범위 리포트 · 12월 11일 (금)**",
+  "embeds": [
+   {
+    "title": "Steam 인디 · 내 범위 급상승 Top 3 · 46회차",
+    "color": 7032763,
+    "description": "**1. [Abyssal Lapidary](https://store.steampowered.com/app/3797790/)** · New & Trending 91→9위 ▲82 · 리뷰 261(+231) · 동접 6,622(+34.1%) · $17.99 −12%\n신작 · 할인 12% · 공용 선정과 동일\n**2. [Blood of Rome](https://store.steampowered.com/app/2659460/)** · New & Trending 94→72위 ▲22 · 리뷰 289(+86) · 2일 +201 · 동접 742(−10.6%) · $9.99 −10%\n신작 · 셀프 퍼블리싱 · 데모\n**3. [Magicraft](https://store.steampowered.com/app/2103140/)** · Top Sellers 94→28위 ▲66 · 리뷰 15,346(+2) · 동접 2,163(+178.7%) · $15.99 −30%\n데모 · 할인 30% · 공용 큰 폭 변화와 동일",
+    "url": "https://store.steampowered.com/app/3797790/",
+    "image": {
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3797790/0317f192a4788b0e304605f2c5eae13b04deb011/header.jpg?t=1796886060"
+    },
+    "footer": {
+     "text": "본문 100개 → 내 범위 48개 · 밀린 이유: Multiplayer 37 · 정가 15 · 태그 6 · 플레이 5"
+    }
+   },
+   {
+    "title": "itch.io · 내 범위 급상승 Top 3 · 47회차",
+    "color": 7032763,
+    "description": "**1. [One More Launch](https://feliperfeit0.itch.io/one-more-launch)** · New & Popular 105→63위 ▲42 · 평점 2개 · 댓글 1(+1) · 무료\n신작 · 웹 · 공용 선정과 동일\n**2. [Sorting Order](https://skinhate.itch.io/sorting-order)** · Top Sellers 50→21위 ▲29 · 평점 24개(+10) · 4.4★ · 댓글 36(+18) · NYOP\nIn development · 신작 · Unity · 공용 큰 폭 변화와 동일\n**3. [Of The World](https://tuyoki.itch.io/of-the-world)** · Top Sellers 26→20위 ▲6 · 평점 130개(+2) · 7일 +28 · 4.7★ · 댓글 0 · NYOP\n신작 · 웹",
+    "url": "https://feliperfeit0.itch.io/one-more-launch",
+    "image": {
+     "url": "https://img.itch.zone/aW1nLzMzNjAwNzMxLnBuZw==/315x250%23c/wjoZKo.png"
+    },
+    "footer": {
+     "text": "본문 238개 → 내 범위 128개 · 밀린 이유: 엔진 63 · 태그 57 · Multiplayer 16 · 정가 4 · 플레이 3"
+    }
+   },
+   {
+    "title": "제작 관점 메모 · watchlist",
+    "color": 7032763,
+    "description": "**[Abyssal Lapidary](https://store.steampowered.com/app/3797790/)** (Steam)\nRPG · Simulation · $17.99 · 플레이 시간 미상 · 퍼블리셔 있음 · 신작",
+    "fields": [
+     {
+      "name": "watchlist",
+      "value": "비어 있음 — profile.json 의 watchlist.steam 에 appid, watchlist.itch 에 게임 id 를 넣으면 매일 변화를 보여 줍니다.",
+      "inline": false
+     }
+    ]
+   }
+  ],
+  "allowed_mentions": {
+   "parse": []
+  }
+ }
+}
