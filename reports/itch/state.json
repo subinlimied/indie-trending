@@ -1,8 +1,8 @@
 {
  "tags:2D": {
   "name": "2D",
-  "n": 45,
-  "date": "2026-12-12",
+  "n": 46,
+  "date": "2026-12-13",
   "since": "2026-10-23"
  },
  "tags:Idle": {
@@ -19,8 +19,8 @@
  },
  "tags:No generative AI was used": {
   "name": "No generative AI was used",
-  "n": 1,
-  "date": "2026-12-12",
+  "n": 2,
+  "date": "2026-12-13",
   "since": "2026-12-12"
  },
  "tags:Clicker": {
@@ -32,8 +32,8 @@
  "tags:Atmospheric": {
   "name": "Atmospheric",
   "n": 1,
-  "date": "2026-12-11",
-  "since": "2026-12-11"
+  "date": "2026-12-13",
+  "since": "2026-12-13"
  },
  "tags:Cozy": {
   "name": "Cozy",
@@ -49,26 +49,26 @@
  },
  "genre:Simulation": {
   "name": "Simulation",
-  "n": 48,
-  "date": "2026-12-12",
+  "n": 49,
+  "date": "2026-12-13",
   "since": "2026-10-20"
  },
  "genre:Action": {
   "name": "Action",
-  "n": 30,
-  "date": "2026-12-12",
+  "n": 31,
+  "date": "2026-12-13",
   "since": "2026-11-09"
  },
  "genre:Adventure": {
   "name": "Adventure",
-  "n": 2,
-  "date": "2026-12-11",
-  "since": "2026-12-10"
+  "n": 1,
+  "date": "2026-12-13",
+  "since": "2026-12-13"
  },
  "genre:Visual Novel": {
   "name": "Visual Novel",
-  "n": 48,
-  "date": "2026-12-12",
+  "n": 49,
+  "date": "2026-12-13",
   "since": "2026-10-20"
  },
  "genre:Strategy": {
@@ -79,14 +79,14 @@
  },
  "made_with:Godot": {
   "name": "Godot",
-  "n": 13,
-  "date": "2026-12-12",
+  "n": 14,
+  "date": "2026-12-13",
   "since": "2026-11-29"
  },
  "made_with:Unity": {
   "name": "Unity",
-  "n": 43,
-  "date": "2026-12-12",
+  "n": 44,
+  "date": "2026-12-13",
   "since": "2026-10-25"
  },
  "made_with:Unreal Engine": {
@@ -96,15 +96,15 @@
   "since": "2026-12-08"
  },
  "pick": {
-  "name": "Dating Killmulator",
+  "name": "WCW vs nWo WrestleFest unofficial mod",
   "n": 1,
-  "date": "2026-12-12",
-  "since": "2026-12-12"
+  "date": "2026-12-13",
+  "since": "2026-12-13"
  },
  "tags:Dating Sim": {
   "name": "Dating Sim",
-  "n": 44,
-  "date": "2026-12-12",
+  "n": 45,
+  "date": "2026-12-13",
   "since": "2026-10-24"
  },
  "tags:Card Game": {
@@ -133,20 +133,20 @@
  },
  "made_with:Ren'Py": {
   "name": "Ren'Py",
-  "n": 47,
-  "date": "2026-12-12",
+  "n": 48,
+  "date": "2026-12-13",
   "since": "2026-10-21"
  },
  "tags:Horror": {
   "name": "Horror",
-  "n": 46,
-  "date": "2026-12-12",
+  "n": 47,
+  "date": "2026-12-13",
   "since": "2026-10-22"
  },
  "tags:3D": {
   "name": "3D",
-  "n": 5,
-  "date": "2026-12-12",
+  "n": 6,
+  "date": "2026-12-13",
   "since": "2026-12-08"
  },
  "tags:First-Person": {
@@ -187,14 +187,14 @@
  },
  "tags:Psychological Horror": {
   "name": "Psychological Horror",
-  "n": 1,
-  "date": "2026-12-12",
+  "n": 2,
+  "date": "2026-12-13",
   "since": "2026-12-12"
  },
  "genre:Role Playing": {
   "name": "Role Playing",
-  "n": 3,
-  "date": "2026-12-12",
+  "n": 4,
+  "date": "2026-12-13",
   "since": "2026-12-10"
  },
  "made_with:PICO-8": {
@@ -205,15 +205,15 @@
  },
  "made_with:RPG Maker": {
   "name": "RPG Maker",
-  "n": 2,
-  "date": "2026-12-12",
+  "n": 3,
+  "date": "2026-12-13",
   "since": "2026-12-11"
  },
  "tags:Dark": {
   "name": "Dark",
-  "n": 2,
-  "date": "2026-12-08",
-  "since": "2026-12-07"
+  "n": 1,
+  "date": "2026-12-13",
+  "since": "2026-12-13"
  },
  "tags:Anime": {
   "name": "Anime",
@@ -332,7 +332,7 @@
  "made_with:MonoGame": {
   "name": "MonoGame",
   "n": 1,
-  "date": "2026-12-10",
-  "since": "2026-12-10"
+  "date": "2026-12-13",
+  "since": "2026-12-13"
  }
 }
