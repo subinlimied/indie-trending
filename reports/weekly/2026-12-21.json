@@ -1,0 +1,360 @@
+{
+ "date": "2026-12-21",
+ "dates": [
+  "2026-12-15",
+  "2026-12-16",
+  "2026-12-17",
+  "2026-12-18",
+  "2026-12-19",
+  "2026-12-20",
+  "2026-12-21"
+ ],
+ "tag_count": 40,
+ "games_total": 17265,
+ "niche_png": "2026-12-21-niche.png",
+ "window_days": 365,
+ "success_reviews": 500,
+ "mid_reviews": 100,
+ "top": [
+  {
+   "name": "Dating Sim",
+   "n": 263,
+   "p_success": 10.3,
+   "p_mid": 22.8,
+   "median": 16,
+   "niche": 36.0
+  },
+  {
+   "name": "Souls-like",
+   "n": 205,
+   "p_success": 8.8,
+   "p_mid": 18.5,
+   "median": 0,
+   "niche": 31.2
+  },
+  {
+   "name": "City Builder",
+   "n": 340,
+   "p_success": 6.5,
+   "p_mid": 15.3,
+   "median": 0.0,
+   "niche": 22.5
+  },
+  {
+   "name": "Base Building",
+   "n": 695,
+   "p_success": 6.3,
+   "p_mid": 13.4,
+   "median": 0,
+   "niche": 15.5
+  },
+  {
+   "name": "Metroidvania",
+   "n": 186,
+   "p_success": 5.4,
+   "p_mid": 16.1,
+   "median": 11.0,
+   "niche": 27.9
+  }
+ ],
+ "niche": [
+  {
+   "name": "Dating Sim",
+   "n": 263,
+   "p_success": 10.3,
+   "p_mid": 22.8,
+   "median": 16,
+   "niche": 36.0
+  },
+  {
+   "name": "Souls-like",
+   "n": 205,
+   "p_success": 8.8,
+   "p_mid": 18.5,
+   "median": 0,
+   "niche": 31.2
+  },
+  {
+   "name": "Metroidvania",
+   "n": 186,
+   "p_success": 5.4,
+   "p_mid": 16.1,
+   "median": 11.0,
+   "niche": 27.9
+  }
+ ],
+ "boards": {
+  "steam": {
+   "pngs": [
+    "2026-12-21-board-steam.png"
+   ],
+   "count": 16,
+   "games": [
+    {
+     "name": "Abyssal Lapidary",
+     "url": "https://store.steampowered.com/app/3797790/",
+     "metric": "7일 리뷰 +3356.7%",
+     "hits": 9,
+     "days": 3,
+     "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3797790/29a4f4719ab13747f5db9105eadf43fa60b285bc/header.jpg"
+    },
+    {
+     "name": "Drunken Goddess Reflux",
+     "url": "https://store.steampowered.com/app/4150720/",
+     "metric": "New & Trending 1위",
+     "hits": 4,
+     "days": 3,
+     "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/7d4ab50bd6073a912094cb2b17d0617415e002d3/header.jpg"
+    },
+    {
+     "name": "IRON NEST: Heavy Turret Simulator",
+     "url": "https://store.steampowered.com/app/2950790/",
+     "metric": "New & Trending 42위",
+     "hits": 3,
+     "days": 1,
+     "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2950790/b8652fd325ab17681cc56447390e21fd387e3ff8/header_alt_assets_1.jpg"
+    },
+    {
+     "name": "Stuck On Me",
+     "url": "https://store.steampowered.com/app/5589670/",
+     "metric": "Top Sellers ▲29",
+     "hits": 3,
+     "days": 2,
+     "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5589670/7246f6674aac48d5b848a9df9bcf38dfc376ccac/header.jpg"
+    },
+    {
+     "name": "GEARSMITH",
+     "url": "https://store.steampowered.com/app/5467120/",
+     "metric": "리뷰 증가율 +1205.9%",
+     "hits": 3,
+     "days": 3,
+     "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5467120/6a3f567bef3a68323140ec3882428492e83c03d8/header.jpg"
+    },
+    {
+     "name": "Abyssus",
+     "url": "https://store.steampowered.com/app/1721110/",
+     "metric": "Top Sellers ▲68",
+     "hits": 2,
+     "days": 1,
+     "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1721110/ec646be95fc7565db6952ad4c42a687c3244cf76/header.jpg"
+    },
+    {
+     "name": "Rift of the NecroDancer",
+     "url": "https://store.steampowered.com/app/2073250/",
+     "metric": "Top Sellers ▲26",
+     "hits": 2,
+     "days": 1,
+     "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2073250/b4a93c5083617e6e83f0ec4c894593f10211dd50/header_alt_assets_14.jpg"
+    },
+    {
+     "name": "No, I'm not a Human",
+     "url": "https://store.steampowered.com/app/3180070/",
+     "metric": "Top Sellers ▲20",
+     "hits": 2,
+     "days": 1,
+     "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3180070/bd0f5b797769bd293ce0a05690e361853e7060d2/header_alt_assets_0.jpg"
+    },
+    {
+     "name": "One More Lawn",
+     "url": "https://store.steampowered.com/app/5378110/",
+     "metric": "Top Sellers ▲49",
+     "hits": 2,
+     "days": 1,
+     "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5378110/2868b0d0cdadcf6462033158833c9310ebfd26d9/header_alt_assets_0.jpg"
+    },
+    {
+     "name": "World League Football",
+     "url": "https://store.steampowered.com/app/5484940/",
+     "metric": "리뷰 증가율 +692.1%",
+     "hits": 2,
+     "days": 2,
+     "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5484940/071ce51c0fd5cd68ef9b09c8abe68b09f3c116d7/header.jpg"
+    },
+    {
+     "name": "Lost Bitcoin",
+     "url": "https://store.steampowered.com/app/5427110/",
+     "metric": "리뷰 +770",
+     "hits": 2,
+     "days": 2,
+     "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5427110/6ae17d67a62ca84579558904b4feda3d26ae5c49/header.jpg"
+    },
+    {
+     "name": "Blood of Rome",
+     "url": "https://store.steampowered.com/app/2659460/",
+     "metric": "Top Sellers ▲4",
+     "hits": 1,
+     "days": 1,
+     "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2659460/0800d4eae4fff319e49940c3dc4f943f8f47df1e/header.jpg"
+    },
+    {
+     "name": "Finals Week ✍🏻",
+     "url": "https://store.steampowered.com/app/4715160/",
+     "metric": "Top Sellers ▲22",
+     "hits": 1,
+     "days": 1,
+     "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4715160/3d05c4f85866620b0b47754e30414cb4414b42dc/header.jpg"
+    },
+    {
+     "name": "Dirt Town",
+     "url": "https://store.steampowered.com/app/5275590/",
+     "metric": "리뷰 +1,193",
+     "hits": 1,
+     "days": 1,
+     "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/d94a07a1f6798bd0dfda188926617b9156889f25/header.jpg"
+    },
+    {
+     "name": "Mayday Airways",
+     "url": "https://store.steampowered.com/app/5460910/",
+     "metric": "Top Sellers ▲20",
+     "hits": 1,
+     "days": 1,
+     "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5460910/4e159bfcfbb59cd9cd86d1d1b7a2ed2a85713e1b/header.jpg"
+    },
+    {
+     "name": "TROLLHEIM: GNOMES",
+     "url": "https://store.steampowered.com/app/4139890/",
+     "metric": "리뷰 증가율 +698.4%",
+     "hits": 1,
+     "days": 1,
+     "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4139890/a39e7444cf0ab5e8174d99208f618417594d4497/header_alt_assets_2.jpg"
+    }
+   ]
+  },
+  "itch": {
+   "pngs": [
+    "2026-12-21-board-itch.png"
+   ],
+   "count": 16,
+   "games": [
+    {
+     "name": "Insomnia",
+     "url": "https://mcryxstudios.itch.io/insomnia-jeff-the-killer",
+     "metric": "Top Sellers ▼9",
+     "hits": 5,
+     "days": 3,
+     "image_url": "https://img.itch.zone/aW1nLzI5MjY1Mjc3LnBuZw==/315x250%23c/QLnjwu.png"
+    },
+    {
+     "name": "X-COM: UFO Defense 3D",
+     "url": "https://kalelreturns89.itch.io/x-com-ufo-defense-3d",
+     "metric": "평점 수 +450.0%",
+     "hits": 4,
+     "days": 2,
+     "image_url": "https://img.itch.zone/aW1nLzMyODIwMjQyLnBuZw==/315x250%23c/yCTEia.png"
+    },
+    {
+     "name": "Twisty Infinity",
+     "url": "https://soodarong.itch.io/twisty-infinity",
+     "metric": "Top Sellers ▲37",
+     "hits": 3,
+     "days": 2,
+     "image_url": "https://img.itch.zone/aW1nLzMxODQ0MDYwLnBuZw==/315x250%23c/JIiXjC.png"
+    },
+    {
+     "name": "Sorting Order [Early Access]",
+     "url": "https://skinhate.itch.io/sorting-order",
+     "metric": "평점 증가율 +221.4%",
+     "hits": 3,
+     "days": 3,
+     "image_url": "https://img.itch.zone/aW1nLzMzNDYzOTY2LnBuZw==/315x250%23c/KRLzR%2F.png"
+    },
+    {
+     "name": "Helping Your Boyfriend",
+     "url": "https://zieelane.itch.io/helping-your-boyfriend",
+     "metric": "평점 +190",
+     "hits": 3,
+     "days": 3,
+     "image_url": "https://img.itch.zone/aW1nLzMwMTM1Mzc4LmdpZg==/315x250%23c/J3j0JQ.gif"
+    },
+    {
+     "name": "The Freak Circus",
+     "url": "https://garula.itch.io/the-freak-circus",
+     "metric": "평점 +68",
+     "hits": 3,
+     "days": 3,
+     "image_url": "https://img.itch.zone/aW1nLzIxNjQxODI1LnBuZw==/315x250%23c/LC5bpl.png"
+    },
+    {
+     "name": "My Fiancé is a Fiend [DEMO]",
+     "url": "https://akilargie.itch.io/my-fiance-is-a-fiend",
+     "metric": "New & Popular 1위",
+     "hits": 2,
+     "days": 1,
+     "image_url": "https://img.itch.zone/aW1nLzI4MTY1ODczLnBuZw==/315x250%23c/RszzRk.png"
+    },
+    {
+     "name": "Magic Unfolding",
+     "url": "https://azeluth.itch.io/magic-unfolding",
+     "metric": "Top Sellers ▲28",
+     "hits": 2,
+     "days": 1,
+     "image_url": "https://img.itch.zone/aW1nLzE0NTkxNzY5LnBuZw==/315x250%23c/lW%2BAmc.png"
+    },
+    {
+     "name": "DeCube",
+     "url": "https://bitemegames.itch.io/decube",
+     "metric": "Top Sellers ▲22",
+     "hits": 2,
+     "days": 1,
+     "image_url": "https://img.itch.zone/aW1nLzMyMTc5MDA5LmdpZg==/315x250%23c/88TGE2.gif"
+    },
+    {
+     "name": "Pixel Picture Pile",
+     "url": "https://pixalicious.itch.io/pixel-picture-pile",
+     "metric": "New & Popular ▲41",
+     "hits": 2,
+     "days": 1,
+     "image_url": "https://img.itch.zone/aW1nLzMzOTYyOTA2LnBuZw==/315x250%23c/LegFLc.png"
+    },
+    {
+     "name": "VALDMARK | Medieval Sandbox RPG",
+     "url": "https://ynotved.itch.io/valdmark",
+     "metric": "Top Sellers ▲30",
+     "hits": 2,
+     "days": 1,
+     "image_url": "https://img.itch.zone/aW1nLzMyOTQzNTUxLnBuZw==/315x250%23c/z8F25%2F.png"
+    },
+    {
+     "name": "Trench Engr.",
+     "url": "https://turkraftgames.itch.io/trench-engr",
+     "metric": "평점 증가율 +50.0%",
+     "hits": 2,
+     "days": 2,
+     "image_url": "https://img.itch.zone/aW1nLzMyNDgxNTkyLmdpZg==/315x250%23c/TDBy4o.gif"
+    },
+    {
+     "name": "Engine Works",
+     "url": "https://freddyfab.itch.io/engine-works",
+     "metric": "New & Popular ▲21",
+     "hits": 1,
+     "days": 1,
+     "image_url": "https://img.itch.zone/aW1nLzMzOTc0NjU5LnBuZw==/315x250%23c/szAaZu.png"
+    },
+    {
+     "name": "Prairie Fire: Socialist Strategy Game",
+     "url": "https://eggfieldgames.itch.io/prairie-fire",
+     "metric": "Top Sellers ▲40",
+     "hits": 1,
+     "days": 1,
+     "image_url": "https://img.itch.zone/aW1nLzMzMDQyNzk3LnBuZw==/315x250%23c/W2sOCh.png"
+    },
+    {
+     "name": "Neon Snake",
+     "url": "https://anabelle72.itch.io/neon-snake",
+     "metric": "Top Sellers ▲29",
+     "hits": 1,
+     "days": 1,
+     "image_url": "https://img.itch.zone/aW1nLzMzNTU2Mzg4LnBuZw==/315x250%23c/7WOn73.png"
+    },
+    {
+     "name": "Undercard Physics Boxing",
+     "url": "https://count10.itch.io/undercard",
+     "metric": "평점 증가율 +41.1%",
+     "hits": 1,
+     "days": 1,
+     "image_url": "https://img.itch.zone/aW1nLzMwODkyMDk5LnBuZw==/315x250%23c/TSeBCb.png"
+    }
+   ]
+  }
+ }
+}
