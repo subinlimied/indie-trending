@@ -1,38 +1,38 @@
 {
  "tag:Casual": {
   "name": "Casual",
-  "n": 51,
-  "date": "2026-12-17",
+  "n": 52,
+  "date": "2026-12-23",
   "since": "2026-10-21"
  },
  "tag:Simulation": {
   "name": "Simulation",
-  "n": 51,
-  "date": "2026-12-17",
+  "n": 52,
+  "date": "2026-12-23",
   "since": "2026-10-21"
  },
  "tag:Action": {
   "name": "Action",
-  "n": 51,
-  "date": "2026-12-17",
+  "n": 52,
+  "date": "2026-12-23",
   "since": "2026-10-21"
  },
  "tag:Strategy": {
   "name": "Strategy",
-  "n": 51,
-  "date": "2026-12-17",
+  "n": 52,
+  "date": "2026-12-23",
   "since": "2026-10-21"
  },
  "tag:Adventure": {
   "name": "Adventure",
-  "n": 51,
-  "date": "2026-12-17",
+  "n": 52,
+  "date": "2026-12-23",
   "since": "2026-10-21"
  },
  "tag:Early Access": {
   "name": "Early Access",
-  "n": 51,
-  "date": "2026-12-17",
+  "n": 52,
+  "date": "2026-12-23",
   "since": "2026-10-21"
  },
  "tag:Racing": {
@@ -44,8 +44,8 @@
  "tag:Pixel Graphics": {
   "name": "Pixel Graphics",
   "n": 1,
-  "date": "2026-12-12",
-  "since": "2026-12-12"
+  "date": "2026-12-23",
+  "since": "2026-12-23"
  },
  "tag:Free to Play": {
   "name": "Free to Play",
@@ -67,15 +67,15 @@
  },
  "tag:Multiplayer": {
   "name": "Multiplayer",
-  "n": 1,
-  "date": "2026-12-17",
+  "n": 2,
+  "date": "2026-12-23",
   "since": "2026-12-17"
  },
  "pick": {
-  "name": "Blood of Rome",
+  "name": "over the hill",
   "n": 1,
-  "date": "2026-12-17",
-  "since": "2026-12-17"
+  "date": "2026-12-23",
+  "since": "2026-12-23"
  },
  "tag:RPG": {
   "name": "RPG",
@@ -97,8 +97,8 @@
  },
  "tag:Co-op": {
   "name": "Co-op",
-  "n": 1,
-  "date": "2026-12-17",
+  "n": 2,
+  "date": "2026-12-23",
   "since": "2026-12-17"
  },
  "tag:Online Co-Op": {
@@ -271,15 +271,15 @@
  },
  "tag:Incremental": {
   "name": "Incremental",
-  "n": 2,
-  "date": "2026-12-16",
-  "since": "2026-12-15"
+  "n": 1,
+  "date": "2026-12-23",
+  "since": "2026-12-23"
  },
  "tag:Relaxing": {
   "name": "Relaxing",
   "n": 1,
-  "date": "2026-11-27",
-  "since": "2026-11-27"
+  "date": "2026-12-23",
+  "since": "2026-12-23"
  },
  "tag:Physics": {
   "name": "Physics",
@@ -340,5 +340,11 @@
   "n": 1,
   "date": "2026-12-10",
   "since": "2026-12-10"
+ },
+ "tag:Rogue-lite": {
+  "name": "Rogue-lite",
+  "n": 1,
+  "date": "2026-12-23",
+  "since": "2026-12-23"
  }
 }
