@@ -1,0 +1,2465 @@
+{
+ "kind": "media",
+ "platform": "media",
+ "platform_ko": "미디어·밈",
+ "date": "2026-12-24",
+ "round": 61,
+ "prev_date": "2026-12-23",
+ "status": [
+  [
+   "회차",
+   "61회차"
+  ],
+  [
+   "비교 대상",
+   "2026-12-23 · 1일치"
+  ],
+  [
+   "틱톡·인스타",
+   "2건 / KYM 6"
+  ],
+  [
+   "새 밈",
+   "4건"
+  ],
+  [
+   "제외 필터",
+   "4건"
+  ],
+  [
+   "게임 교차",
+   "4건"
+  ],
+  [
+   "Threads",
+   "토큰 없음"
+  ],
+  [
+   "릴스·틱톡 정리",
+   "영상 30개 · 항목 30"
+  ],
+  [
+   "수집",
+   "2026-12-24 01:03:59 UTC"
+  ]
+ ],
+ "collect_line": "소스 12/18 정상 · 건너뜀 1 · KYM 6건(틱톡·인스타 2) · 새 밈 4 · Reddit 0/6 · 검색 9/10 · 위키 19/18 · 제외 필터 4건 · 실패: Reddit r/TikTokCringe, Reddit r/memes, Reddit r/popculturechat, Reddit r/shorts, Reddit r/gaming, Reddit r/IndieGaming · Threads: 토큰 없음 · 릴스 정리 영상 30개 · 항목 30",
+ "basis_line": "KYM 뉴스피드·확정·제출 RSS + 검색 tiktok/instagram/reels (최근 48시간) · Reddit top(t=day) 8개 × 6개 서브레딧 · YouTube 인기 급상승 KR·US Top 10(60초 이하는 쇼츠 표시, 키 있을 때) · Google 트렌드 일간 KR·US · 위키백과 조회수 상위 en·ko · 릴스·틱톡 트렌드 정리 = YouTube 검색 8개 검색어 × 최근 14일 조회수순 10개(키 있을 때, 제목·설명의 목록 줄·해시태그·챌린지/사운드 구절을 항목으로) · Imgflip 인기 템플릿 100개 중 상위 30 · Threads 키워드 검색 TOP·RECENT 각 100건(토큰 있을 때, 24시간 게시 수는 RECENT 기준이라 100건에서 포화) · 제외 필터 = config media.exclude_keywords (정치·경제·스포츠·사건사고, 사람 이름은 못 거름) · 게임 교차 = Steam·itch 스냅샷 게임 이름과 대조",
+ "pick": {
+  "kind": "search",
+  "query": "tiktok",
+  "title": "New Cartoon Crush Unlocked!",
+  "url": "https://knowyourmeme.com/memes/new-cartoon-crush-unlocked",
+  "image": "https://i.kym-cdn.com/entries/icons/original/000/057/985/Untitled_Design_(54).png",
+  "published": "2026-12-16T22:19:30Z",
+  "modified": "2026-12-24T00:29:26Z",
+  "summary": "New Cartoon Crush Unlocked! refers to a catchphrase and viral audio meme derived from a February 2024 video posted by animation commentary YouTuber Sabersp",
+  "status": "confirmed",
+  "about": "New Cartoon Crush Unlocked! refers to a catchphrase and viral audio meme derived from a February 2024 video posted by animation commentary YouTuber Saberspark (@Saberspark), which is commonly perceived as cringe and mocked online. The phrase, often used mockingly toward Saberspark or ironically in reference to other animated characters, began spreading in December 2026 amid a wave of backlash against the YouTuber and in combination with the AI Saberspark Raised Fist meme.",
+  "platforms": [
+   "TikTok",
+   "YouTube"
+  ],
+  "updated_only": true,
+  "kinds": [
+   "search"
+  ],
+  "new": false,
+  "streak": 1,
+  "since": "2026-12-24",
+  "reason": "KYM 최신 TikTok 항목"
+ },
+ "platform_counts": [
+  [
+   "TikTok",
+   2
+  ],
+  [
+   "YouTube",
+   2
+  ]
+ ],
+ "shortform": [
+  {
+   "kind": "search",
+   "query": "tiktok",
+   "title": "New Cartoon Crush Unlocked!",
+   "url": "https://knowyourmeme.com/memes/new-cartoon-crush-unlocked",
+   "image": "https://i.kym-cdn.com/entries/icons/original/000/057/985/Untitled_Design_(54).png",
+   "published": "2026-12-16T22:19:30Z",
+   "modified": "2026-12-24T00:29:26Z",
+   "summary": "New Cartoon Crush Unlocked! refers to a catchphrase and viral audio meme derived from a February 2024 video posted by animation commentary YouTuber Sabersp",
+   "status": "confirmed",
+   "about": "New Cartoon Crush Unlocked! refers to a catchphrase and viral audio meme derived from a February 2024 video posted by animation commentary YouTuber Saberspark (@Saberspark), which is commonly perceived as cringe and mocked online. The phrase, often used mockingly toward Saberspark or ironically in reference to other animated characters, began spreading in December 2026 amid a wave of backlash against the YouTuber and in combination with the AI Saberspark Raised Fist meme.",
+   "platforms": [
+    "TikTok",
+    "YouTube"
+   ],
+   "updated_only": true,
+   "kinds": [
+    "search"
+   ],
+   "new": false
+  },
+  {
+   "kind": "search",
+   "query": "tiktok",
+   "title": "AI Saberspark Raised Fist",
+   "url": "https://knowyourmeme.com/memes/ai-saberspark-raised-fist",
+   "image": "https://i.kym-cdn.com/entries/icons/original/000/057/984/AI_Saberspark_meme_banner_image.jpg",
+   "published": "2026-12-16T20:54:40Z",
+   "modified": "2026-12-23T07:05:51Z",
+   "summary": "AI Saberspark Raised Fist, also known simply as the AI Saberspark Meme, refers to an AI-generated 3D caricature of animation reviewer, YouTuber and streame",
+   "status": "confirmed",
+   "about": "AI Saberspark Raised Fist, also known simply as the AI Saberspark Meme, refers to an AI-generated 3D caricature of animation reviewer, YouTuber and streamer Saberspark, which circulated as a reaction meme in December 2026, primarily used to mock his online commentary and humorously reference his reputation as a YouTube reviewer. The meme, which is often paired with captions like \"new cartoon crush unlocked!\" and \"we genuinely got mfs that look like this,\" emerged sometime in early December 2026 and is based on an earlier cartoon illustration of Saberspark wearing an orange T-shirt with his fi…",
+   "platforms": [
+    "TikTok",
+    "YouTube"
+   ],
+   "updated_only": true,
+   "kinds": [
+    "search"
+   ],
+   "new": false
+  }
+ ],
+ "kym_all": [
+  {
+   "kind": "submissions",
+   "title": "Lion (Slang)",
+   "url": "https://knowyourmeme.com/memes/lion-slang",
+   "published": "2026-12-23T21:19:08Z",
+   "summary": "Read More",
+   "platforms": [],
+   "status": "submission",
+   "image": "https://i.kym-cdn.com/entries/icons/original/000/058/018/Screenshot_2026-12-23_161814.png",
+   "modified": "2026-12-23T21:19:08Z",
+   "kinds": [
+    "submissions"
+   ],
+   "new": true
+  },
+  {
+   "kind": "submissions",
+   "title": "Giga (Slang)",
+   "url": "https://knowyourmeme.com/memes/giga-slang",
+   "published": "2026-12-23T21:17:08Z",
+   "summary": "Read More",
+   "platforms": [],
+   "status": "submission",
+   "image": "https://i.kym-cdn.com/entries/icons/original/000/058/017/Screenshot_2026-12-23_161621.png",
+   "modified": "2026-12-23T21:17:08Z",
+   "kinds": [
+    "submissions"
+   ],
+   "new": true
+  },
+  {
+   "kind": "submissions",
+   "title": "I Want a Hamburger Please Sir",
+   "url": "https://knowyourmeme.com/memes/i-want-a-hamburger-please-sir",
+   "published": "2026-12-23T13:57:36Z",
+   "summary": "Read More",
+   "platforms": [],
+   "status": "submission",
+   "image": "https://i.kym-cdn.com/entries/icons/original/000/058/016/burger_(1).png",
+   "about": "I Want a Hamburger Please Sir is a clip from the 2015 song ‘Pogo-Forget’. It became a trend on TikTok and YouTube between November and December 2026.",
+   "modified": "2026-12-23T19:57:07Z",
+   "kinds": [
+    "submissions"
+   ],
+   "new": true
+  },
+  {
+   "kind": "submissions",
+   "title": "MFC (Meher Fast Food Corner)",
+   "url": "https://knowyourmeme.com/memes/mfc-meher-fast-food-corner",
+   "published": "2026-12-22T09:32:49Z",
+   "summary": "Read More",
+   "platforms": [],
+   "status": "submission",
+   "image": "https://i.kym-cdn.com/entries/icons/original/000/058/011/MFC.png",
+   "about": "MFC is a small fast-food restaurant in Pakistan. The full form is Meher Fast Food Corner. In December 2026, the internet jokingly treated it as an alternative to KFC or a competitor of KFC. It became popular due to a TikTok advertisement with its own AI-generated promotional song.",
+   "modified": "2026-12-23T13:43:37Z",
+   "kinds": [
+    "submissions"
+   ],
+   "new": false
+  },
+  {
+   "kind": "search",
+   "query": "tiktok",
+   "title": "New Cartoon Crush Unlocked!",
+   "url": "https://knowyourmeme.com/memes/new-cartoon-crush-unlocked",
+   "image": "https://i.kym-cdn.com/entries/icons/original/000/057/985/Untitled_Design_(54).png",
+   "published": "2026-12-16T22:19:30Z",
+   "modified": "2026-12-24T00:29:26Z",
+   "summary": "New Cartoon Crush Unlocked! refers to a catchphrase and viral audio meme derived from a February 2024 video posted by animation commentary YouTuber Sabersp",
+   "status": "confirmed",
+   "about": "New Cartoon Crush Unlocked! refers to a catchphrase and viral audio meme derived from a February 2024 video posted by animation commentary YouTuber Saberspark (@Saberspark), which is commonly perceived as cringe and mocked online. The phrase, often used mockingly toward Saberspark or ironically in reference to other animated characters, began spreading in December 2026 amid a wave of backlash against the YouTuber and in combination with the AI Saberspark Raised Fist meme.",
+   "platforms": [
+    "TikTok",
+    "YouTube"
+   ],
+   "updated_only": true,
+   "kinds": [
+    "search"
+   ],
+   "new": false
+  },
+  {
+   "kind": "search",
+   "query": "tiktok",
+   "title": "AI Saberspark Raised Fist",
+   "url": "https://knowyourmeme.com/memes/ai-saberspark-raised-fist",
+   "image": "https://i.kym-cdn.com/entries/icons/original/000/057/984/AI_Saberspark_meme_banner_image.jpg",
+   "published": "2026-12-16T20:54:40Z",
+   "modified": "2026-12-23T07:05:51Z",
+   "summary": "AI Saberspark Raised Fist, also known simply as the AI Saberspark Meme, refers to an AI-generated 3D caricature of animation reviewer, YouTuber and streame",
+   "status": "confirmed",
+   "about": "AI Saberspark Raised Fist, also known simply as the AI Saberspark Meme, refers to an AI-generated 3D caricature of animation reviewer, YouTuber and streamer Saberspark, which circulated as a reaction meme in December 2026, primarily used to mock his online commentary and humorously reference his reputation as a YouTube reviewer. The meme, which is often paired with captions like \"new cartoon crush unlocked!\" and \"we genuinely got mfs that look like this,\" emerged sometime in early December 2026 and is based on an earlier cartoon illustration of Saberspark wearing an orange T-shirt with his fi…",
+   "platforms": [
+    "TikTok",
+    "YouTube"
+   ],
+   "updated_only": true,
+   "kinds": [
+    "search"
+   ],
+   "new": false
+  }
+ ],
+ "kym_new": 3,
+ "new_memes": [
+  {
+   "kind": "submissions",
+   "title": "Lion (Slang)",
+   "url": "https://knowyourmeme.com/memes/lion-slang",
+   "published": "2026-12-23T21:19:08Z",
+   "summary": "Read More",
+   "platforms": [],
+   "status": "submission",
+   "image": "https://i.kym-cdn.com/entries/icons/original/000/058/018/Screenshot_2026-12-23_161814.png",
+   "modified": "2026-12-23T21:19:08Z",
+   "kinds": [
+    "submissions"
+   ],
+   "new": true
+  },
+  {
+   "kind": "submissions",
+   "title": "Giga (Slang)",
+   "url": "https://knowyourmeme.com/memes/giga-slang",
+   "published": "2026-12-23T21:17:08Z",
+   "summary": "Read More",
+   "platforms": [],
+   "status": "submission",
+   "image": "https://i.kym-cdn.com/entries/icons/original/000/058/017/Screenshot_2026-12-23_161621.png",
+   "modified": "2026-12-23T21:17:08Z",
+   "kinds": [
+    "submissions"
+   ],
+   "new": true
+  },
+  {
+   "kind": "submissions",
+   "title": "I Want a Hamburger Please Sir",
+   "url": "https://knowyourmeme.com/memes/i-want-a-hamburger-please-sir",
+   "published": "2026-12-23T13:57:36Z",
+   "summary": "Read More",
+   "platforms": [],
+   "status": "submission",
+   "image": "https://i.kym-cdn.com/entries/icons/original/000/058/016/burger_(1).png",
+   "about": "I Want a Hamburger Please Sir is a clip from the 2015 song ‘Pogo-Forget’. It became a trend on TikTok and YouTube between November and December 2026.",
+   "modified": "2026-12-23T19:57:07Z",
+   "kinds": [
+    "submissions"
+   ],
+   "new": true
+  },
+  {
+   "kind": "submissions",
+   "title": "MFC (Meher Fast Food Corner)",
+   "url": "https://knowyourmeme.com/memes/mfc-meher-fast-food-corner",
+   "published": "2026-12-22T09:32:49Z",
+   "summary": "Read More",
+   "platforms": [],
+   "status": "submission",
+   "image": "https://i.kym-cdn.com/entries/icons/original/000/058/011/MFC.png",
+   "about": "MFC is a small fast-food restaurant in Pakistan. The full form is Meher Fast Food Corner. In December 2026, the internet jokingly treated it as an alternative to KFC or a competitor of KFC. It became popular due to a TikTok advertisement with its own AI-generated promotional song.",
+   "modified": "2026-12-23T13:43:37Z",
+   "kinds": [
+    "submissions"
+   ],
+   "new": false
+  }
+ ],
+ "reddit": [
+  {
+   "sub": "TikTokCringe",
+   "status": "fail",
+   "error": "HTTPError: HTTP Error 404: Not Found",
+   "items": []
+  },
+  {
+   "sub": "memes",
+   "status": "fail",
+   "error": "HTTPError: HTTP Error 404: Not Found",
+   "items": []
+  },
+  {
+   "sub": "popculturechat",
+   "status": "fail",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "items": []
+  },
+  {
+   "sub": "shorts",
+   "status": "fail",
+   "error": "HTTPError: HTTP Error 404: Not Found",
+   "items": []
+  },
+  {
+   "sub": "gaming",
+   "status": "fail",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "items": []
+  },
+  {
+   "sub": "IndieGaming",
+   "status": "fail",
+   "error": "HTTPError: HTTP Error 404: Not Found",
+   "items": []
+  }
+ ],
+ "youtube": {
+  "KR": {
+   "status": "ok",
+   "error": "",
+   "items": [
+    {
+     "rank": 1,
+     "id": "I0OJc7eKY3E",
+     "title": "Love Options",
+     "channel": "Release - Topic",
+     "views": 183634,
+     "likes": 2928,
+     "duration": 195,
+     "shorts": false,
+     "url": "https://www.youtube.com/watch?v=I0OJc7eKY3E",
+     "thumb": "https://i.ytimg.com/vi/I0OJc7eKY3E/mqdefault.jpg",
+     "published": "2026-12-22T03:16:52Z"
+    },
+    {
+     "rank": 2,
+     "id": "SQiwn2MGL-w",
+     "title": "[젤다의 전설] 공식 예고편",
+     "channel": "소니픽쳐스코리아",
+     "views": 1437128,
+     "likes": 7664,
+     "duration": 139,
+     "shorts": false,
+     "url": "https://www.youtube.com/watch?v=SQiwn2MGL-w",
+     "thumb": "https://i.ytimg.com/vi/SQiwn2MGL-w/mqdefault.jpg",
+     "published": "2026-12-22T14:25:54Z"
+    },
+    {
+     "rank": 3,
+     "id": "gUmk37EoqFM",
+     "title": "SLL 4강에서 성사된 상교록｜SLL EP.18",
+     "channel": "튜브김민교",
+     "views": 697113,
+     "likes": 2868,
+     "duration": 7518,
+     "shorts": false,
+     "url": "https://www.youtube.com/watch?v=gUmk37EoqFM",
+     "thumb": "https://i.ytimg.com/vi/gUmk37EoqFM/mqdefault.jpg",
+     "published": "2026-12-23T06:03:56Z"
+    },
+    {
+     "rank": 4,
+     "id": "mSPIP5DAUzw",
+     "title": "Winter",
+     "channel": "엠씨더맥스(M.C THE MAX) - Topic",
+     "views": 270071,
+     "likes": 2280,
+     "duration": 241,
+     "shorts": false,
+     "url": "https://www.youtube.com/watch?v=mSPIP5DAUzw",
+     "thumb": "https://i.ytimg.com/vi/mSPIP5DAUzw/mqdefault.jpg",
+     "published": "2026-12-21T09:04:59Z"
+    },
+    {
+     "rank": 5,
+     "id": "Tq9fzp-Xf0o",
+     "title": "천천히 강렬하게 | 파트 3 예고편 | 넷플릭스",
+     "channel": "Netflix Korea 넷플릭스 코리아",
+     "views": 835275,
+     "likes": 3398,
+     "duration": 110,
+     "shorts": false,
+     "url": "https://www.youtube.com/watch?v=Tq9fzp-Xf0o",
+     "thumb": "https://i.ytimg.com/vi/Tq9fzp-Xf0o/mqdefault.jpg",
+     "published": "2026-12-21T00:00:00Z"
+    },
+    {
+     "rank": 6,
+     "id": "y-86yVtgoWo",
+     "title": "산악회 복귀 제 1장 : 직변 가스라이팅",
+     "channel": "동수칸TV",
+     "views": 723770,
+     "likes": 3771,
+     "duration": 2629,
+     "shorts": false,
+     "url": "https://www.youtube.com/watch?v=y-86yVtgoWo",
+     "thumb": "https://i.ytimg.com/vi/y-86yVtgoWo/mqdefault.jpg",
+     "published": "2026-12-23T07:02:59Z"
+    },
+    {
+     "rank": 7,
+     "id": "f57u0TtDYgY",
+     "title": "그땐 왜 몰랐던거야 (feat. 이윤희)",
+     "channel": "KYOE - Topic",
+     "views": 582713,
+     "likes": 7407,
+     "duration": 261,
+     "shorts": false,
+     "url": "https://www.youtube.com/watch?v=f57u0TtDYgY",
+     "thumb": "https://i.ytimg.com/vi/f57u0TtDYgY/mqdefault.jpg",
+     "published": "2026-12-20T03:03:16Z"
+    },
+    {
+     "rank": 8,
+     "id": "CEJm5_Rj8VY",
+     "title": "Hollow Knight: Silksong - Steelslayer Teaser",
+     "channel": "Team Cherry",
+     "views": 3942181,
+     "likes": 273001,
+     "duration": 48,
+     "shorts": true,
+     "url": "https://www.youtube.com/shorts/CEJm5_Rj8VY",
+     "thumb": "https://i.ytimg.com/vi/CEJm5_Rj8VY/mqdefault.jpg",
+     "published": "2026-12-23T05:11:30Z"
+    },
+    {
+     "rank": 9,
+     "id": "389Q-4nOEMo",
+     "title": "안 돼!!!!!!!!!! [치지직 제작지원]",
+     "channel": "괴물쥐 유튜브",
+     "views": 359681,
+     "likes": 1403,
+     "duration": 2605,
+     "shorts": false,
+     "url": "https://www.youtube.com/watch?v=389Q-4nOEMo",
+     "thumb": "https://i.ytimg.com/vi/389Q-4nOEMo/mqdefault.jpg",
+     "published": "2026-12-23T13:07:13Z"
+    },
+    {
+     "rank": 10,
+     "id": "H42iGjz3W4Y",
+     "title": "Trying to say goodbye",
+     "channel": "Jeon Sang Keun - Topic",
+     "views": 22128,
+     "likes": 584,
+     "duration": 253,
+     "shorts": false,
+     "url": "https://www.youtube.com/watch?v=H42iGjz3W4Y",
+     "thumb": "https://i.ytimg.com/vi/H42iGjz3W4Y/mqdefault.jpg",
+     "published": "2026-12-23T09:00:25Z"
+    }
+   ],
+   "total": 50,
+   "shorts": 1
+  },
+  "US": {
+   "status": "ok",
+   "error": "",
+   "items": [
+    {
+     "rank": 1,
+     "id": "vpx3xSFXfSo",
+     "title": "Travis Scott - Burn This Shit Down (from GTAVI: The Album)",
+     "channel": "Travis Scott",
+     "views": 1090406,
+     "likes": 123468,
+     "duration": 323,
+     "shorts": false,
+     "url": "https://www.youtube.com/watch?v=vpx3xSFXfSo",
+     "thumb": "https://i.ytimg.com/vi/vpx3xSFXfSo/mqdefault.jpg",
+     "published": "2026-12-23T20:00:07Z"
+    },
+    {
+     "rank": 2,
+     "id": "nij2SeF120M",
+     "title": "The Legend of Zelda – Official Trailer",
+     "channel": "Nintendo of America",
+     "views": 14097104,
+     "likes": 382192,
+     "duration": 139,
+     "shorts": false,
+     "url": "https://www.youtube.com/watch?v=nij2SeF120M",
+     "thumb": "https://i.ytimg.com/vi/nij2SeF120M/mqdefault.jpg",
+     "published": "2026-12-22T14:07:52Z"
+    },
+    {
+     "rank": 3,
+     "id": "NJI21Rwx64Y",
+     "title": "Christmas Songs Playlist 🎅 Top Christmas Songs of All Time Playlist 2026 🎄 Best Christmas Music",
+     "channel": "Christmas Songs and Carols - Love to Sing",
+     "views": 790179,
+     "likes": 2051,
+     "duration": 8599,
+     "shorts": false,
+     "url": "https://www.youtube.com/watch?v=NJI21Rwx64Y",
+     "thumb": "https://i.ytimg.com/vi/NJI21Rwx64Y/mqdefault.jpg",
+     "published": "2026-12-22T14:15:05Z"
+    },
+    {
+     "rank": 4,
+     "id": "4uzj1c_PFMM",
+     "title": "ANYTHING BUT GHOSTS - Official Trailer [HD] - Only In Theaters May 7",
+     "channel": "Focus Features",
+     "views": 4442324,
+     "likes": 51090,
+     "duration": 137,
+     "shorts": false,
+     "url": "https://www.youtube.com/watch?v=4uzj1c_PFMM",
+     "thumb": "https://i.ytimg.com/vi/4uzj1c_PFMM/mqdefault.jpg",
+     "published": "2026-12-23T13:24:00Z"
+    },
+    {
+     "rank": 5,
+     "id": "SZQ571WLAXU",
+     "title": "Chasing My Monkey Friends Around as a Monkey",
+     "channel": "SMii7Y",
+     "views": 598608,
+     "likes": 33476,
+     "duration": 1787,
+     "shorts": false,
+     "url": "https://www.youtube.com/watch?v=SZQ571WLAXU",
+     "thumb": "https://i.ytimg.com/vi/SZQ571WLAXU/mqdefault.jpg",
+     "published": "2026-12-23T20:13:23Z"
+    },
+    {
+     "rank": 6,
+     "id": "xwPgWT-bgLE",
+     "title": "Happier",
+     "channel": "Marshmello - Topic",
+     "views": 739917,
+     "likes": 9022,
+     "duration": 215,
+     "shorts": false,
+     "url": "https://www.youtube.com/watch?v=xwPgWT-bgLE",
+     "thumb": "https://i.ytimg.com/vi/xwPgWT-bgLE/mqdefault.jpg",
+     "published": "2026-12-22T09:08:59Z"
+    },
+    {
+     "rank": 7,
+     "id": "CEJm5_Rj8VY",
+     "title": "Hollow Knight: Silksong - Steelslayer Teaser",
+     "channel": "Team Cherry",
+     "views": 3942181,
+     "likes": 273001,
+     "duration": 48,
+     "shorts": true,
+     "url": "https://www.youtube.com/shorts/CEJm5_Rj8VY",
+     "thumb": "https://i.ytimg.com/vi/CEJm5_Rj8VY/mqdefault.jpg",
+     "published": "2026-12-23T05:11:30Z"
+    },
+    {
+     "rank": 8,
+     "id": "gJpOpYnxREI",
+     "title": "FREE FARM PASS! Already Have It? Get 3 FREE Crates!",
+     "channel": "Hay Day",
+     "views": 2617498,
+     "likes": 27482,
+     "duration": 59,
+     "shorts": true,
+     "url": "https://www.youtube.com/shorts/gJpOpYnxREI",
+     "thumb": "https://i.ytimg.com/vi/gJpOpYnxREI/mqdefault.jpg",
+     "published": "2026-12-23T08:05:36Z"
+    },
+    {
+     "rank": 9,
+     "id": "Z1jtavBTw7U",
+     "title": "Sean Rii - Meme Tonight (Official Music Video)",
+     "channel": "Sean Rii",
+     "views": 519384,
+     "likes": 8027,
+     "duration": 157,
+     "shorts": false,
+     "url": "https://www.youtube.com/watch?v=Z1jtavBTw7U",
+     "thumb": "https://i.ytimg.com/vi/Z1jtavBTw7U/mqdefault.jpg",
+     "published": "2026-12-11T07:00:11Z"
+    },
+    {
+     "rank": 10,
+     "id": "7nvgbJi1cqE",
+     "title": "AVENGERS DOOMSDAY Deleted Scenes | Original Version | RussoCut Breakdown",
+     "channel": "New Rockstars",
+     "views": 1017955,
+     "likes": 16147,
+     "duration": 901,
+     "shorts": false,
+     "url": "https://www.youtube.com/watch?v=7nvgbJi1cqE",
+     "thumb": "https://i.ytimg.com/vi/7nvgbJi1cqE/mqdefault.jpg",
+     "published": "2026-12-22T21:21:30Z"
+    }
+   ],
+   "total": 47,
+   "shorts": 2
+  }
+ },
+ "trends": {
+  "KR": [
+   {
+    "rank": 1,
+    "title": "인천국제공항",
+    "traffic": 200,
+    "traffic_raw": "200+",
+    "news_title": "인천공항공사, 수입화물 출고신청 무서류화 서비스 국내 조업사 터미널로 전면확대",
+    "news_url": "https://www.yna.co.kr/view/RPR20261223007200353",
+    "url": "https://www.yna.co.kr/view/RPR20261223007200353",
+    "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsi32VYoF6KIOJlXUb-XSTkvVZ8L-bUO_Bvh932GlxLxaUVBhaMWGqrts3ykw",
+    "days": 1
+   },
+   {
+    "rank": 2,
+    "title": "루닛",
+    "traffic": 100,
+    "traffic_raw": "100+",
+    "news_title": "루닛 경영진, 312억 규모 주식 매도 나서…3년 전 유증 후폭풍",
+    "news_url": "https://www.edaily.co.kr/News/Read?newsId=06051606645681472&mediaCodeNo=257",
+    "url": "https://www.edaily.co.kr/News/Read?newsId=06051606645681472&mediaCodeNo=257",
+    "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRocfY4gbwMeOAhsxZRfrdxXhsJ4j1Ypjn1kqVPE3Cjqm8dto0DthpBbqNjeSk",
+    "days": 1
+   },
+   {
+    "rank": 3,
+    "title": "배재대",
+    "traffic": 100,
+    "traffic_raw": "100+",
+    "news_title": "[교육소식]배재대, 성인학습자 대학생활 사진전 개막식 등",
+    "news_url": "https://www.newsis.com/view/NISX20261223_0003920754",
+    "url": "https://www.newsis.com/view/NISX20261223_0003920754",
+    "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSTtcGPWPWcfk3_pr69NukBotmQ5g8N0AZb6uCxzI6gQ3X3nGF1cWjHGNQGflI",
+    "days": 1
+   },
+   {
+    "rank": 4,
+    "title": "크리스마스 캐롤",
+    "traffic": 200,
+    "traffic_raw": "200+",
+    "news_title": "[김도훈의 엑스레이] [152] 지겹다, 머라이어 캐리",
+    "news_url": "https://www.chosun.com/opinion/specialist_column/2026/12/22/DUVHVP3Q2BBQFJYXHY5G3OUQJA/",
+    "url": "https://www.chosun.com/opinion/specialist_column/2026/12/22/DUVHVP3Q2BBQFJYXHY5G3OUQJA/",
+    "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTLz704wYtgSae3a0plqHMu4PpRnUcAqLflJG7Tzb68fRh83XQBEtQsxT9jIlk",
+    "days": 1
+   },
+   {
+    "rank": 5,
+    "title": "netflix",
+    "traffic": 100,
+    "traffic_raw": "100+",
+    "news_title": "Netflix's Nemesis: Four Cast Members To Exit Ahead Of Season 2 — Find Out Who",
+    "news_url": "https://www.tvline.com/2355970/nemesis-domenick-lombardozzi-gabrielle-dennis-ariana-guerra-cedric-joe-leaving-season-2-netflix/",
+    "url": "https://www.tvline.com/2355970/nemesis-domenick-lombardozzi-gabrielle-dennis-ariana-guerra-cedric-joe-leaving-season-2-netflix/",
+    "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSqhqR0aN4i55vGUWphPW23b8lB04eZoLJLq-HaNoFxSL3QciiW0yRNWemx7qc",
+    "days": 1
+   },
+   {
+    "rank": 6,
+    "title": "웨이브",
+    "traffic": 100,
+    "traffic_raw": "100+",
+    "news_title": "크리스마스 연휴, 이불 밖은 '진짜 위험해!'…안방에서 뭐볼까?",
+    "news_url": "https://www.nocutnews.co.kr/news/6626298",
+    "url": "https://www.nocutnews.co.kr/news/6626298",
+    "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTlwhhxvuVrsjIuUu5hu_1g4Oz36eqB-fL9Xl99DpgqycGz1Vacz8czvRr0OkY",
+    "days": 1
+   },
+   {
+    "rank": 7,
+    "title": "넷플릭스",
+    "traffic": 2000,
+    "traffic_raw": "2000+",
+    "news_title": "‘천천히 강렬하게’ 넷플릭스 글로벌 비영어 쇼 2위…6개 국가 1위",
+    "news_url": "https://www.donga.com/news/Entertainment/article/all/20261223/135252467/1",
+    "url": "https://www.donga.com/news/Entertainment/article/all/20261223/135252467/1",
+    "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRrb_Psf4ONDhk0CD1y0DphYKT8P5eClquCusfVXyyt9v0RHsmDUtzP-ccr5vk",
+    "days": 1
+   },
+   {
+    "rank": 8,
+    "title": "의령군",
+    "traffic": 100,
+    "traffic_raw": "100+",
+    "news_title": "교통 오지 의령…고속도로 시대 연다",
+    "news_url": "http://news.lghellovision.net/news/articleView.html?idxno=567266",
+    "url": "http://news.lghellovision.net/news/articleView.html?idxno=567266",
+    "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSIvxfJNsw0aA5PWjcOmzIlnlWKZCZbIAPTFifLjY-zMHk54Q0aIX8lMtf_SX8",
+    "days": 1
+   },
+   {
+    "rank": 9,
+    "title": "cj그룹",
+    "traffic": 100,
+    "traffic_raw": "100+",
+    "news_title": "현대차 노사, 지역 아동에게 크리스마스 선물·산타 페스티벌",
+    "news_url": "https://www.yna.co.kr/view/AKR20261223157600057",
+    "url": "https://www.yna.co.kr/view/AKR20261223157600057",
+    "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ2ooNk34G7hgNHYQ6x8xhbCSCn64Pk-r9ErqdX0kMSw5g1kY2QaqIcNDHcCg",
+    "days": 1
+   }
+  ],
+  "US": [
+   {
+    "rank": 1,
+    "title": "ryan seacrest",
+    "traffic": 2000,
+    "traffic_raw": "2000+",
+    "news_title": "Ryan Seacrest Shows Off Impressive Results of His Workouts in New Photos",
+    "news_url": "https://www.imdb.com/news/ni66160093/?ref_=nwc_art_perm",
+    "url": "https://www.imdb.com/news/ni66160093/?ref_=nwc_art_perm",
+    "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRbwO8ae-W9w5Tez5J12vdXqIUjwjgRv5lg62_z_1Cijw8kFkInvxEaUrjfeAw",
+    "days": 1
+   },
+   {
+    "rank": 2,
+    "title": "will ferrell",
+    "traffic": 1000,
+    "traffic_raw": "1000+",
+    "news_title": "Zac Efron takes Will Ferrell’s TV judge hostage in ‘Judgment Day’ first look (exclusive)",
+    "news_url": "https://ew.com/will-ferrell-zac-efron-judgment-day-first-look-12328053",
+    "url": "https://ew.com/will-ferrell-zac-efron-judgment-day-first-look-12328053",
+    "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQJtkTmMXN0wRind21gZMgJXlhP4e2rI7OUcQTF_kcw1xg9A9khVsZHHE50WtY",
+    "days": 1
+   },
+   {
+    "rank": 3,
+    "title": "ausar thompson",
+    "traffic": 200,
+    "traffic_raw": "200+",
+    "news_title": "Ausar Thompson throws it down",
+    "news_url": "https://www.nba.com/watch/video/ausar-thompson-throws-it-down-29",
+    "url": "https://www.nba.com/watch/video/ausar-thompson-throws-it-down-29",
+    "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZCiMHwfHVBlJrKVaJzER5EzPhHnsFjt96Wt0x-I8LaFd18lKUyq_0aHY6698",
+    "days": 1
+   },
+   {
+    "rank": 4,
+    "title": "josh hartnett",
+    "traffic": 200,
+    "traffic_raw": "200+",
+    "news_title": "Josh Hartnett Joins Jessica Rothe in Dark Thriller Movie About a Missing Fiancée",
+    "news_url": "https://www.yahoo.com/entertainment/movies/articles/josh-hartnett-joins-jessica-rothe-214513015.html",
+    "url": "https://www.yahoo.com/entertainment/movies/articles/josh-hartnett-joins-jessica-rothe-214513015.html",
+    "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR2R5maVnk4F_xis3GzH4VXY6jBvrrNJHvPjGtNZuD8NblzH4ym-hsRh3WgXTM",
+    "days": 1
+   },
+   {
+    "rank": 5,
+    "title": "bill murray",
+    "traffic": 200,
+    "traffic_raw": "200+",
+    "news_title": "What Bill Murray told Emma Stone about Gilda Radner on ‘Zombieland’ set",
+    "news_url": "https://ew.com/emma-stone-bill-murray-gilda-radner-story-zombieland-set-12407232",
+    "url": "https://ew.com/emma-stone-bill-murray-gilda-radner-story-zombieland-set-12407232",
+    "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcReyxXtBwV5adTJZLWg12lrl2t8CjrVpUaKCwjBoo1WC-FWo8Ahxz4XPwKdVZA",
+    "days": 1
+   },
+   {
+    "rank": 6,
+    "title": "jesse legree",
+    "traffic": 200,
+    "traffic_raw": "200+",
+    "news_title": "Jesse Legree named Shaun Alexander Freshman of the Year",
+    "news_url": "https://247sports.com/college/oregon-state/article/jesse-legree-named-shaun-alexander-freshman-of-the-year-294754812/",
+    "url": "https://247sports.com/college/oregon-state/article/jesse-legree-named-shaun-alexander-freshman-of-the-year-294754812/",
+    "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS83vqfpoyZ714_SJmS1Hwpgpl1luxeDVobpMxlzZNRxHp_lab7Q9l1P9IRcmI",
+    "days": 1
+   },
+   {
+    "rank": 7,
+    "title": "incredible hulk coaster",
+    "traffic": 1000,
+    "traffic_raw": "1000+",
+    "news_title": "Emergency on Incredible Hulk Coaster at Universal Studios ends with death",
+    "news_url": "https://www.clickorlando.com/news/local/2026/12/23/emergency-on-incredible-hulk-coaster-at-universal-studios-ends-with-death/",
+    "url": "https://www.clickorlando.com/news/local/2026/12/23/emergency-on-incredible-hulk-coaster-at-universal-studios-ends-with-death/",
+    "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQnhGVAFOYd-zWcrxghkBCgr9EVsv1YL6V7VMwCHxX7uk8BzIfAW-oDcfKS47Y",
+    "days": 1
+   },
+   {
+    "rank": 8,
+    "title": "jonathan kolb",
+    "traffic": 500,
+    "traffic_raw": "500+",
+    "news_title": "Liberty GM Kolb charged in incident with delivery driver",
+    "news_url": "https://www.espn.com/wnba/story/_/id/50869965/liberty-gm-kolb-charged-incident-delivery-driver",
+    "url": "https://www.espn.com/wnba/story/_/id/50869965/liberty-gm-kolb-charged-incident-delivery-driver",
+    "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQqOUUXJqiQaP5KvfURsTLDPE6diEbCtKW3ELGJ9x3A68kB51blX7S6ejrD3Gk",
+    "days": 1
+   },
+   {
+    "rank": 9,
+    "title": "harry potter coffee creamer",
+    "traffic": 500,
+    "traffic_raw": "500+",
+    "news_title": "Coffee Mate Is Releasing 4 New Harry Potter Coffee Creamers ― Only At Walmart",
+    "news_url": "https://sporked.com/article/coffee-mate-is-releasing-4-new-harry-potter-coffee-creamers-%E2%80%95-only-at-walmart/",
+    "url": "https://sporked.com/article/coffee-mate-is-releasing-4-new-harry-potter-coffee-creamers-%E2%80%95-only-at-walmart/",
+    "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ_O3vGJIDrkhvccivQylPp_zjTQlGLt3fSRWRlbf9p7VdKBt28DyMMqZGgWqo",
+    "days": 1
+   },
+   {
+    "rank": 10,
+    "title": "belichick dallas cowboys job rumor",
+    "traffic": 200,
+    "traffic_raw": "200+",
+    "news_title": "Report: Bill Belichick would \"consider\" Cowboys job, \"if Dallas reached out\"",
+    "news_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-bill-belichick-would-consider-cowboys-job-if-dallas-reached-out",
+    "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-bill-belichick-would-consider-cowboys-job-if-dallas-reached-out",
+    "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS5MHM2bmUvWo5ohVpGSZ21bOYt3LUqPBGMN1oRqkUUmIXjhYPa44lFFFXR1Wc",
+    "days": 1
+   }
+  ]
+ },
+ "wiki": {
+  "en": [
+   {
+    "title": "Avengers: Doomsday",
+    "views": 723906,
+    "rank": 1,
+    "src_rank": 2,
+    "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
+    "days": 15,
+    "prev_rank": 1
+   },
+   {
+    "title": "Dune: Part Three",
+    "views": 230553,
+    "rank": 3,
+    "src_rank": 6,
+    "url": "https://en.wikipedia.org/wiki/Dune%3A_Part_Three",
+    "days": 9,
+    "prev_rank": 4
+   },
+   {
+    "title": ".xxx",
+    "views": 203577,
+    "rank": 4,
+    "src_rank": 7,
+    "url": "https://en.wikipedia.org/wiki/.xxx",
+    "days": 22,
+    "prev_rank": 10
+   },
+   {
+    "title": "Frankie Valli",
+    "views": 186284,
+    "rank": 5,
+    "src_rank": 8,
+    "url": "https://en.wikipedia.org/wiki/Frankie_Valli",
+    "days": 2,
+    "prev_rank": 2
+   },
+   {
+    "title": "The Legend of Zelda (film)",
+    "views": 183252,
+    "rank": 6,
+    "src_rank": 9,
+    "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_%28film%29",
+    "days": 1,
+    "prev_rank": null
+   },
+   {
+    "title": "Richard Portnow",
+    "views": 158334,
+    "rank": 7,
+    "src_rank": 10,
+    "url": "https://en.wikipedia.org/wiki/Richard_Portnow",
+    "days": 1,
+    "prev_rank": null
+   },
+   {
+    "title": "Deaths in 2026",
+    "views": 146975,
+    "rank": 8,
+    "src_rank": 11,
+    "url": "https://en.wikipedia.org/wiki/Deaths_in_2026",
+    "days": 38,
+    "prev_rank": 5
+   },
+   {
+    "title": "XXX: Return of Xander Cage",
+    "views": 138081,
+    "rank": 9,
+    "src_rank": 12,
+    "url": "https://en.wikipedia.org/wiki/XXX%3A_Return_of_Xander_Cage",
+    "days": 1,
+    "prev_rank": null
+   },
+   {
+    "title": "XXXX (beer)",
+    "views": 121973,
+    "rank": 10,
+    "src_rank": 13,
+    "url": "https://en.wikipedia.org/wiki/XXXX_%28beer%29",
+    "days": 6,
+    "prev_rank": 8
+   },
+   {
+    "title": "Rav Wilding",
+    "views": 121790,
+    "rank": 11,
+    "src_rank": 14,
+    "url": "https://en.wikipedia.org/wiki/Rav_Wilding",
+    "days": 1,
+    "prev_rank": null
+   },
+   {
+    "title": "Avengers: Secret Wars",
+    "views": 121020,
+    "rank": 12,
+    "src_rank": 15,
+    "url": "https://en.wikipedia.org/wiki/Avengers%3A_Secret_Wars",
+    "days": 7,
+    "prev_rank": 6
+   },
+   {
+    "title": "Killing of JonBenét Ramsey",
+    "views": 108367,
+    "rank": 13,
+    "src_rank": 16,
+    "url": "https://en.wikipedia.org/wiki/Killing_of_JonBen%C3%A9t_Ramsey",
+    "days": 13,
+    "prev_rank": 7
+   },
+   {
+    "title": "Nick Cannon",
+    "views": 99390,
+    "rank": 14,
+    "src_rank": 17,
+    "url": "https://en.wikipedia.org/wiki/Nick_Cannon",
+    "days": 4,
+    "prev_rank": 9
+   },
+   {
+    "title": "PMSF",
+    "views": 98887,
+    "rank": 15,
+    "src_rank": 18,
+    "url": "https://en.wikipedia.org/wiki/PMSF",
+    "days": 1,
+    "prev_rank": null
+   },
+   {
+    "title": "XXX: State of the Union",
+    "views": 96493,
+    "rank": 16,
+    "src_rank": 19,
+    "url": "https://en.wikipedia.org/wiki/XXX%3A_State_of_the_Union",
+    "days": 1,
+    "prev_rank": null
+   },
+   {
+    "title": "2027 PDC World Darts Championship",
+    "views": 96379,
+    "rank": 17,
+    "src_rank": 20,
+    "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
+    "days": 3,
+    "prev_rank": 12
+   },
+   {
+    "title": "XXX (2002 film)",
+    "views": 96086,
+    "rank": 18,
+    "src_rank": 21,
+    "url": "https://en.wikipedia.org/wiki/XXX_%282002_film%29",
+    "days": 1,
+    "prev_rank": null
+   },
+   {
+    "title": "Bo Bragason",
+    "views": 94089,
+    "rank": 19,
+    "src_rank": 22,
+    "url": "https://en.wikipedia.org/wiki/Bo_Bragason",
+    "days": 1,
+    "prev_rank": null
+   },
+   {
+    "title": "Sam Neill",
+    "views": 84979,
+    "rank": 20,
+    "src_rank": 23,
+    "url": "https://en.wikipedia.org/wiki/Sam_Neill",
+    "days": 1,
+    "prev_rank": null
+   }
+  ],
+  "en_day": "2026-12-22",
+  "en_same": false,
+  "ko": [
+   {
+    "title": "문화방송",
+    "views": 13846,
+    "rank": 1,
+    "src_rank": 2,
+    "url": "https://ko.wikipedia.org/wiki/%EB%AC%B8%ED%99%94%EB%B0%A9%EC%86%A1",
+    "days": 50,
+    "prev_rank": 1
+   },
+   {
+    "title": "조희대",
+    "views": 7895,
+    "rank": 4,
+    "src_rank": 6,
+    "url": "https://ko.wikipedia.org/wiki/%EC%A1%B0%ED%9D%AC%EB%8C%80",
+    "days": 14,
+    "prev_rank": 3
+   },
+   {
+    "title": "동지",
+    "views": 5266,
+    "rank": 5,
+    "src_rank": 7,
+    "url": "https://ko.wikipedia.org/wiki/%EB%8F%99%EC%A7%80",
+    "days": 2,
+    "prev_rank": 7
+   },
+   {
+    "title": "장나라",
+    "views": 4762,
+    "rank": 6,
+    "src_rank": 8,
+    "url": "https://ko.wikipedia.org/wiki/%EC%9E%A5%EB%82%98%EB%9D%BC",
+    "days": 6,
+    "prev_rank": 10
+   },
+   {
+    "title": "정유미 (1983년)",
+    "views": 4132,
+    "rank": 7,
+    "src_rank": 9,
+    "url": "https://ko.wikipedia.org/wiki/%EC%A0%95%EC%9C%A0%EB%AF%B8_%281983%EB%85%84%29",
+    "days": 1,
+    "prev_rank": null
+   },
+   {
+    "title": "에일리",
+    "views": 3944,
+    "rank": 8,
+    "src_rank": 10,
+    "url": "https://ko.wikipedia.org/wiki/%EC%97%90%EC%9D%BC%EB%A6%AC",
+    "days": 1,
+    "prev_rank": null
+   },
+   {
+    "title": "정유미 (1984년)",
+    "views": 3800,
+    "rank": 9,
+    "src_rank": 11,
+    "url": "https://ko.wikipedia.org/wiki/%EC%A0%95%EC%9C%A0%EB%AF%B8_%281984%EB%85%84%29",
+    "days": 1,
+    "prev_rank": null
+   },
+   {
+    "title": "서영교",
+    "views": 2238,
+    "rank": 10,
+    "src_rank": 12,
+    "url": "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%98%81%EA%B5%90",
+    "days": 2,
+    "prev_rank": 16
+   },
+   {
+    "title": "한준호 (정치인)",
+    "views": 2220,
+    "rank": 11,
+    "src_rank": 13,
+    "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EC%A4%80%ED%98%B8_%28%EC%A0%95%EC%B9%98%EC%9D%B8%29",
+    "days": 17,
+    "prev_rank": 15
+   },
+   {
+    "title": "서울특별시",
+    "views": 1876,
+    "rank": 12,
+    "src_rank": 14,
+    "url": "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C",
+    "days": 1,
+    "prev_rank": null
+   },
+   {
+    "title": "대한민국",
+    "views": 1774,
+    "rank": 13,
+    "src_rank": 15,
+    "url": "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD",
+    "days": 3,
+    "prev_rank": 5
+   },
+   {
+    "title": "이언주",
+    "views": 1610,
+    "rank": 14,
+    "src_rank": 16,
+    "url": "https://ko.wikipedia.org/wiki/%EC%9D%B4%EC%96%B8%EC%A3%BC",
+    "days": 1,
+    "prev_rank": null
+   },
+   {
+    "title": "최민희 (1960년)",
+    "views": 1475,
+    "rank": 15,
+    "src_rank": 17,
+    "url": "https://ko.wikipedia.org/wiki/%EC%B5%9C%EB%AF%BC%ED%9D%AC_%281960%EB%85%84%29",
+    "days": 2,
+    "prev_rank": 12
+   },
+   {
+    "title": "측천무후",
+    "views": 1473,
+    "rank": 16,
+    "src_rank": 18,
+    "url": "https://ko.wikipedia.org/wiki/%EC%B8%A1%EC%B2%9C%EB%AC%B4%ED%9B%84",
+    "days": 4,
+    "prev_rank": 4
+   },
+   {
+    "title": "에펨코리아",
+    "views": 1403,
+    "rank": 17,
+    "src_rank": 19,
+    "url": "https://ko.wikipedia.org/wiki/%EC%97%90%ED%8E%A8%EC%BD%94%EB%A6%AC%EC%95%84",
+    "days": 3,
+    "prev_rank": 13
+   },
+   {
+    "title": "헨리 (가수)",
+    "views": 1344,
+    "rank": 18,
+    "src_rank": 20,
+    "url": "https://ko.wikipedia.org/wiki/%ED%97%A8%EB%A6%AC_%28%EA%B0%80%EC%88%98%29",
+    "days": 1,
+    "prev_rank": null
+   },
+   {
+    "title": "인스타그램",
+    "views": 1333,
+    "rank": 19,
+    "src_rank": 21,
+    "url": "https://ko.wikipedia.org/wiki/%EC%9D%B8%EC%8A%A4%ED%83%80%EA%B7%B8%EB%9E%A8",
+    "days": 1,
+    "prev_rank": null
+   },
+   {
+    "title": "차정원",
+    "views": 1242,
+    "rank": 20,
+    "src_rank": 22,
+    "url": "https://ko.wikipedia.org/wiki/%EC%B0%A8%EC%A0%95%EC%9B%90",
+    "days": 1,
+    "prev_rank": null
+   }
+  ],
+  "ko_day": "2026-12-22",
+  "ko_same": false
+ },
+ "imgflip": {
+  "items": [
+   {
+    "rank": 1,
+    "id": "181913649",
+    "name": "Drake Hotline Bling",
+    "url": "https://i.imgflip.com/30b1gx.jpg",
+    "box_count": 2,
+    "captions": 1597000,
+    "prev_rank": 1,
+    "delta": 0,
+    "new": false
+   },
+   {
+    "rank": 2,
+    "id": "87743020",
+    "name": "Two Buttons",
+    "url": "https://i.imgflip.com/1g8my4.jpg",
+    "box_count": 3,
+    "captions": 1236000,
+    "prev_rank": 2,
+    "delta": 0,
+    "new": false
+   },
+   {
+    "rank": 3,
+    "id": "112126428",
+    "name": "Distracted Boyfriend",
+    "url": "https://i.imgflip.com/1ur9b0.jpg",
+    "box_count": 3,
+    "captions": 1210750,
+    "prev_rank": 3,
+    "delta": 0,
+    "new": false
+   },
+   {
+    "rank": 4,
+    "id": "222403160",
+    "name": "Bernie I Am Once Again Asking For Your Support",
+    "url": "https://i.imgflip.com/3oevdk.jpg",
+    "box_count": 2,
+    "captions": 361500,
+    "prev_rank": 4,
+    "delta": 0,
+    "new": false
+   },
+   {
+    "rank": 5,
+    "id": "217743513",
+    "name": "UNO Draw 25 Cards",
+    "url": "https://i.imgflip.com/3lmzyx.jpg",
+    "box_count": 2,
+    "captions": 675000,
+    "prev_rank": 5,
+    "delta": 0,
+    "new": false
+   },
+   {
+    "rank": 6,
+    "id": "252600902",
+    "name": "Always Has Been",
+    "url": "https://i.imgflip.com/46e43q.png",
+    "box_count": 2,
+    "captions": 257500,
+    "prev_rank": 6,
+    "delta": 0,
+    "new": false
+   },
+   {
+    "rank": 7,
+    "id": "322841258",
+    "name": "Anakin Padme 4 Panel",
+    "url": "https://i.imgflip.com/5c7lwq.png",
+    "box_count": 3,
+    "captions": 160000,
+    "prev_rank": 7,
+    "delta": 0,
+    "new": false
+   },
+   {
+    "rank": 8,
+    "id": "131940431",
+    "name": "Gru's Plan",
+    "url": "https://i.imgflip.com/26jxvz.jpg",
+    "box_count": 4,
+    "captions": 395000,
+    "prev_rank": 8,
+    "delta": 0,
+    "new": false
+   },
+   {
+    "rank": 9,
+    "id": "124822590",
+    "name": "Left Exit 12 Off Ramp",
+    "url": "https://i.imgflip.com/22bdq6.jpg",
+    "box_count": 3,
+    "captions": 749500,
+    "prev_rank": 9,
+    "delta": 0,
+    "new": false
+   },
+   {
+    "rank": 10,
+    "id": "97984",
+    "name": "Disaster Girl",
+    "url": "https://i.imgflip.com/23ls.jpg",
+    "box_count": 2,
+    "captions": 451000,
+    "prev_rank": 10,
+    "delta": 0,
+    "new": false
+   },
+   {
+    "rank": 11,
+    "id": "135256802",
+    "name": "Epic Handshake",
+    "url": "https://i.imgflip.com/28j0te.jpg",
+    "box_count": 3,
+    "captions": 275250,
+    "prev_rank": 11,
+    "delta": 0,
+    "new": false
+   },
+   {
+    "rank": 12,
+    "id": "131087935",
+    "name": "Running Away Balloon",
+    "url": "https://i.imgflip.com/261o3j.jpg",
+    "box_count": 5,
+    "captions": 608750,
+    "prev_rank": 12,
+    "delta": 0,
+    "new": false
+   },
+   {
+    "rank": 13,
+    "id": "91538330",
+    "name": "X, X Everywhere",
+    "url": "https://i.imgflip.com/1ihzfe.jpg",
+    "box_count": 2,
+    "captions": 417500,
+    "prev_rank": 13,
+    "delta": 0,
+    "new": false
+   },
+   {
+    "rank": 14,
+    "id": "4087833",
+    "name": "Waiting Skeleton",
+    "url": "https://i.imgflip.com/2fm6x.jpg",
+    "box_count": 2,
+    "captions": 502250,
+    "prev_rank": 15,
+    "delta": 1,
+    "new": false
+   },
+   {
+    "rank": 15,
+    "id": "80707627",
+    "name": "Sad Pablo Escobar",
+    "url": "https://i.imgflip.com/1c1uej.jpg",
+    "box_count": 3,
+    "captions": 263750,
+    "prev_rank": 14,
+    "delta": -1,
+    "new": false
+   },
+   {
+    "rank": 16,
+    "id": "224015000",
+    "name": "Bernie Sanders Once Again Asking",
+    "url": "https://i.imgflip.com/3pdf2w.png",
+    "box_count": 2,
+    "captions": 74000,
+    "prev_rank": 16,
+    "delta": 0,
+    "new": false
+   },
+   {
+    "rank": 17,
+    "id": "188390779",
+    "name": "Woman Yelling At Cat",
+    "url": "https://i.imgflip.com/345v97.jpg",
+    "box_count": 2,
+    "captions": 416250,
+    "prev_rank": 17,
+    "delta": 0,
+    "new": false
+   },
+   {
+    "rank": 18,
+    "id": "129242436",
+    "name": "Change My Mind",
+    "url": "https://i.imgflip.com/24y43o.jpg",
+    "box_count": 2,
+    "captions": 684500,
+    "prev_rank": 18,
+    "delta": 0,
+    "new": false
+   },
+   {
+    "rank": 19,
+    "id": "161865971",
+    "name": "Marked Safe From",
+    "url": "https://i.imgflip.com/2odckz.jpg",
+    "box_count": 2,
+    "captions": 239250,
+    "prev_rank": 19,
+    "delta": 0,
+    "new": false
+   },
+   {
+    "rank": 20,
+    "id": "309868304",
+    "name": "Trade Offer",
+    "url": "https://i.imgflip.com/54hjww.jpg",
+    "box_count": 3,
+    "captions": 135000,
+    "prev_rank": 20,
+    "delta": 0,
+    "new": false
+   },
+   {
+    "rank": 21,
+    "id": "124055727",
+    "name": "Y'all Got Any More Of That",
+    "url": "https://i.imgflip.com/21uy0f.jpg",
+    "box_count": 2,
+    "captions": 237250,
+    "prev_rank": 21,
+    "delta": 0,
+    "new": false
+   },
+   {
+    "rank": 22,
+    "id": "61579",
+    "name": "One Does Not Simply",
+    "url": "https://i.imgflip.com/1bij.jpg",
+    "box_count": 2,
+    "captions": 498750,
+    "prev_rank": 22,
+    "delta": 0,
+    "new": false
+   },
+   {
+    "rank": 23,
+    "id": "438680",
+    "name": "Batman Slapping Robin",
+    "url": "https://i.imgflip.com/9ehk.jpg",
+    "box_count": 2,
+    "captions": 675000,
+    "prev_rank": 23,
+    "delta": 0,
+    "new": false
+   },
+   {
+    "rank": 24,
+    "id": "102156234",
+    "name": "Mocking Spongebob",
+    "url": "https://i.imgflip.com/1otk96.jpg",
+    "box_count": 2,
+    "captions": 460250,
+    "prev_rank": 24,
+    "delta": 0,
+    "new": false
+   },
+   {
+    "rank": 25,
+    "id": "427308417",
+    "name": "0 days without (Lenny, Simpsons)",
+    "url": "https://i.imgflip.com/72epa9.png",
+    "box_count": 2,
+    "captions": 52000,
+    "prev_rank": 25,
+    "delta": 0,
+    "new": false
+   },
+   {
+    "rank": 26,
+    "id": "505705955",
+    "name": "Absolute Cinema",
+    "url": "https://i.imgflip.com/8d317n.png",
+    "box_count": 2,
+    "captions": 36000,
+    "prev_rank": 26,
+    "delta": 0,
+    "new": false
+   },
+   {
+    "rank": 27,
+    "id": "177682295",
+    "name": "You Guys are Getting Paid",
+    "url": "https://i.imgflip.com/2xscjb.png",
+    "box_count": 2,
+    "captions": 76500,
+    "prev_rank": 27,
+    "delta": 0,
+    "new": false
+   },
+   {
+    "rank": 28,
+    "id": "100777631",
+    "name": "Is This A Pigeon",
+    "url": "https://i.imgflip.com/1o00in.jpg",
+    "box_count": 3,
+    "captions": 245750,
+    "prev_rank": 28,
+    "delta": 0,
+    "new": false
+   },
+   {
+    "rank": 29,
+    "id": "79132341",
+    "name": "Bike Fall",
+    "url": "https://i.imgflip.com/1b42wl.jpg",
+    "box_count": 3,
+    "captions": 149250,
+    "prev_rank": 29,
+    "delta": 0,
+    "new": false
+   },
+   {
+    "rank": 30,
+    "id": "101470",
+    "name": "Ancient Aliens",
+    "url": "https://i.imgflip.com/26am.jpg",
+    "box_count": 2,
+    "captions": 388750,
+    "prev_rank": 31,
+    "delta": 1,
+    "new": false
+   }
+  ],
+  "entered": [
+   {
+    "rank": 100,
+    "id": "170049790",
+    "name": "Here it comes",
+    "url": "https://i.imgflip.com/2t8r9a.png",
+    "box_count": 2,
+    "captions": 18750
+   }
+  ],
+  "exited": [
+   {
+    "id": "50421420",
+    "name": "Disappointed Black Guy",
+    "prev_rank": 100
+   }
+  ],
+  "movers": [
+   {
+    "rank": 14,
+    "id": "4087833",
+    "name": "Waiting Skeleton",
+    "url": "https://i.imgflip.com/2fm6x.jpg",
+    "box_count": 2,
+    "captions": 502250,
+    "prev_rank": 15,
+    "delta": 1,
+    "new": false
+   },
+   {
+    "rank": 15,
+    "id": "80707627",
+    "name": "Sad Pablo Escobar",
+    "url": "https://i.imgflip.com/1c1uej.jpg",
+    "box_count": 3,
+    "captions": 263750,
+    "prev_rank": 14,
+    "delta": -1,
+    "new": false
+   },
+   {
+    "rank": 30,
+    "id": "101470",
+    "name": "Ancient Aliens",
+    "url": "https://i.imgflip.com/26am.jpg",
+    "box_count": 2,
+    "captions": 388750,
+    "prev_rank": 31,
+    "delta": 1,
+    "new": false
+   }
+  ],
+  "total": 100,
+  "compared": true
+ },
+ "cross": [
+  {
+   "term": "Hollow Knight: Silksong - Steelslayer Teaser",
+   "source": "유튜브 KR",
+   "game": "Hollow Knight: Silksong",
+   "platform": "steam",
+   "game_url": "https://store.steampowered.com/app/1030300/",
+   "url": "https://www.youtube.com/shorts/CEJm5_Rj8VY"
+  },
+  {
+   "term": "Hollow Knight: Silksong - Steelslayer Teaser",
+   "source": "유튜브 KR",
+   "game": "Hollow Knight",
+   "platform": "steam",
+   "game_url": "https://store.steampowered.com/app/367520/",
+   "url": "https://www.youtube.com/shorts/CEJm5_Rj8VY"
+  },
+  {
+   "term": "Hollow Knight: Silksong - Steelslayer Teaser",
+   "source": "유튜브 US",
+   "game": "Hollow Knight: Silksong",
+   "platform": "steam",
+   "game_url": "https://store.steampowered.com/app/1030300/",
+   "url": "https://www.youtube.com/shorts/CEJm5_Rj8VY"
+  },
+  {
+   "term": "Hollow Knight: Silksong - Steelslayer Teaser",
+   "source": "유튜브 US",
+   "game": "Hollow Knight",
+   "platform": "steam",
+   "game_url": "https://store.steampowered.com/app/367520/",
+   "url": "https://www.youtube.com/shorts/CEJm5_Rj8VY"
+  }
+ ],
+ "filtered": {
+  "trends_kr": 1,
+  "trends_us": 0,
+  "wiki_en": 1,
+  "wiki_ko": 2
+ },
+ "sources": [
+  {
+   "key": "kym_feed",
+   "label": "KYM 뉴스피드",
+   "status": "ok",
+   "count": 0,
+   "error": "",
+   "filtered": 0
+  },
+  {
+   "key": "kym_confirmed",
+   "label": "KYM 확정 엔트리",
+   "status": "ok",
+   "count": 0,
+   "error": "",
+   "filtered": 0
+  },
+  {
+   "key": "kym_submissions",
+   "label": "KYM 제출 엔트리",
+   "status": "ok",
+   "count": 4,
+   "error": "",
+   "filtered": 0
+  },
+  {
+   "key": "kym_search",
+   "label": "KYM 검색 (tiktok·instagram·reels)",
+   "status": "ok",
+   "count": 2,
+   "error": "",
+   "filtered": 0
+  },
+  {
+   "key": "youtube_kr",
+   "label": "YouTube 인기 KR",
+   "status": "ok",
+   "count": 50,
+   "error": "",
+   "filtered": 0
+  },
+  {
+   "key": "youtube_us",
+   "label": "YouTube 인기 US",
+   "status": "ok",
+   "count": 47,
+   "error": "",
+   "filtered": 0
+  },
+  {
+   "key": "reels",
+   "label": "릴스·틱톡 정리 영상",
+   "status": "ok",
+   "count": 79,
+   "error": "",
+   "filtered": 0
+  },
+  {
+   "key": "trends_kr",
+   "label": "Google 트렌드 KR",
+   "status": "ok",
+   "count": 10,
+   "error": "",
+   "filtered": 1
+  },
+  {
+   "key": "trends_us",
+   "label": "Google 트렌드 US",
+   "status": "ok",
+   "count": 10,
+   "error": "",
+   "filtered": 0
+  },
+  {
+   "key": "wiki_en",
+   "label": "위키백과 en",
+   "status": "ok",
+   "count": 20,
+   "error": "",
+   "filtered": 1
+  },
+  {
+   "key": "wiki_ko",
+   "label": "위키백과 ko",
+   "status": "ok",
+   "count": 20,
+   "error": "",
+   "filtered": 2
+  },
+  {
+   "key": "imgflip",
+   "label": "Imgflip 템플릿",
+   "status": "ok",
+   "count": 100,
+   "error": "",
+   "filtered": 0
+  },
+  {
+   "key": "threads",
+   "label": "Threads 키워드",
+   "status": "skip",
+   "count": 0,
+   "error": "THREADS_ACCESS_TOKEN 없음",
+   "filtered": 0
+  },
+  {
+   "key": "reddit_tiktokcringe",
+   "label": "Reddit r/TikTokCringe",
+   "status": "fail",
+   "count": 0,
+   "error": "HTTPError: HTTP Error 404: Not Found",
+   "filtered": 0
+  },
+  {
+   "key": "reddit_memes",
+   "label": "Reddit r/memes",
+   "status": "fail",
+   "count": 0,
+   "error": "HTTPError: HTTP Error 404: Not Found",
+   "filtered": 0
+  },
+  {
+   "key": "reddit_popculturechat",
+   "label": "Reddit r/popculturechat",
+   "status": "fail",
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "filtered": 0
+  },
+  {
+   "key": "reddit_shorts",
+   "label": "Reddit r/shorts",
+   "status": "fail",
+   "count": 0,
+   "error": "HTTPError: HTTP Error 404: Not Found",
+   "filtered": 0
+  },
+  {
+   "key": "reddit_gaming",
+   "label": "Reddit r/gaming",
+   "status": "fail",
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "filtered": 0
+  },
+  {
+   "key": "reddit_indiegaming",
+   "label": "Reddit r/IndieGaming",
+   "status": "fail",
+   "count": 0,
+   "error": "HTTPError: HTTP Error 404: Not Found",
+   "filtered": 0
+  }
+ ],
+ "threads": {
+  "status": "skip",
+  "error": "THREADS_ACCESS_TOKEN 없음",
+  "token": {
+   "present": false,
+   "note": "Threads: 토큰 없음"
+  },
+  "note": "Threads: 토큰 없음",
+  "keywords": [],
+  "rising": [],
+  "total_posts": 0,
+  "n_ok": 0,
+  "failed": [],
+  "calls": 0,
+  "hours": 24,
+  "limit": 100,
+  "compared": false
+ },
+ "reels": {
+  "status": "ok",
+  "error": "",
+  "note": "",
+  "videos": [
+   {
+    "rank": 1,
+    "id": "NnRvdaryv7w",
+    "title": "Ranking Most Viral Songs of 2026 🔥🎶 | Top Trending Songs | Tune Ladder",
+    "channel": "Tune ladder",
+    "views": 530828,
+    "likes": null,
+    "duration": 49,
+    "shorts": true,
+    "published": "2026-12-16T06:42:04Z",
+    "url": "https://www.youtube.com/shorts/NnRvdaryv7w",
+    "thumb": "https://i.ytimg.com/vi/NnRvdaryv7w/mqdefault.jpg",
+    "query": "trending sounds instagram reels this week",
+    "queries": [
+     "trending sounds instagram reels this week"
+    ],
+    "new": true
+   },
+   {
+    "rank": 2,
+    "id": "j15ofiv7qf8",
+    "title": "요즘 난리 난 '연애의 조건' 댄스 챌린지! 당신의 선택은? 댓글ㄱㄱ",
+    "channel": "플러티 [FLIRTY]",
+    "views": 410129,
+    "likes": 2136,
+    "duration": 18,
+    "shorts": true,
+    "published": "2026-12-13T10:26:39Z",
+    "url": "https://www.youtube.com/shorts/j15ofiv7qf8",
+    "thumb": "https://i.ytimg.com/vi/j15ofiv7qf8/mqdefault.jpg",
+    "query": "요즘 유행 릴스 챌린지",
+    "queries": [
+     "요즘 유행 릴스 챌린지"
+    ],
+    "new": false
+   },
+   {
+    "rank": 3,
+    "id": "-UpZjPqJl4c",
+    "title": "Every Trend That Died In 2026 (And What Replaces It)",
+    "channel": "Elliot Page",
+    "views": 392689,
+    "likes": 3017,
+    "duration": 777,
+    "shorts": false,
+    "published": "2026-12-21T17:18:30Z",
+    "url": "https://www.youtube.com/watch?v=-UpZjPqJl4c",
+    "thumb": "https://i.ytimg.com/vi/-UpZjPqJl4c/mqdefault.jpg",
+    "query": "tiktok trends this week explained",
+    "queries": [
+     "tiktok trends this week explained"
+    ],
+    "new": false
+   },
+   {
+    "rank": 4,
+    "id": "nGbIT6j5YS0",
+    "title": "MOST VIRAL TIKTOKS OF 2026 🔥 Funny Fails Try Not to Laugh Challenge",
+    "channel": "America's Funniest Home Videos",
+    "views": 356561,
+    "likes": 1404,
+    "duration": 1022,
+    "shorts": false,
+    "published": "2026-12-14T15:00:05Z",
+    "url": "https://www.youtube.com/watch?v=nGbIT6j5YS0",
+    "thumb": "https://i.ytimg.com/vi/nGbIT6j5YS0/mqdefault.jpg",
+    "query": "viral tiktok trends compilation",
+    "queries": [
+     "viral tiktok trends compilation"
+    ],
+    "new": true
+   },
+   {
+    "rank": 5,
+    "id": "IL1LfkkYLFM",
+    "title": "Rating/ Ranking “Add some color Trend” Part  89| Who win ?#shorts #addsomecolor",
+    "channel": "Random Shorts channel",
+    "views": 176168,
+    "likes": 1334,
+    "duration": 22,
+    "shorts": true,
+    "published": "2026-12-15T23:07:46Z",
+    "url": "https://www.youtube.com/shorts/IL1LfkkYLFM",
+    "thumb": "https://i.ytimg.com/vi/IL1LfkkYLFM/mqdefault.jpg",
+    "query": "reels trends this week",
+    "queries": [
+     "reels trends this week"
+    ],
+    "new": true
+   },
+   {
+    "rank": 6,
+    "id": "YT8euoLYQDc",
+    "title": "The Most Viral Songs in 2026",
+    "channel": "Max Grabel",
+    "views": 175672,
+    "likes": 1888,
+    "duration": 35,
+    "shorts": true,
+    "published": "2026-12-16T16:00:13Z",
+    "url": "https://www.youtube.com/shorts/YT8euoLYQDc",
+    "thumb": "https://i.ytimg.com/vi/YT8euoLYQDc/mqdefault.jpg",
+    "query": "trending sounds instagram reels this week",
+    "queries": [
+     "trending sounds instagram reels this week"
+    ],
+    "new": true
+   },
+   {
+    "rank": 7,
+    "id": "rXnAmMzvP6w",
+    "title": "2억명이 인정한 소방관 챌린지",
+    "channel": "두지다",
+    "views": 165639,
+    "likes": 659,
+    "duration": 15,
+    "shorts": true,
+    "published": "2026-12-11T07:00:01Z",
+    "url": "https://www.youtube.com/shorts/rXnAmMzvP6w",
+    "thumb": "https://i.ytimg.com/vi/rXnAmMzvP6w/mqdefault.jpg",
+    "query": "요즘 유행 릴스 챌린지",
+    "queries": [
+     "요즘 유행 릴스 챌린지"
+    ],
+    "new": false
+   },
+   {
+    "rank": 8,
+    "id": "FUWL_kmkkYA",
+    "title": "not ur average trend predictions for 2027",
+    "channel": "katie robinson",
+    "views": 153323,
+    "likes": 2327,
+    "duration": 1084,
+    "shorts": false,
+    "published": "2026-12-20T20:00:11Z",
+    "url": "https://www.youtube.com/watch?v=FUWL_kmkkYA",
+    "thumb": "https://i.ytimg.com/vi/FUWL_kmkkYA/mqdefault.jpg",
+    "query": "tiktok trends this week explained",
+    "queries": [
+     "tiktok trends this week explained"
+    ],
+    "new": false
+   },
+   {
+    "rank": 9,
+    "id": "AXBOtKntSpE",
+    "title": "trends to LEAVE in 2026",
+    "channel": "Kelly G",
+    "views": 145519,
+    "likes": 3240,
+    "duration": 784,
+    "shorts": false,
+    "published": "2026-12-18T17:00:34Z",
+    "url": "https://www.youtube.com/watch?v=AXBOtKntSpE",
+    "thumb": "https://i.ytimg.com/vi/AXBOtKntSpE/mqdefault.jpg",
+    "query": "tiktok trends this week explained",
+    "queries": [
+     "tiktok trends this week explained"
+    ],
+    "new": true
+   },
+   {
+    "rank": 10,
+    "id": "UI7pb7tVf5A",
+    "title": "TOP 3 VIRAL TikTok Songs of 2026 🔥 | Animal, Raindance & Hate That I Made You Love Me #explore",
+    "channel": "Tunify Boxes",
+    "views": 141577,
+    "likes": null,
+    "duration": 23,
+    "shorts": true,
+    "published": "2026-12-15T14:30:36Z",
+    "url": "https://www.youtube.com/shorts/UI7pb7tVf5A",
+    "thumb": "https://i.ytimg.com/vi/UI7pb7tVf5A/mqdefault.jpg",
+    "query": "trending sounds instagram reels this week",
+    "queries": [
+     "trending sounds instagram reels this week"
+    ],
+    "new": true
+   }
+  ],
+  "items": [
+   {
+    "key": "fashiontrends",
+    "term": "#fashiontrends",
+    "kind": "hashtag",
+    "n": 3,
+    "n_videos": 3,
+    "views": 572700,
+    "videos": [
+     "-UpZjPqJl4c",
+     "FUWL_kmkkYA",
+     "A6Ibxoljl5Q"
+    ],
+    "prev": null,
+    "new": true,
+    "lift": null
+   },
+   {
+    "key": "next vid announcements merry christmas",
+    "term": "next vid announcements & merry Christmas",
+    "kind": "list",
+    "n": 2,
+    "n_videos": 2,
+    "views": 213059,
+    "videos": [
+     "FUWL_kmkkYA",
+     "JZHfN9dOsP8"
+    ],
+    "prev": 1,
+    "new": false,
+    "lift": 2.0
+   },
+   {
+    "key": "fashion trends",
+    "term": "fashion trends",
+    "kind": "phrase",
+    "n": 2,
+    "n_videos": 2,
+    "views": 180011,
+    "videos": [
+     "FUWL_kmkkYA",
+     "A6Ibxoljl5Q"
+    ],
+    "prev": null,
+    "new": true,
+    "lift": null
+   },
+   {
+    "key": "bollywoodsongs2026",
+    "term": "#bollywoodsongs2026",
+    "kind": "hashtag",
+    "n": 2,
+    "n_videos": 2,
+    "views": 599395,
+    "videos": [
+     "NnRvdaryv7w",
+     "FEfEK-yzaRc"
+    ],
+    "prev": 2,
+    "new": false,
+    "lift": 1.0
+   },
+   {
+    "key": "reelviralhindisongs",
+    "term": "#reelviralhindisongs",
+    "kind": "hashtag",
+    "n": 2,
+    "n_videos": 2,
+    "views": 599395,
+    "videos": [
+     "NnRvdaryv7w",
+     "FEfEK-yzaRc"
+    ],
+    "prev": 1,
+    "new": false,
+    "lift": 2.0
+   },
+   {
+    "key": "kpop",
+    "term": "#kpop",
+    "kind": "hashtag",
+    "n": 2,
+    "n_videos": 2,
+    "views": 412198,
+    "videos": [
+     "j15ofiv7qf8",
+     "1RTzTd6hr98"
+    ],
+    "prev": 4,
+    "new": false,
+    "lift": 0.5
+   },
+   {
+    "key": "socialmedianews",
+    "term": "#SocialMediaNews",
+    "kind": "hashtag",
+    "n": 2,
+    "n_videos": 2,
+    "views": 153679,
+    "videos": [
+     "FUWL_kmkkYA",
+     "KB_dD0-9VYI"
+    ],
+    "prev": 1,
+    "new": false,
+    "lift": 2.0
+   },
+   {
+    "key": "what is your favourite viral song of 2026",
+    "term": "What is your favourite viral song of 2026",
+    "kind": "list",
+    "n": 1,
+    "n_videos": 1,
+    "views": 530828,
+    "videos": [
+     "NnRvdaryv7w"
+    ],
+    "prev": null,
+    "new": true,
+    "lift": null
+   },
+   {
+    "key": "pop dance",
+    "term": "POP dance",
+    "kind": "phrase",
+    "n": 1,
+    "n_videos": 1,
+    "views": 410129,
+    "videos": [
+     "j15ofiv7qf8"
+    ],
+    "prev": 1,
+    "new": false,
+    "lift": 1.0
+   },
+   {
+    "key": "cloudtilt remix",
+    "term": "Cloudtilt Remix",
+    "kind": "phrase",
+    "n": 1,
+    "n_videos": 1,
+    "views": 392689,
+    "videos": [
+     "-UpZjPqJl4c"
+    ],
+    "prev": 1,
+    "new": false,
+    "lift": 1.0
+   },
+   {
+    "key": "facebook",
+    "term": "Facebook",
+    "kind": "list",
+    "n": 1,
+    "n_videos": 1,
+    "views": 356561,
+    "videos": [
+     "nGbIT6j5YS0"
+    ],
+    "prev": null,
+    "new": true,
+    "lift": null
+   },
+   {
+    "key": "color challenge",
+    "term": "Color Challenge",
+    "kind": "phrase",
+    "n": 1,
+    "n_videos": 1,
+    "views": 176168,
+    "videos": [
+     "IL1LfkkYLFM"
+    ],
+    "prev": null,
+    "new": true,
+    "lift": null
+   },
+   {
+    "key": "인정한 소방관 챌린지",
+    "term": "인정한 소방관 챌린지",
+    "kind": "phrase",
+    "n": 1,
+    "n_videos": 1,
+    "views": 165639,
+    "videos": [
+     "rXnAmMzvP6w"
+    ],
+    "prev": 1,
+    "new": false,
+    "lift": 1.0
+   },
+   {
+    "key": "aqua splash is wrong heres why",
+    "term": "aqua splash is wrong here's why",
+    "kind": "list",
+    "n": 1,
+    "n_videos": 1,
+    "views": 153323,
+    "videos": [
+     "FUWL_kmkkYA"
+    ],
+    "prev": 1,
+    "new": false,
+    "lift": 1.0
+   },
+   {
+    "key": "fun trend",
+    "term": "fun trend",
+    "kind": "phrase",
+    "n": 1,
+    "n_videos": 1,
+    "views": 92616,
+    "videos": [
+     "CKIoleSVrCs"
+    ],
+    "prev": 1,
+    "new": false,
+    "lift": 1.0
+   },
+   {
+    "key": "디저트",
+    "term": "#디저트",
+    "kind": "hashtag",
+    "n": 1,
+    "n_videos": 1,
+    "views": 82518,
+    "videos": [
+     "2znOEIZEeME"
+    ],
+    "prev": 1,
+    "new": false,
+    "lift": 1.0
+   },
+   {
+    "key": "famous songs",
+    "term": "Famous Songs",
+    "kind": "phrase",
+    "n": 1,
+    "n_videos": 1,
+    "views": 68567,
+    "videos": [
+     "FEfEK-yzaRc"
+    ],
+    "prev": 1,
+    "new": false,
+    "lift": 1.0
+   },
+   {
+    "key": "angel outfit transition",
+    "term": "Angel Outfit Transition",
+    "kind": "phrase",
+    "n": 1,
+    "n_videos": 1,
+    "views": 59736,
+    "videos": [
+     "JZHfN9dOsP8"
+    ],
+    "prev": null,
+    "new": true,
+    "lift": null
+   },
+   {
+    "key": "허스 허스 챌린지",
+    "term": "허스 허스 챌린지",
+    "kind": "phrase",
+    "n": 1,
+    "n_videos": 1,
+    "views": 44990,
+    "videos": [
+     "zOhIRKg8jCM"
+    ],
+    "prev": null,
+    "new": true,
+    "lift": null
+   },
+   {
+    "key": "본 이미지는 ai 기술을 활용하여 제작 및 편집한 가상 이미지입니다 실제 인물이",
+    "term": "※ 본 이미지는 AI 기술을 활용하여 제작 및 편집한 가상 이미지입니다. 실제 인물이",
+    "kind": "list",
+    "n": 1,
+    "n_videos": 1,
+    "views": 40162,
+    "videos": [
+     "RHneWCPYmOg"
+    ],
+    "prev": 1,
+    "new": false,
+    "lift": 1.0
+   },
+   {
+    "key": "패션 트렌드",
+    "term": "패션 트렌드",
+    "kind": "phrase",
+    "n": 1,
+    "n_videos": 1,
+    "views": 31574,
+    "videos": [
+     "LePxyncaHK8"
+    ],
+    "prev": null,
+    "new": true,
+    "lift": null
+   },
+   {
+    "key": "arcteryx bird head toque",
+    "term": "Arc'teryx Bird Head Toque",
+    "kind": "list",
+    "n": 1,
+    "n_videos": 1,
+    "views": 26688,
+    "videos": [
+     "A6Ibxoljl5Q"
+    ],
+    "prev": 1,
+    "new": false,
+    "lift": 1.0
+   },
+   {
+    "key": "주요 기능 오버레이 키프레임 역방향 편집 효과",
+    "term": "주요 기능: 오버레이, 키프레임, 역방향, 편집 효과",
+    "kind": "list",
+    "n": 1,
+    "n_videos": 1,
+    "views": 7122,
+    "videos": [
+     "8K5fwmS7UTw"
+    ],
+    "prev": 1,
+    "new": false,
+    "lift": 1.0
+   },
+   {
+    "key": "혼자",
+    "term": "#혼자",
+    "kind": "hashtag",
+    "n": 1,
+    "n_videos": 1,
+    "views": 2069,
+    "videos": [
+     "1RTzTd6hr98"
+    ],
+    "prev": 1,
+    "new": false,
+    "lift": 1.0
+   },
+   {
+    "key": "down this sound",
+    "term": "Down This Sound",
+    "kind": "phrase",
+    "n": 1,
+    "n_videos": 1,
+    "views": 1913,
+    "videos": [
+     "HIy0HvclvxE"
+    ],
+    "prev": null,
+    "new": true,
+    "lift": null
+   },
+   {
+    "key": "그다음 seedance 2 6으로 원본 영상과 옷 이미지를 연결해 비디오 생성",
+    "term": "그다음 Seedance 2.6으로 원본 영상과 옷 이미지를 연결해 비디오 생성",
+    "kind": "list",
+    "n": 1,
+    "n_videos": 1,
+    "views": 1054,
+    "videos": [
+     "8w8ix7ABQ8U"
+    ],
+    "prev": 1,
+    "new": false,
+    "lift": 1.0
+   },
+   {
+    "key": "catchy music",
+    "term": "catchy music",
+    "kind": "phrase",
+    "n": 1,
+    "n_videos": 1,
+    "views": 356,
+    "videos": [
+     "KB_dD0-9VYI"
+    ],
+    "prev": 1,
+    "new": false,
+    "lift": 1.0
+   },
+   {
+    "key": "loketo dance",
+    "term": "Loketo Dance",
+    "kind": "phrase",
+    "n": 1,
+    "n_videos": 1,
+    "views": 193,
+    "videos": [
+     "z8lRuDvRzrM"
+    ],
+    "prev": null,
+    "new": true,
+    "lift": null
+   },
+   {
+    "key": "aesthetic",
+    "term": "#aesthetic",
+    "kind": "hashtag",
+    "n": 1,
+    "n_videos": 1,
+    "views": 127,
+    "videos": [
+     "qRRDsu1vX4w"
+    ],
+    "prev": null,
+    "new": true,
+    "lift": null
+   },
+   {
+    "key": "girlfriend trend",
+    "term": "Girlfriend Trend",
+    "kind": "phrase",
+    "n": 1,
+    "n_videos": 1,
+    "views": 109,
+    "videos": [
+     "XHGry6yZvOQ"
+    ],
+    "prev": null,
+    "new": true,
+    "lift": null
+   }
+  ],
+  "n_videos": 30,
+  "n_items": 30,
+  "n_found": 79,
+  "n_roundup": 30,
+  "dropped": {
+   "제목 해시태그 스팸": 20,
+   "제목에 트렌드·사운드·챌린지 없음": 19,
+   "리믹스·매시업": 10
+  },
+  "queries": [
+   {
+    "q": "릴스 트렌드",
+    "region": "KR",
+    "duration": "any",
+    "n": 10,
+    "error": ""
+   },
+   {
+    "q": "틱톡 챌린지 모음",
+    "region": "KR",
+    "duration": "any",
+    "n": 10,
+    "error": ""
+   },
+   {
+    "q": "요즘 유행 릴스 챌린지",
+    "region": "KR",
+    "duration": "any",
+    "n": 10,
+    "error": ""
+   },
+   {
+    "q": "릴스 음원 추천",
+    "region": "KR",
+    "duration": "any",
+    "n": 10,
+    "error": ""
+   },
+   {
+    "q": "reels trends this week",
+    "region": "US",
+    "duration": "any",
+    "n": 10,
+    "error": ""
+   },
+   {
+    "q": "trending sounds instagram reels this week",
+    "region": "US",
+    "duration": "any",
+    "n": 10,
+    "error": ""
+   },
+   {
+    "q": "tiktok trends this week explained",
+    "region": "US",
+    "duration": "medium",
+    "n": 10,
+    "error": ""
+   },
+   {
+    "q": "viral tiktok trends compilation",
+    "region": "US",
+    "duration": "medium",
+    "n": 10,
+    "error": ""
+   }
+  ],
+  "n_queries_ok": 8,
+  "calls": {
+   "search": 8,
+   "videos": 2,
+   "units": 802
+  },
+  "days": 14,
+  "order": "relevance",
+  "published_after": "2026-12-10T01:07:33Z",
+  "compared": true
+ }
+}
