@@ -1,8 +1,8 @@
 {
  "tags:2D": {
   "name": "2D",
-  "n": 50,
-  "date": "2026-12-23",
+  "n": 51,
+  "date": "2026-12-24",
   "since": "2026-10-23"
  },
  "tags:Idle": {
@@ -19,8 +19,8 @@
  },
  "tags:No generative AI was used": {
   "name": "No generative AI was used",
-  "n": 1,
-  "date": "2026-12-23",
+  "n": 2,
+  "date": "2026-12-24",
   "since": "2026-12-23"
  },
  "tags:Clicker": {
@@ -49,14 +49,14 @@
  },
  "genre:Simulation": {
   "name": "Simulation",
-  "n": 53,
-  "date": "2026-12-23",
+  "n": 54,
+  "date": "2026-12-24",
   "since": "2026-10-20"
  },
  "genre:Action": {
   "name": "Action",
-  "n": 1,
-  "date": "2026-12-23",
+  "n": 2,
+  "date": "2026-12-24",
   "since": "2026-12-23"
  },
  "genre:Adventure": {
@@ -67,8 +67,8 @@
  },
  "genre:Visual Novel": {
   "name": "Visual Novel",
-  "n": 53,
-  "date": "2026-12-23",
+  "n": 54,
+  "date": "2026-12-24",
   "since": "2026-10-20"
  },
  "genre:Strategy": {
@@ -79,14 +79,14 @@
  },
  "made_with:Godot": {
   "name": "Godot",
-  "n": 18,
-  "date": "2026-12-23",
+  "n": 19,
+  "date": "2026-12-24",
   "since": "2026-11-29"
  },
  "made_with:Unity": {
   "name": "Unity",
-  "n": 48,
-  "date": "2026-12-23",
+  "n": 49,
+  "date": "2026-12-24",
   "since": "2026-10-25"
  },
  "made_with:Unreal Engine": {
@@ -96,15 +96,15 @@
   "since": "2026-12-23"
  },
  "pick": {
-  "name": "Roguecraft DX (Amiga)",
+  "name": "CafeDrop - Full game",
   "n": 1,
-  "date": "2026-12-23",
-  "since": "2026-12-23"
+  "date": "2026-12-24",
+  "since": "2026-12-24"
  },
  "tags:Dating Sim": {
   "name": "Dating Sim",
-  "n": 49,
-  "date": "2026-12-23",
+  "n": 50,
+  "date": "2026-12-24",
   "since": "2026-10-24"
  },
  "tags:Card Game": {
@@ -133,14 +133,14 @@
  },
  "made_with:Ren'Py": {
   "name": "Ren'Py",
-  "n": 52,
-  "date": "2026-12-23",
+  "n": 53,
+  "date": "2026-12-24",
   "since": "2026-10-21"
  },
  "tags:Horror": {
   "name": "Horror",
-  "n": 51,
-  "date": "2026-12-23",
+  "n": 52,
+  "date": "2026-12-24",
   "since": "2026-10-22"
  },
  "tags:3D": {
@@ -157,8 +157,8 @@
  },
  "tags:Cute": {
   "name": "Cute",
-  "n": 1,
-  "date": "2026-12-23",
+  "n": 2,
+  "date": "2026-12-24",
   "since": "2026-12-23"
  },
  "made_with:Construct": {
@@ -169,9 +169,9 @@
  },
  "made_with:libGDX": {
   "name": "libGDX",
-  "n": 2,
-  "date": "2026-12-09",
-  "since": "2026-12-08"
+  "n": 1,
+  "date": "2026-12-24",
+  "since": "2026-12-24"
  },
  "tags:Indie": {
   "name": "Indie",
@@ -193,9 +193,9 @@
  },
  "genre:Role Playing": {
   "name": "Role Playing",
-  "n": 4,
-  "date": "2026-12-13",
-  "since": "2026-12-10"
+  "n": 1,
+  "date": "2026-12-24",
+  "since": "2026-12-24"
  },
  "made_with:PICO-8": {
   "name": "PICO-8",
@@ -205,14 +205,14 @@
  },
  "made_with:RPG Maker": {
   "name": "RPG Maker",
-  "n": 5,
-  "date": "2026-12-16",
-  "since": "2026-12-11"
+  "n": 1,
+  "date": "2026-12-24",
+  "since": "2026-12-24"
  },
  "tags:Dark": {
   "name": "Dark",
-  "n": 1,
-  "date": "2026-12-23",
+  "n": 2,
+  "date": "2026-12-24",
   "since": "2026-12-23"
  },
  "tags:Anime": {
@@ -241,9 +241,9 @@
  },
  "genre:Shooter": {
   "name": "Shooter",
-  "n": 2,
-  "date": "2026-12-17",
-  "since": "2026-12-16"
+  "n": 1,
+  "date": "2026-12-24",
+  "since": "2026-12-24"
  },
  "tags:Comedy": {
   "name": "Comedy",
@@ -320,8 +320,8 @@
  "tags:Physics": {
   "name": "Physics",
   "n": 1,
-  "date": "2026-12-16",
-  "since": "2026-12-16"
+  "date": "2026-12-24",
+  "since": "2026-12-24"
  },
  "tags:Gore": {
   "name": "Gore",
@@ -346,5 +346,11 @@
   "n": 1,
   "date": "2026-12-23",
   "since": "2026-12-23"
+ },
+ "tags:Singleplayer": {
+  "name": "Singleplayer",
+  "n": 1,
+  "date": "2026-12-24",
+  "since": "2026-12-24"
  }
 }

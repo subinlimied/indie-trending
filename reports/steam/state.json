@@ -1,38 +1,38 @@
 {
  "tag:Casual": {
   "name": "Casual",
-  "n": 52,
-  "date": "2026-12-23",
+  "n": 53,
+  "date": "2026-12-24",
   "since": "2026-10-21"
  },
  "tag:Simulation": {
   "name": "Simulation",
-  "n": 52,
-  "date": "2026-12-23",
+  "n": 53,
+  "date": "2026-12-24",
   "since": "2026-10-21"
  },
  "tag:Action": {
   "name": "Action",
-  "n": 52,
-  "date": "2026-12-23",
+  "n": 53,
+  "date": "2026-12-24",
   "since": "2026-10-21"
  },
  "tag:Strategy": {
   "name": "Strategy",
-  "n": 52,
-  "date": "2026-12-23",
+  "n": 53,
+  "date": "2026-12-24",
   "since": "2026-10-21"
  },
  "tag:Adventure": {
   "name": "Adventure",
-  "n": 52,
-  "date": "2026-12-23",
+  "n": 53,
+  "date": "2026-12-24",
   "since": "2026-10-21"
  },
  "tag:Early Access": {
   "name": "Early Access",
-  "n": 52,
-  "date": "2026-12-23",
+  "n": 53,
+  "date": "2026-12-24",
   "since": "2026-10-21"
  },
  "tag:Racing": {
@@ -72,16 +72,16 @@
   "since": "2026-12-17"
  },
  "pick": {
-  "name": "over the hill",
+  "name": "Alchemy Factory",
   "n": 1,
-  "date": "2026-12-23",
-  "since": "2026-12-23"
+  "date": "2026-12-24",
+  "since": "2026-12-24"
  },
  "tag:RPG": {
   "name": "RPG",
-  "n": 6,
-  "date": "2026-12-17",
-  "since": "2026-12-11"
+  "n": 1,
+  "date": "2026-12-24",
+  "since": "2026-12-24"
  },
  "tag:Building": {
   "name": "Building",
@@ -116,8 +116,8 @@
  "tag:Free To Play": {
   "name": "Free To Play",
   "n": 1,
-  "date": "2026-11-09",
-  "since": "2026-11-09"
+  "date": "2026-12-24",
+  "since": "2026-12-24"
  },
  "tag:Singleplayer": {
   "name": "Singleplayer",
@@ -271,8 +271,8 @@
  },
  "tag:Incremental": {
   "name": "Incremental",
-  "n": 1,
-  "date": "2026-12-23",
+  "n": 2,
+  "date": "2026-12-24",
   "since": "2026-12-23"
  },
  "tag:Relaxing": {
@@ -320,8 +320,8 @@
  "tag:Exploration": {
   "name": "Exploration",
   "n": 1,
-  "date": "2026-11-30",
-  "since": "2026-11-30"
+  "date": "2026-12-24",
+  "since": "2026-12-24"
  },
  "tag:3D": {
   "name": "3D",
@@ -346,5 +346,17 @@
   "n": 1,
   "date": "2026-12-23",
   "since": "2026-12-23"
+ },
+ "tag:Puzzle": {
+  "name": "Puzzle",
+  "n": 1,
+  "date": "2026-12-24",
+  "since": "2026-12-24"
+ },
+ "tag:Detective": {
+  "name": "Detective",
+  "n": 1,
+  "date": "2026-12-24",
+  "since": "2026-12-24"
  }
 }
