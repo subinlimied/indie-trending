@@ -1,0 +1,546 @@
+{
+ "date": "2026-12-28",
+ "dates": [
+  "2026-12-22",
+  "2026-12-23",
+  "2026-12-24",
+  "2026-12-25",
+  "2026-12-26",
+  "2026-12-27",
+  "2026-12-28"
+ ],
+ "tag_count": 40,
+ "games_total": 17615,
+ "niche_png": "2026-12-28-niche.png",
+ "window_days": 365,
+ "success_reviews": 500,
+ "mid_reviews": 100,
+ "top": [
+  {
+   "name": "Dating Sim",
+   "n": 268,
+   "p_success": 10.4,
+   "p_mid": 23.1,
+   "median": 16.0,
+   "niche": 36.3
+  },
+  {
+   "name": "Souls-like",
+   "n": 207,
+   "p_success": 8.7,
+   "p_mid": 18.4,
+   "median": 0,
+   "niche": 31.0
+  },
+  {
+   "name": "Base Building",
+   "n": 729,
+   "p_success": 6.3,
+   "p_mid": 13.0,
+   "median": 0,
+   "niche": 14.8
+  },
+  {
+   "name": "City Builder",
+   "n": 362,
+   "p_success": 6.1,
+   "p_mid": 15.2,
+   "median": 0.0,
+   "niche": 21.9
+  },
+  {
+   "name": "Action RPG",
+   "n": 778,
+   "p_success": 5.1,
+   "p_mid": 10.8,
+   "median": 0.0,
+   "niche": 12.0
+  }
+ ],
+ "niche": [
+  {
+   "name": "Dating Sim",
+   "n": 268,
+   "p_success": 10.4,
+   "p_mid": 23.1,
+   "median": 16.0,
+   "niche": 36.3
+  },
+  {
+   "name": "Souls-like",
+   "n": 207,
+   "p_success": 8.7,
+   "p_mid": 18.4,
+   "median": 0,
+   "niche": 31.0
+  },
+  {
+   "name": "Metroidvania",
+   "n": 190,
+   "p_success": 4.7,
+   "p_mid": 15.8,
+   "median": 10.5,
+   "niche": 27.2
+  }
+ ],
+ "boards": {
+  "steam": {
+   "pngs": [
+    "2026-12-28-board-steam.png",
+    "2026-12-28-board-steam-2.png"
+   ],
+   "count": 30,
+   "games": [
+    {
+     "name": "Happy Wheels",
+     "url": "https://store.steampowered.com/app/4705510/",
+     "metric": "Top Sellers ▲36",
+     "hits": 8,
+     "days": 4,
+     "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4705510/acd7fedba57cc1d506f18886ae6c937f754da6c1/header.jpg"
+    },
+    {
+     "name": "Retro Rewind - Video Store Simulator",
+     "url": "https://store.steampowered.com/app/3552140/",
+     "metric": "Top Sellers ▲47",
+     "hits": 7,
+     "days": 3,
+     "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3552140/5be699540829c76a0d5f7ac5db4bbaf23fa76013/header.jpg"
+    },
+    {
+     "name": "Grape Stomper",
+     "url": "https://store.steampowered.com/app/4634150/",
+     "metric": "4일 리뷰 +243.8%",
+     "hits": 7,
+     "days": 4,
+     "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4634150/4fd259b12b7445cf174fc484d697501273d227ea/header.jpg"
+    },
+    {
+     "name": "Reshine",
+     "url": "https://store.steampowered.com/app/4253570/",
+     "metric": "Top Sellers ▲26",
+     "hits": 6,
+     "days": 2,
+     "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4253570/646bb149524f3e9fbe8e294fccf88c6d91247ac2/header_alt_assets_1.jpg"
+    },
+    {
+     "name": "Tontics: Gallery Heist",
+     "url": "https://store.steampowered.com/app/5644030/",
+     "metric": "7일 리뷰 +544.0%",
+     "hits": 4,
+     "days": 3,
+     "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644030/e24afdb84bb96632a43a8b1481c4070631459c30/header.jpg"
+    },
+    {
+     "name": "Touhou Koumakyou: New Classic - the Embodiment of Scarlet Devil",
+     "url": "https://store.steampowered.com/app/4659620/",
+     "metric": "리뷰 +1,796",
+     "hits": 4,
+     "days": 3,
+     "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4659620/e1fc78d7ff003b772b8637de6440c541c25fa0b9/header.jpg"
+    },
+    {
+     "name": "Alchemy Factory",
+     "url": "https://store.steampowered.com/app/3669570/",
+     "metric": "Top Sellers ▲77",
+     "hits": 3,
+     "days": 1,
+     "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669570/da84f32f1e93388acac5b683e52e9ea143f10f38/header.jpg"
+    },
+    {
+     "name": "over the hill",
+     "url": "https://store.steampowered.com/app/2929250/",
+     "metric": "New & Trending ▲48",
+     "hits": 3,
+     "days": 1,
+     "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2929250/header.jpg"
+    },
+    {
+     "name": "Librarian: Tidy Up the Arcane Library!",
+     "url": "https://store.steampowered.com/app/4197610/",
+     "metric": "리뷰 +4,857",
+     "hits": 3,
+     "days": 3,
+     "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4197610/2162be8e12b6bcbf696e508a4b6297c378c33bda/header.jpg"
+    },
+    {
+     "name": "Order of the Sinking Star",
+     "url": "https://store.steampowered.com/app/499170/",
+     "metric": "Top Sellers ▲47",
+     "hits": 2,
+     "days": 1,
+     "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/499170/deda420d9e42288f4734a068c707f4c156203969/header.jpg"
+    },
+    {
+     "name": "DataCenter Tycoon",
+     "url": "https://store.steampowered.com/app/5458740/",
+     "metric": "Top Sellers ▲44",
+     "hits": 2,
+     "days": 1,
+     "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5458740/4757c6afc77e23dcaf083f1cd8d0662499523806/header.jpg"
+    },
+    {
+     "name": "IdleOn - The Incremental MMO",
+     "url": "https://store.steampowered.com/app/1476970/",
+     "metric": "Top Sellers ▲52",
+     "hits": 2,
+     "days": 1,
+     "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1476970/header.jpg"
+    },
+    {
+     "name": "No More Room in Hell 2",
+     "url": "https://store.steampowered.com/app/292000/",
+     "metric": "Top Sellers ▲52",
+     "hits": 2,
+     "days": 1,
+     "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292000/e05df0c7c70fcf4f56944d0a0c24ff2534b6ab60/header_alt_assets_5.jpg"
+    },
+    {
+     "name": "No, I'm not a Human",
+     "url": "https://store.steampowered.com/app/3180070/",
+     "metric": "Top Sellers ▲51",
+     "hits": 2,
+     "days": 1,
+     "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3180070/bd0f5b797769bd293ce0a05690e361853e7060d2/header_alt_assets_0.jpg"
+    },
+    {
+     "name": "The Jackbox Party Pack 12",
+     "url": "https://store.steampowered.com/app/4199960/",
+     "metric": "Top Sellers ▲36",
+     "hits": 2,
+     "days": 1,
+     "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4199960/4bac43ddff058a8f96a9686596ce05a6ca922f41/header.jpg"
+    },
+    {
+     "name": "DUNGEON SLASHER",
+     "url": "https://store.steampowered.com/app/2712460/",
+     "metric": "Top Sellers ▲54",
+     "hits": 2,
+     "days": 1,
+     "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2712460/3caea5a1a1546493b33b447723cd33a71daf5633/header.jpg"
+    },
+    {
+     "name": "Tiny Glade",
+     "url": "https://store.steampowered.com/app/2198150/",
+     "metric": "Top Sellers ▲92",
+     "hits": 2,
+     "days": 1,
+     "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2198150/header.jpg"
+    },
+    {
+     "name": "Fire Up the Stadium",
+     "url": "https://store.steampowered.com/app/5563270/",
+     "metric": "7일 리뷰 +575.0%",
+     "hits": 2,
+     "days": 1,
+     "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5563270/0b77e4e71a590ad7a873ba3ef17c890cca833051/header.jpg"
+    },
+    {
+     "name": "Galaxy Unwritten",
+     "url": "https://store.steampowered.com/app/5489350/",
+     "metric": "리뷰 증가율 +62.4%",
+     "hits": 2,
+     "days": 2,
+     "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5489350/96e49bed59ab75c9d1f88c9aba551989a68b1039/header.jpg"
+    },
+    {
+     "name": "Blue Prince",
+     "url": "https://store.steampowered.com/app/1569580/",
+     "metric": "리뷰 +10,085",
+     "hits": 2,
+     "days": 2,
+     "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1569580/879ac248a3b548a6bbc32771b950756378e7e922/header.jpg"
+    },
+    {
+     "name": "Drunken Goddess Reflux",
+     "url": "https://store.steampowered.com/app/4150720/",
+     "metric": "리뷰 +3,037",
+     "hits": 2,
+     "days": 2,
+     "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/7d4ab50bd6073a912094cb2b17d0617415e002d3/header.jpg"
+    },
+    {
+     "name": "Starlit Archive: Idle Collector",
+     "url": "https://store.steampowered.com/app/4433840/",
+     "metric": "리뷰 증가율 +122.0%",
+     "hits": 1,
+     "days": 1,
+     "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4433840/04ec81eb748667abc3576fc40b00be8ec724e757/header.jpg"
+    },
+    {
+     "name": "Can 'Em All",
+     "url": "https://store.steampowered.com/app/5133900/",
+     "metric": "Top Sellers ▲43",
+     "hits": 1,
+     "days": 1,
+     "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5133900/19aa14ebe3720e02f7f8c720abbf9749cf36967f/header.jpg"
+    },
+    {
+     "name": "Liar's Bar",
+     "url": "https://store.steampowered.com/app/3097560/",
+     "metric": "Top Sellers ▲37",
+     "hits": 1,
+     "days": 1,
+     "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3097560/054cf90dfb2e0de8bf595fcd2cfd1b6853bf2556/header.jpg"
+    },
+    {
+     "name": "Warhammer 40,000: Boltgun 2",
+     "url": "https://store.steampowered.com/app/3115160/",
+     "metric": "Top Sellers ▲34",
+     "hits": 1,
+     "days": 1,
+     "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3115160/c99bc374ca10d0335fe5e8f37942aea35419e4d4/header.jpg"
+    },
+    {
+     "name": "Act Normal",
+     "url": "https://store.steampowered.com/app/4929280/",
+     "metric": "리뷰 증가율 +242.9%",
+     "hits": 1,
+     "days": 1,
+     "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4929280/5a38c46e5de8414198f73b86836e8bf4b179b137/header.jpg"
+    },
+    {
+     "name": "Dub Together",
+     "url": "https://store.steampowered.com/app/5020310/",
+     "metric": "리뷰 증가율 +202.1%",
+     "hits": 1,
+     "days": 1,
+     "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5020310/2db26dad5b6eae30eea8c9634abebed8af5bfc62/header.jpg"
+    },
+    {
+     "name": "MIMESIS",
+     "url": "https://store.steampowered.com/app/2827200/",
+     "metric": "Top Sellers ▲78",
+     "hits": 1,
+     "days": 1,
+     "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2827200/8a2a6edc97fbf23ea6941974bdf4ed9a6ab34eb4/header.jpg"
+    },
+    {
+     "name": "Sandcastle",
+     "url": "https://store.steampowered.com/app/3216520/",
+     "metric": "리뷰 증가율 +332.5%",
+     "hits": 1,
+     "days": 1,
+     "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216520/32a096d34be1472a135bf1cf2dfd60d1660f8f4a/header.jpg"
+    },
+    {
+     "name": "MOUSE: P.I. For Hire",
+     "url": "https://store.steampowered.com/app/2416450/",
+     "metric": "리뷰 +2,317",
+     "hits": 1,
+     "days": 1,
+     "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2416450/298ff2fc3f6a700d022b8d3ec58047f2b426be03/header.jpg"
+    }
+   ]
+  },
+  "itch": {
+   "pngs": [
+    "2026-12-28-board-itch.png",
+    "2026-12-28-board-itch-2.png"
+   ],
+   "count": 25,
+   "games": [
+    {
+     "name": "CafeDrop - Full game",
+     "url": "https://pushtdarlingx.itch.io/cafedrop",
+     "metric": "Top Sellers ▲1",
+     "hits": 8,
+     "days": 6,
+     "image_url": "https://img.itch.zone/aW1nLzMzNzc3MzE3LnBuZw==/315x250%23c/vcmtVG.png"
+    },
+    {
+     "name": "PilotError26 [EarlyAccess]",
+     "url": "https://net-official.itch.io/pe26",
+     "metric": "평점 증가율 +333.3%",
+     "hits": 6,
+     "days": 6,
+     "image_url": "https://img.itch.zone/aW1nLzMzNTc5MzIxLnBuZw==/315x250%23c/GFkU4%2F.png"
+    },
+    {
+     "name": "Helping Your Boyfriend",
+     "url": "https://zieelane.itch.io/helping-your-boyfriend",
+     "metric": "평점 +227",
+     "hits": 6,
+     "days": 6,
+     "image_url": "https://img.itch.zone/aW1nLzMwMTM1Mzc4LmdpZg==/315x250%23c/J3j0JQ.gif"
+    },
+    {
+     "name": "Insomnia",
+     "url": "https://mcryxstudios.itch.io/insomnia-jeff-the-killer",
+     "metric": "평점 +177",
+     "hits": 6,
+     "days": 6,
+     "image_url": "https://img.itch.zone/aW1nLzI5MjY1Mjc3LnBuZw==/315x250%23c/QLnjwu.png"
+    },
+    {
+     "name": "The Freak Circus",
+     "url": "https://garula.itch.io/the-freak-circus",
+     "metric": "평점 +118",
+     "hits": 6,
+     "days": 6,
+     "image_url": "https://img.itch.zone/aW1nLzIxNjQxODI1LnBuZw==/315x250%23c/LC5bpl.png"
+    },
+    {
+     "name": "To All Ends (Beta)",
+     "url": "https://thru2am.itch.io/to-all-ends",
+     "metric": "평점 증가율 +66.7%",
+     "hits": 5,
+     "days": 5,
+     "image_url": "https://img.itch.zone/aW1nLzMzNTYwNDUwLnBuZw==/315x250%23c/zGSgnx.png"
+    },
+    {
+     "name": "Neverendingwar PicoVR Port",
+     "url": "https://wilammmmm.itch.io/neverendingwar-picovr-port",
+     "metric": "New & Popular ▲47",
+     "hits": 3,
+     "days": 1,
+     "image_url": null
+    },
+    {
+     "name": "上級国民、見逃せますか？ / Too Important to Arrest?",
+     "url": "https://yamacopter.itch.io/joukyu-kokumin",
+     "metric": "New & Popular ▲65",
+     "hits": 3,
+     "days": 1,
+     "image_url": "https://img.itch.zone/aW1nLzM0ODMwNDMxLnBuZw==/315x250%23c/EuL7z5.png"
+    },
+    {
+     "name": "NUESTRA NAVIDAD CON ELLAIN",
+     "url": "https://namaeblack.itch.io/nuestra-navidad-con-ellain",
+     "metric": "Top Sellers ▲54",
+     "hits": 3,
+     "days": 1,
+     "image_url": "https://img.itch.zone/aW1nLzM0NjE2Mzk1LmpwZw==/315x250%23c/pRCFNm.jpg"
+    },
+    {
+     "name": "Million Drags",
+     "url": "https://k1nggsley.itch.io/million-drags",
+     "metric": "Top Sellers ▲75",
+     "hits": 3,
+     "days": 1,
+     "image_url": "https://img.itch.zone/aW1nLzM0MjA4OTgwLnBuZw==/315x250%23c/kUxE%2Fg.png"
+    },
+    {
+     "name": "Roguecraft DX (Amiga)",
+     "url": "https://thalamusdigital.itch.io/roguecraft-dx-amiga",
+     "metric": "Top Sellers ▲68",
+     "hits": 3,
+     "days": 1,
+     "image_url": "https://img.itch.zone/aW1nLzI1MjM1OTk3LnBuZw==/315x250%23c/Q07wFh.png"
+    },
+    {
+     "name": "Clean the Impossible",
+     "url": "https://aaanda.itch.io/clean-the-impossible",
+     "metric": "New & Popular ▲42",
+     "hits": 2,
+     "days": 1,
+     "image_url": "https://img.itch.zone/aW1nLzM0ODg2MTgyLnBuZw==/315x250%23c/GXYysB.png"
+    },
+    {
+     "name": "Sprout Valley",
+     "url": "https://zefrost.itch.io/sprout-valley",
+     "metric": "Popular ▲64",
+     "hits": 2,
+     "days": 1,
+     "image_url": "https://img.itch.zone/aW1nLzEzNDY1NTU1LnBuZw==/315x250%23c/BR1ErW.png"
+    },
+    {
+     "name": "Big Bad Deers (Big Bad Dogs: A Christmas Special)",
+     "url": "https://spar0w.itch.io/bigbaddeers",
+     "metric": "Top Sellers ▲23",
+     "hits": 2,
+     "days": 1,
+     "image_url": "https://img.itch.zone/aW1nLzM0NTg2MDA5LnBuZw==/315x250%23c/KFDW2g.png"
+    },
+    {
+     "name": "Fingerplant",
+     "url": "https://onedadstudios.itch.io/fingerplant",
+     "metric": "Top Sellers ▲74",
+     "hits": 2,
+     "days": 1,
+     "image_url": "https://img.itch.zone/aW1nLzM0NTYxNjA1LnBuZw==/315x250%23c/2tXL2r.png"
+    },
+    {
+     "name": "Deferral",
+     "url": "https://serhiy-andreiev.itch.io/deferral",
+     "metric": "Top Sellers ▲37",
+     "hits": 2,
+     "days": 1,
+     "image_url": "https://img.itch.zone/aW1nLzMwNzk2NDg4LnBuZw==/315x250%23c/WFAC5s.png"
+    },
+    {
+     "name": "OneShot",
+     "url": "https://futurecatgames.itch.io/oneshot",
+     "metric": "Top Sellers ▲31",
+     "hits": 2,
+     "days": 1,
+     "image_url": "https://img.itch.zone/aW1nLzMwNzQ5NTAucG5n/315x250%23c/2ECv2v.png"
+    },
+    {
+     "name": "Tiny Logic",
+     "url": "https://whoismuzzy.itch.io/tinylogic",
+     "metric": "Top Sellers ▲60",
+     "hits": 2,
+     "days": 1,
+     "image_url": "https://img.itch.zone/aW1nLzMzMDc1MDAzLnBuZw==/315x250%23c/6oZUIY.png"
+    },
+    {
+     "name": "Liberty Gredos para Android",
+     "url": "https://bizorzpelo.itch.io/liberty-gredos-android",
+     "metric": "Top Sellers ▲30",
+     "hits": 1,
+     "days": 1,
+     "image_url": "https://img.itch.zone/aW1nLzM0NzIwNDA0LnBuZw==/315x250%23c/EKZjIw.png"
+    },
+    {
+     "name": "PRIMARY K.O.",
+     "url": "https://10oz.itch.io/primary-ko",
+     "metric": "Top Sellers ▲58",
+     "hits": 1,
+     "days": 1,
+     "image_url": "https://img.itch.zone/aW1nLzMyNzkyOTc5LnBuZw==/315x250%23c/BYiCH5.png"
+    },
+    {
+     "name": "Big Bad Dogs",
+     "url": "https://spar0w.itch.io/bigbaddogs",
+     "metric": "Popular ▲19",
+     "hits": 1,
+     "days": 1,
+     "image_url": "https://img.itch.zone/aW1nLzIyMTY5MDQxLmdpZg==/315x250%23c/rXINAJ.gif"
+    },
+    {
+     "name": "Paydirt Mountain Demo",
+     "url": "https://masterjustus.itch.io/paydirt-mountain-demo",
+     "metric": "New & Popular ▲33",
+     "hits": 1,
+     "days": 1,
+     "image_url": "https://img.itch.zone/aW1nLzM0NjI4NTIxLnBuZw==/315x250%23c/6IWb2p.png"
+    },
+    {
+     "name": "Critical Condition",
+     "url": "https://filgreen3.itch.io/critical-condition",
+     "metric": "Popular ▲24",
+     "hits": 1,
+     "days": 1,
+     "image_url": "https://img.itch.zone/aW1nLzI1Njk0ODQzLmdpZg==/315x250%23c/ua88EX.gif"
+    },
+    {
+     "name": "Street League Football",
+     "url": "https://streetleaguefootball.itch.io/street-league-football",
+     "metric": "Top Sellers ▲35",
+     "hits": 1,
+     "days": 1,
+     "image_url": "https://img.itch.zone/aW1nLzMwNzI4ODc3LnBuZw==/315x250%23c/fFFFFN.png"
+    },
+    {
+     "name": "Prairie Fire: Socialist Strategy Game",
+     "url": "https://eggfieldgames.itch.io/prairie-fire",
+     "metric": "평점 증가율 +87.5%",
+     "hits": 1,
+     "days": 1,
+     "image_url": "https://img.itch.zone/aW1nLzMzMDQyNzk3LnBuZw==/315x250%23c/W2sOCh.png"
+    }
+   ]
+  }
+ }
+}
