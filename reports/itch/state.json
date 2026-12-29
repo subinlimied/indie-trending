@@ -31,8 +31,8 @@
  },
  "tags:Atmospheric": {
   "name": "Atmospheric",
-  "n": 1,
-  "date": "2026-12-28",
+  "n": 2,
+  "date": "2026-12-29",
   "since": "2026-12-28"
  },
  "tags:Cozy": {
@@ -49,26 +49,26 @@
  },
  "genre:Simulation": {
   "name": "Simulation",
-  "n": 58,
-  "date": "2026-12-28",
+  "n": 59,
+  "date": "2026-12-29",
   "since": "2026-10-20"
  },
  "genre:Action": {
   "name": "Action",
-  "n": 2,
-  "date": "2026-12-28",
+  "n": 3,
+  "date": "2026-12-29",
   "since": "2026-12-27"
  },
  "genre:Adventure": {
   "name": "Adventure",
-  "n": 1,
-  "date": "2026-12-28",
+  "n": 2,
+  "date": "2026-12-29",
   "since": "2026-12-28"
  },
  "genre:Visual Novel": {
   "name": "Visual Novel",
-  "n": 58,
-  "date": "2026-12-28",
+  "n": 59,
+  "date": "2026-12-29",
   "since": "2026-10-20"
  },
  "genre:Strategy": {
@@ -79,32 +79,32 @@
  },
  "made_with:Godot": {
   "name": "Godot",
-  "n": 23,
-  "date": "2026-12-28",
+  "n": 24,
+  "date": "2026-12-29",
   "since": "2026-11-29"
  },
  "made_with:Unity": {
   "name": "Unity",
-  "n": 53,
-  "date": "2026-12-28",
+  "n": 54,
+  "date": "2026-12-29",
   "since": "2026-10-25"
  },
  "made_with:Unreal Engine": {
   "name": "Unreal Engine",
-  "n": 1,
-  "date": "2026-12-28",
+  "n": 2,
+  "date": "2026-12-29",
   "since": "2026-12-28"
  },
  "pick": {
-  "name": "Neverendingwar PicoVR Port",
+  "name": "第一視角 First-Person Baseball v2",
   "n": 1,
-  "date": "2026-12-28",
-  "since": "2026-12-28"
+  "date": "2026-12-29",
+  "since": "2026-12-29"
  },
  "tags:Dating Sim": {
   "name": "Dating Sim",
-  "n": 54,
-  "date": "2026-12-28",
+  "n": 55,
+  "date": "2026-12-29",
   "since": "2026-10-24"
  },
  "tags:Card Game": {
@@ -133,26 +133,26 @@
  },
  "made_with:Ren'Py": {
   "name": "Ren'Py",
-  "n": 57,
-  "date": "2026-12-28",
+  "n": 58,
+  "date": "2026-12-29",
   "since": "2026-10-21"
  },
  "tags:Horror": {
   "name": "Horror",
-  "n": 56,
-  "date": "2026-12-28",
+  "n": 57,
+  "date": "2026-12-29",
   "since": "2026-10-22"
  },
  "tags:3D": {
   "name": "3D",
-  "n": 4,
-  "date": "2026-12-28",
+  "n": 5,
+  "date": "2026-12-29",
   "since": "2026-12-25"
  },
  "tags:First-Person": {
   "name": "First-Person",
-  "n": 1,
-  "date": "2026-12-28",
+  "n": 2,
+  "date": "2026-12-29",
   "since": "2026-12-28"
  },
  "tags:Cute": {
@@ -205,9 +205,9 @@
  },
  "made_with:RPG Maker": {
   "name": "RPG Maker",
-  "n": 4,
-  "date": "2026-12-27",
-  "since": "2026-12-24"
+  "n": 1,
+  "date": "2026-12-29",
+  "since": "2026-12-29"
  },
  "tags:Dark": {
   "name": "Dark",
@@ -241,8 +241,8 @@
  },
  "genre:Shooter": {
   "name": "Shooter",
-  "n": 5,
-  "date": "2026-12-28",
+  "n": 6,
+  "date": "2026-12-29",
   "since": "2026-12-24"
  },
  "tags:Comedy": {
@@ -272,8 +272,8 @@
  "tags:No AI": {
   "name": "No AI",
   "n": 1,
-  "date": "2026-12-26",
-  "since": "2026-12-26"
+  "date": "2026-12-29",
+  "since": "2026-12-29"
  },
  "tags:LGBT": {
   "name": "LGBT",
@@ -320,8 +320,8 @@
  "tags:Physics": {
   "name": "Physics",
   "n": 1,
-  "date": "2026-12-24",
-  "since": "2026-12-24"
+  "date": "2026-12-29",
+  "since": "2026-12-29"
  },
  "tags:Gore": {
   "name": "Gore",
@@ -352,5 +352,11 @@
   "n": 1,
   "date": "2026-12-24",
   "since": "2026-12-24"
+ },
+ "tags:Driving": {
+  "name": "Driving",
+  "n": 1,
+  "date": "2026-12-29",
+  "since": "2026-12-29"
  }
 }
