@@ -1,38 +1,38 @@
 {
  "tag:Casual": {
   "name": "Casual",
-  "n": 58,
-  "date": "2026-12-29",
+  "n": 59,
+  "date": "2026-12-30",
   "since": "2026-10-21"
  },
  "tag:Simulation": {
   "name": "Simulation",
-  "n": 58,
-  "date": "2026-12-29",
+  "n": 59,
+  "date": "2026-12-30",
   "since": "2026-10-21"
  },
  "tag:Action": {
   "name": "Action",
-  "n": 58,
-  "date": "2026-12-29",
+  "n": 59,
+  "date": "2026-12-30",
   "since": "2026-10-21"
  },
  "tag:Strategy": {
   "name": "Strategy",
-  "n": 58,
-  "date": "2026-12-29",
+  "n": 59,
+  "date": "2026-12-30",
   "since": "2026-10-21"
  },
  "tag:Adventure": {
   "name": "Adventure",
-  "n": 58,
-  "date": "2026-12-29",
+  "n": 59,
+  "date": "2026-12-30",
   "since": "2026-10-21"
  },
  "tag:Early Access": {
   "name": "Early Access",
-  "n": 58,
-  "date": "2026-12-29",
+  "n": 59,
+  "date": "2026-12-30",
   "since": "2026-10-21"
  },
  "tag:Racing": {
@@ -67,20 +67,20 @@
  },
  "tag:Multiplayer": {
   "name": "Multiplayer",
-  "n": 2,
-  "date": "2026-12-29",
+  "n": 3,
+  "date": "2026-12-30",
   "since": "2026-12-28"
  },
  "pick": {
-  "name": "Galaxy Unwritten",
+  "name": "Happy Wheels",
   "n": 1,
-  "date": "2026-12-29",
-  "since": "2026-12-29"
+  "date": "2026-12-30",
+  "since": "2026-12-30"
  },
  "tag:RPG": {
   "name": "RPG",
-  "n": 6,
-  "date": "2026-12-29",
+  "n": 7,
+  "date": "2026-12-30",
   "since": "2026-12-24"
  },
  "tag:Building": {
@@ -97,15 +97,15 @@
  },
  "tag:Co-op": {
   "name": "Co-op",
-  "n": 1,
-  "date": "2026-12-29",
+  "n": 2,
+  "date": "2026-12-30",
   "since": "2026-12-29"
  },
  "tag:Online Co-Op": {
   "name": "Online Co-Op",
   "n": 1,
-  "date": "2026-12-26",
-  "since": "2026-12-26"
+  "date": "2026-12-30",
+  "since": "2026-12-30"
  },
  "tag:PvP": {
   "name": "PvP",
@@ -338,8 +338,8 @@
  "tag:Funny": {
   "name": "Funny",
   "n": 1,
-  "date": "2026-12-10",
-  "since": "2026-12-10"
+  "date": "2026-12-30",
+  "since": "2026-12-30"
  },
  "tag:Rogue-lite": {
   "name": "Rogue-lite",
@@ -358,5 +358,11 @@
   "n": 1,
   "date": "2026-12-24",
   "since": "2026-12-24"
+ },
+ "tag:Party Game": {
+  "name": "Party Game",
+  "n": 1,
+  "date": "2026-12-30",
+  "since": "2026-12-30"
  }
 }
