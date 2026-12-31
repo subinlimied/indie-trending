@@ -1,38 +1,38 @@
 {
  "tag:Casual": {
   "name": "Casual",
-  "n": 59,
-  "date": "2026-12-30",
+  "n": 60,
+  "date": "2026-12-31",
   "since": "2026-10-21"
  },
  "tag:Simulation": {
   "name": "Simulation",
-  "n": 59,
-  "date": "2026-12-30",
+  "n": 60,
+  "date": "2026-12-31",
   "since": "2026-10-21"
  },
  "tag:Action": {
   "name": "Action",
-  "n": 59,
-  "date": "2026-12-30",
+  "n": 60,
+  "date": "2026-12-31",
   "since": "2026-10-21"
  },
  "tag:Strategy": {
   "name": "Strategy",
-  "n": 59,
-  "date": "2026-12-30",
+  "n": 60,
+  "date": "2026-12-31",
   "since": "2026-10-21"
  },
  "tag:Adventure": {
   "name": "Adventure",
-  "n": 59,
-  "date": "2026-12-30",
+  "n": 60,
+  "date": "2026-12-31",
   "since": "2026-10-21"
  },
  "tag:Early Access": {
   "name": "Early Access",
-  "n": 59,
-  "date": "2026-12-30",
+  "n": 60,
+  "date": "2026-12-31",
   "since": "2026-10-21"
  },
  "tag:Racing": {
@@ -67,20 +67,20 @@
  },
  "tag:Multiplayer": {
   "name": "Multiplayer",
-  "n": 3,
-  "date": "2026-12-30",
+  "n": 4,
+  "date": "2026-12-31",
   "since": "2026-12-28"
  },
  "pick": {
-  "name": "Happy Wheels",
+  "name": "Galaxy Unwritten",
   "n": 1,
-  "date": "2026-12-30",
-  "since": "2026-12-30"
+  "date": "2026-12-31",
+  "since": "2026-12-31"
  },
  "tag:RPG": {
   "name": "RPG",
-  "n": 7,
-  "date": "2026-12-30",
+  "n": 8,
+  "date": "2026-12-31",
   "since": "2026-12-24"
  },
  "tag:Building": {
@@ -97,8 +97,8 @@
  },
  "tag:Co-op": {
   "name": "Co-op",
-  "n": 2,
-  "date": "2026-12-30",
+  "n": 3,
+  "date": "2026-12-31",
   "since": "2026-12-29"
  },
  "tag:Online Co-Op": {
@@ -271,9 +271,9 @@
  },
  "tag:Incremental": {
   "name": "Incremental",
-  "n": 4,
-  "date": "2026-12-29",
-  "since": "2026-12-26"
+  "n": 1,
+  "date": "2026-12-31",
+  "since": "2026-12-31"
  },
  "tag:Relaxing": {
   "name": "Relaxing",
@@ -361,8 +361,14 @@
  },
  "tag:Party Game": {
   "name": "Party Game",
-  "n": 1,
-  "date": "2026-12-30",
+  "n": 2,
+  "date": "2026-12-31",
   "since": "2026-12-30"
+ },
+ "tag:Artificial Intelligence": {
+  "name": "Artificial Intelligence",
+  "n": 1,
+  "date": "2026-12-31",
+  "since": "2026-12-31"
  }
 }
