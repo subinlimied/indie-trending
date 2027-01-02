@@ -1,8 +1,8 @@
 {
  "tags:2D": {
   "name": "2D",
-  "n": 3,
-  "date": "2027-01-01",
+  "n": 4,
+  "date": "2027-01-02",
   "since": "2026-12-30"
  },
  "tags:Idle": {
@@ -49,62 +49,62 @@
  },
  "genre:Simulation": {
   "name": "Simulation",
-  "n": 62,
-  "date": "2027-01-01",
+  "n": 63,
+  "date": "2027-01-02",
   "since": "2026-10-20"
  },
  "genre:Action": {
   "name": "Action",
-  "n": 1,
-  "date": "2027-01-01",
+  "n": 2,
+  "date": "2027-01-02",
   "since": "2027-01-01"
  },
  "genre:Adventure": {
   "name": "Adventure",
-  "n": 5,
-  "date": "2027-01-01",
+  "n": 6,
+  "date": "2027-01-02",
   "since": "2026-12-28"
  },
  "genre:Visual Novel": {
   "name": "Visual Novel",
-  "n": 62,
-  "date": "2027-01-01",
+  "n": 63,
+  "date": "2027-01-02",
   "since": "2026-10-20"
  },
  "genre:Strategy": {
   "name": "Strategy",
   "n": 1,
-  "date": "2026-12-31",
-  "since": "2026-12-31"
+  "date": "2027-01-02",
+  "since": "2027-01-02"
  },
  "made_with:Godot": {
   "name": "Godot",
-  "n": 27,
-  "date": "2027-01-01",
+  "n": 28,
+  "date": "2027-01-02",
   "since": "2026-11-29"
  },
  "made_with:Unity": {
   "name": "Unity",
-  "n": 57,
-  "date": "2027-01-01",
+  "n": 58,
+  "date": "2027-01-02",
   "since": "2026-10-25"
  },
  "made_with:Unreal Engine": {
   "name": "Unreal Engine",
-  "n": 5,
-  "date": "2027-01-01",
+  "n": 6,
+  "date": "2027-01-02",
   "since": "2026-12-28"
  },
  "pick": {
-  "name": "Hard Landing",
+  "name": "DummyLab",
   "n": 1,
-  "date": "2027-01-01",
-  "since": "2027-01-01"
+  "date": "2027-01-02",
+  "since": "2027-01-02"
  },
  "tags:Dating Sim": {
   "name": "Dating Sim",
-  "n": 58,
-  "date": "2027-01-01",
+  "n": 59,
+  "date": "2027-01-02",
   "since": "2026-10-24"
  },
  "tags:Card Game": {
@@ -133,20 +133,20 @@
  },
  "made_with:Ren'Py": {
   "name": "Ren'Py",
-  "n": 61,
-  "date": "2027-01-01",
+  "n": 62,
+  "date": "2027-01-02",
   "since": "2026-10-21"
  },
  "tags:Horror": {
   "name": "Horror",
-  "n": 60,
-  "date": "2027-01-01",
+  "n": 61,
+  "date": "2027-01-02",
   "since": "2026-10-22"
  },
  "tags:3D": {
   "name": "3D",
-  "n": 8,
-  "date": "2027-01-01",
+  "n": 9,
+  "date": "2027-01-02",
   "since": "2026-12-25"
  },
  "tags:First-Person": {
@@ -157,8 +157,8 @@
  },
  "tags:Cute": {
   "name": "Cute",
-  "n": 1,
-  "date": "2027-01-01",
+  "n": 2,
+  "date": "2027-01-02",
   "since": "2027-01-01"
  },
  "made_with:Construct": {
@@ -188,8 +188,8 @@
  "tags:Psychological Horror": {
   "name": "Psychological Horror",
   "n": 1,
-  "date": "2026-12-26",
-  "since": "2026-12-26"
+  "date": "2027-01-02",
+  "since": "2027-01-02"
  },
  "genre:Role Playing": {
   "name": "Role Playing",
@@ -205,8 +205,8 @@
  },
  "made_with:RPG Maker": {
   "name": "RPG Maker",
-  "n": 1,
-  "date": "2027-01-01",
+  "n": 2,
+  "date": "2027-01-02",
   "since": "2027-01-01"
  },
  "tags:Dark": {
@@ -358,5 +358,17 @@
   "n": 1,
   "date": "2026-12-29",
   "since": "2026-12-29"
+ },
+ "tags:Romance": {
+  "name": "Romance",
+  "n": 1,
+  "date": "2027-01-02",
+  "since": "2027-01-02"
+ },
+ "tags:Survival": {
+  "name": "Survival",
+  "n": 1,
+  "date": "2027-01-02",
+  "since": "2027-01-02"
  }
 }

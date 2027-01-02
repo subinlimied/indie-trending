@@ -1,39 +1,39 @@
 {
  "tag:Casual": {
   "name": "Casual",
-  "n": 61,
-  "date": "2027-01-01",
+  "n": 62,
+  "date": "2027-01-02",
   "since": "2026-10-21"
  },
  "tag:Simulation": {
   "name": "Simulation",
-  "n": 61,
-  "date": "2027-01-01",
+  "n": 62,
+  "date": "2027-01-02",
   "since": "2026-10-21"
  },
  "tag:Action": {
   "name": "Action",
-  "n": 61,
-  "date": "2027-01-01",
+  "n": 62,
+  "date": "2027-01-02",
   "since": "2026-10-21"
  },
  "tag:Strategy": {
   "name": "Strategy",
-  "n": 61,
-  "date": "2027-01-01",
+  "n": 62,
+  "date": "2027-01-02",
   "since": "2026-10-21"
  },
  "tag:Adventure": {
   "name": "Adventure",
-  "n": 61,
-  "date": "2027-01-01",
+  "n": 62,
+  "date": "2027-01-02",
   "since": "2026-10-21"
  },
  "tag:Early Access": {
   "name": "Early Access",
-  "n": 60,
-  "date": "2026-12-31",
-  "since": "2026-10-21"
+  "n": 1,
+  "date": "2027-01-02",
+  "since": "2027-01-02"
  },
  "tag:Racing": {
   "name": "Racing",
@@ -67,27 +67,27 @@
  },
  "tag:Multiplayer": {
   "name": "Multiplayer",
-  "n": 5,
-  "date": "2027-01-01",
+  "n": 6,
+  "date": "2027-01-02",
   "since": "2026-12-28"
  },
  "pick": {
-  "name": "DataCenter Tycoon",
+  "name": "Mayday Airways",
   "n": 1,
-  "date": "2027-01-01",
-  "since": "2027-01-01"
+  "date": "2027-01-02",
+  "since": "2027-01-02"
  },
  "tag:RPG": {
   "name": "RPG",
-  "n": 9,
-  "date": "2027-01-01",
+  "n": 10,
+  "date": "2027-01-02",
   "since": "2026-12-24"
  },
  "tag:Building": {
   "name": "Building",
   "n": 1,
-  "date": "2026-12-28",
-  "since": "2026-12-28"
+  "date": "2027-01-02",
+  "since": "2027-01-02"
  },
  "tag:Bullet Hell": {
   "name": "Bullet Hell",
@@ -97,9 +97,9 @@
  },
  "tag:Co-op": {
   "name": "Co-op",
-  "n": 3,
-  "date": "2026-12-31",
-  "since": "2026-12-29"
+  "n": 1,
+  "date": "2027-01-02",
+  "since": "2027-01-02"
  },
  "tag:Online Co-Op": {
   "name": "Online Co-Op",
@@ -271,15 +271,15 @@
  },
  "tag:Incremental": {
   "name": "Incremental",
-  "n": 2,
-  "date": "2027-01-01",
+  "n": 3,
+  "date": "2027-01-02",
   "since": "2026-12-31"
  },
  "tag:Relaxing": {
   "name": "Relaxing",
   "n": 1,
-  "date": "2026-12-27",
-  "since": "2026-12-27"
+  "date": "2027-01-02",
+  "since": "2027-01-02"
  },
  "tag:Physics": {
   "name": "Physics",
